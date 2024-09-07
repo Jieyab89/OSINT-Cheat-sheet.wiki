@@ -56,3 +56,19 @@ CSINT is Cyber ​​Security Intelligence In the world of intelligence, CSINT r
 14. Espionage
 
 Espionage is the illegal or unauthorized collection of confidential or sensitive information. Espionage is usually carried out to obtain data of strategic or tactical value, such as military, technical, business or political information. These activities often include infiltrating organizations, monitoring their activities, or using obfuscation techniques to access protected information
+
+15. Satellite Imagery 
+
+Satellite Imagery focuses on the collection of GIS, Earth imagery, space operated by governments and companies around the world. Useful for analyzing changes on Earth, maps and images, detection of climate change and weather, disasters, fires or leaks, air and maritime use. Satellite types include Visible Imagery, Infrared Imagery. It can be utilized for monitoring especially such as national security, war, natural resources, disasters, maritime, academic research, and other things. There are many satellite providers such as Google, Bing, Maxar, Planet, Himawari, NASA, Sentinel etc
+
+16. Interrogation 
+
+Interrogation focuses on the examination of a person through verbal questioning by an authorized or public person. Interrogation is the main task in the investigation process. The goal is to obtain information about information, true information, so that it can help solve the case. It contains the 5W+1H (What, When, Who, Why, Where, and How)
+
+17. Forensics 
+
+Forensics focuses on the science used to assist the process of justice through the application of science. Proving the existence of a crime or offense, forensics can be done in Medical, IT (Digital), Chemistry and Biology, Psychology. Examples include Digital Forensics, Forensic Pathology, Mobile Forensics
+
+18. Sockpuppet 
+
+Sockpuppet focuses on identity in the internet world. The goal is to obscure identity. Sockpuppets can also be used as research accounts to hide the identity of OSINT investigators. With this account, investigators can access information that requires an account to access.
