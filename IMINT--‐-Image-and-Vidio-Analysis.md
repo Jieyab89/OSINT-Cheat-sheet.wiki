@@ -11,3 +11,7 @@ Images and videos can provide crucial evidence. Here’s how to analyze them:
 7. Creating 3D simulation modeling such as AutoCAD and other platforms, this is useful for analyzing and playing with imagination to determine problems with the object
 8. Using AI & ML requires programming or coding skills, you can collect assets or datasets such as the geography of a country, faces, buildings and so on so that you can match the similarity of the image if it is not in Google, Bing or other data brokers
 9. Check the steganography it is possible that you will find something in the file like hidden data or something else.
+
+Example case 
+
+Soon, i will added......
