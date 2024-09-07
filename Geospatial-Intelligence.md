@@ -70,6 +70,10 @@ You can use other tools for view 3D maps eample on the photo
 ![image](https://github.com/user-attachments/assets/46f65b64-c1bc-4b54-9d1c-659397fbbab6)
 ![image](https://github.com/user-attachments/assets/4bc467cf-0376-4707-b4b7-165eb3674d3b)
 
+Flight mode to find building 
+
+![image](https://github.com/user-attachments/assets/5f31a770-6302-4a19-a2c8-543c537fdcec)
+
 Reff:
 
 - https://www.youtube.com/watch?v=509wv0cohgA 
