@@ -78,6 +78,10 @@ An investigator requires anonymity, budget and time to create a fake account (So
 
 In social media, you will definitely find pros and cons. In Indonesia, there are bot (Buzzer) accounts that are very disturbing and can distort the truth by making junk posts and using auto comment automation, posts etc. This behavior can be seen in the latency of each post, content, interaction, profile or usrname, followers and other things. You need to do scrapping and do text intelligence to make it easier for you to manage data such as clustering 
 
+## Propaganda 
+
+Propaganda is the dissemination of information aimed at influencing public opinion and behavior. Propaganda can be facts, arguments, rumors, half-truths or lies. Propaganda can be done using symbols that have meaning, such as gestures, words, banners, music, clothing, hairstyles, and designs.
+
 # TOOLS 
 
 You can also check on this repo 
