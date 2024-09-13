@@ -1,3 +1,29 @@
+# OSINT Cell or Phone Number Profiling 
+
+Tracking a phone or cell number is very difficult only for the authorities, you cannot do it because there is no access to data and information from these protocols such as GSM, LTE, UMTS and law. You can do that but in a small radius or frequency (certain) For example 
+
+HackRF: HackRF One is an SDR (Software-Defined Radio) device that can capture and transmit signals from 1 MHz to 6 GHz. This means it can capture signals from most radio frequencies used in mobile communications, including GSM, UMTS, LTE, and 5G. HackRF is more advanced and has a wider frequency range compared to RTL-SDR, as well as transmission capabilities, allowing for further experimentation.
+
+RTL-SDR: RTL-SDR is a more affordable SDR receiver and generally works in a frequency range from about 500 kHz to 1.7 GHz. This allows RTL-SDRs to capture many radio signals, including some cellular frequencies such as GSM and some 3G/4G frequencies. However, as the frequency range is more limited, RTL-SDRs may not be able to capture all the higher frequencies used in the latest protocols such as 5G
+
+On this case you can use like sigploit for simulation or other tool, you can see on the refference on the bottom 
+
+## What You Can Do?
+
+You can perform several techniques to profile a phone number, note that this is not tracking a location in real time but you can find information about the phone number such as who owns it? Where are they registered? Is this number still active? If you find a number then you can do as below:
+
+1. Phone number lookup like reverse phone number and other 
+2. Check the contact name on the phone book, get contact, true call or other 
+3. Check the e wallet 
+4. Check the reset password on social media or email address 
+5. HLR lookup
+6. SMS Ping 
+7. Fraud checking
+8. Try search on data breach or data broker 
+9. Dork the phone number 
+10. Search phone number on social media 
+11. Carrier info such as what is provider, MNC, MCC and country 
+
 # What is HLR?
 
 The Home Location Register (HLR) is a database that contains data related to customers authorized to use the Global System for Mobile Communications (GSM) network.
@@ -96,3 +122,4 @@ VLR, IMSI, MSISDN, MRSN, Signaling, Teclo, VOIP, GSM, MCC, MSIN, SS7, HLR, VOIP,
 - [Rifky the Cyber CH](https://www.youtube.com/@RifkyTheCyber) 
 - [mcc and mnc](https://www.mcc-mnc.com/)
 - [ss7](https://www.slideshare.net/HandhikaYP/signaling-system-7-ss7-telekomunikasi)
+- [How can I find a Google account by phone number?](https://www.aware-online.com/en/how-can-i-find-a-google-account-by-phone-number/)
