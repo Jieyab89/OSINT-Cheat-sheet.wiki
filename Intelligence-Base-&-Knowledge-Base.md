@@ -97,3 +97,7 @@ Focusing on text analysis or text mining, this is useful for analyzing whether t
 24. Propaganda 
 
 Propaganda is a type of communication that seeks to influence views and reactions, without regard to the true or false value of the message conveyed
+
+25. Wiretapping 
+
+Wiretapping is an activity to listen to, record, alter, distort, or record the transmission of electronic information or electronic documents. Tapping can be done through wired communication networks or wireless networks
