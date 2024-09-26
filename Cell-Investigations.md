@@ -23,6 +23,8 @@ You can perform several techniques to profile a phone number, note that this is 
 9. Dork the phone number 
 10. Search phone number on social media 
 11. Carrier info such as what is provider, MNC, MCC and country 
+12. Check BANK register on their phone number
+13. Lookup on Telegram or other platform 
 
 # What is HLR?
 
