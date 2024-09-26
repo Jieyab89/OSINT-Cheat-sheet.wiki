@@ -109,3 +109,7 @@ Wiretapping is an activity to listen to, record, alter, distort, or record the t
 27. Sociology 
 
 Social studies is the study of humans as individuals, communities and societies, and their interactions with each other and the environment. It also studies how humans organize themselves, international relations, and wealth. Social sciences include various fields of study, such as: Anthropology, Economics, Political science, Psychology, Sociology
+
+28. BIAS
+
+Bias is a tendency or preference that influences the way a person thinks, acts or makes decisions. Biases can arise in a variety of contexts, such as in decision-making, judgment of others, or interpretation of information. Biases can be positive or negative, and are often unconscious (a prejudiced presentation of material)
