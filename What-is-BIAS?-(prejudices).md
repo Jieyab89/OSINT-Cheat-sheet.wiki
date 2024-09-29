@@ -72,3 +72,4 @@ Do your task as an investigator or analyst is to always doubt yourself. Doubt th
 
 - https://www.dutchosintguy.com/post/why-osint-doesn-t-need-your-feelings
 - https://id.wikipedia.org/wiki/Bias 
+- https://en.wikipedia.org/wiki/List_of_cognitive_biases
