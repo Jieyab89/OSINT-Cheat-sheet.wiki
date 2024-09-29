@@ -84,3 +84,4 @@ Those conducting OSINT investigations can make OPSEC mistakes, including:
 - [SANS.org OPSEC](https://www.sans.org/blog/what-is-opsec/)
 - [Maltego](https://www.maltego.com/blog/everything-you-need-to-know-about-operational-security-opsec/)
 - [Skopenow](https://www.skopenow.com/resource-center/opsec-tradecraft-for-osint)
+- [dutchosintguy basic OPSEC](https://www.dutchosintguy.com/post/basic-opsec-tips-tricks-for-osint-researchers)
