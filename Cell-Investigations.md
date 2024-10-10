@@ -2,9 +2,9 @@
 
 Tracking a phone or cell number is very difficult only for the authorities, you cannot do it because there is no access to data and information from these protocols such as GSM, LTE, UMTS and law. You can do that but in a small radius or frequency (certain) For example 
 
-HackRF: HackRF One is an SDR (Software-Defined Radio) device that can capture and transmit signals from 1 MHz to 6 GHz. This means it can capture signals from most radio frequencies used in mobile communications, including GSM, UMTS, LTE, and 5G. HackRF is more advanced and has a wider frequency range compared to RTL-SDR, as well as transmission capabilities, allowing for further experimentation.
+**HackRF:** HackRF One is an SDR (Software-Defined Radio) device that can capture and transmit signals from 1 MHz to 6 GHz. This means it can capture signals from most radio frequencies used in mobile communications, including GSM, UMTS, LTE, and 5G. HackRF is more advanced and has a wider frequency range compared to RTL-SDR, as well as transmission capabilities, allowing for further experimentation
 
-RTL-SDR: RTL-SDR is a more affordable SDR receiver and generally works in a frequency range from about 500 kHz to 1.7 GHz. This allows RTL-SDRs to capture many radio signals, including some cellular frequencies such as GSM and some 3G/4G frequencies. However, as the frequency range is more limited, RTL-SDRs may not be able to capture all the higher frequencies used in the latest protocols such as 5G
+**RTL-SDR:** RTL-SDR is a more affordable SDR receiver and generally works in a frequency range from about 500 kHz to 1.7 GHz. This allows RTL-SDRs to capture many radio signals, including some cellular frequencies such as GSM and some 3G/4G frequencies. However, as the frequency range is more limited, RTL-SDRs may not be able to capture all the higher frequencies used in the latest protocols such as 5G
 
 On this case you can use like sigploit for simulation or other tool, you can see on the refference on the bottom 
 
@@ -28,13 +28,13 @@ You can perform several techniques to profile a phone number, note that this is 
 
 # What is HLR?
 
-The Home Location Register (HLR) is a database that contains data related to customers authorized to use the Global System for Mobile Communications (GSM) network.
+The Home Location Register (HLR) is a database that contains data related to customers authorized to use the Global System for Mobile Communications (GSM) network
 
-Some of the information stored in the HLR includes the International Mobile Subscriber Identity (IMSI) and the International Mobile Subscriber Directory Number (MSISDN) of each subscription.
+Some of the information stored in the HLR includes the International Mobile Subscriber Identity (IMSI) and the International Mobile Subscriber Directory Number (MSISDN) of each subscription
 
 ## So HLR in a nutshell
 
-HLR is a mobile network information database. HLR is an integral component of GSM, CDMA, and TDMA networks. This method is not a method for tracking location, but rather the area where a cellphone number comes from based on a unique code set by each cellular operator.
+HLR is a mobile network information database. HLR is an integral component of GSM, CDMA, and TDMA networks. This method is not a method for tracking location, but rather the area where a cellphone number comes from based on a unique code set by each cellular operator
 
 ## Is that accurate?
 
@@ -50,17 +50,17 @@ MSISDN (also known as Mobile Station International Subscriber Directory Number) 
 
 # So what HLR for?
 
-1. HLR is updated whenever the SIM is transferred to another location area.
+1. HLR is updated whenever the SIM is transferred to another location area
 
-2. HLR also plays a crucial role in the delivery of Short Message Service (SMS) messages.
+2. HLR also plays a crucial role in the delivery of Short Message Service (SMS) messages
 
-3. Before an SMS company forwards a message to the intended recipient, it scans through the HLR to find the recently used Mobile Switching Center (MSC).
+3. Before an SMS company forwards a message to the intended recipient, it scans through the HLR to find the recently used Mobile Switching Center (MSC)
 
-4. If the target MSC reports that the recipient's phone is unavailable, a message waiting flag is set in the HLR.
+4. If the target MSC reports that the recipient's phone is unavailable, a message waiting flag is set in the HLR
 
-5. If the recipient appears in another MSC (for example, when traveling to another city), they still receive the message because the MSC notifies the HLR once the recipient is detected within its jurisdiction.
+5. If the recipient appears in another MSC (for example, when traveling to another city), they still receive the message because the MSC notifies the HLR once the recipient is detected within its jurisdiction
 
-6. Other mobile components actively working with the HLR include the Gateway Mobile Switching Center (G-MSC), Visitor Location Register (VLR), and Authentication Center (AUC).
+6. Other mobile components actively working with the HLR include the Gateway Mobile Switching Center (G-MSC), Visitor Location Register (VLR), and Authentication Center (AUC)
 
 # What is IMEI?
 
@@ -69,33 +69,43 @@ MSISDN (also known as Mobile Station International Subscriber Directory Number) 
 IMEI (International Mobile Equipment Identity) is a unique serial number consisting of a 15-digit number used to identify mobile telecommunication devices, such as cell phones, tablets, and handheld computers. IMEI has several functions, including: 
 
 1. Activating GSM networks 
+
 2. Blocking lost or stolen devices 
+
 3. Ensuring the legality of telecommunication devices 
+
 4. Knowing complete information about the cell phone, such as type, brand, and production date 
+
 5. Checking the warranty period of the device 
 
 ## Can IMEI be tracked? 
 
 >
->Only authorities such as authorities, law enforcement and providers
+> Only authorities such as authorities, law enforcement and providers
 >
 
 Yupsss, IMEI (International Mobile Equipment Identity) can be used to track a lost cell phone: 
 
 1. IMEI is a unique number that every cell phone device has
+
 2. The IMEI number cannot be changed
+
 3. The IMEI remains intact even if the phone runs out of battery, the mobile network is turned off, or the GPS is turned off
 
 To track your phone with IMEI, you can: 
 
 1. Record the phone's IMEI number
+
 2. Report the lost phone to the police and SIM card provider
+
 3. The authorities will do the tracking using the IMEI number 
 
 To find your phone's IMEI number, you can:
 
-1. Type *#06# in your phone's “Call” menu
-2. Go to your phone's “Settings” menu and select “About Phone”
+1. Type *#06# in your phone's "Call" menu
+
+2. Go to your phone's "Settings" menu and select "About Phone"
+
 3. On you box phone there is a IMEI 
 
 For successful IMEI tracking, make sure your phone is connected to the internet or GPS and is on. Immediately do the tracking after the cell phone is lost so that the chances of tracking it are greater
@@ -108,14 +118,19 @@ For successful IMEI tracking, make sure your phone is connected to the internet 
 ### Challenges
 
 1. One challenge is that IMEI numbers can be changed
+
 2. Legal restrictions. Law enforcement usually needs a warrant based on probable cause to track a cell phone
 
 To help the law enforcers recover a stolen phone, you can provide them with the IMEI number and other technical information. You can also take these steps to protect your phone:
 
 1. Use a strong PIN, passcode, password, or pattern
+
 2. Set up a tracking app on your phone
+
 3. Turn off message previews
+
 4. Back up your phone data regularly
+
 5. Set up two-factor authentication codes 
 
 ## Can IMEI change?
@@ -124,11 +139,11 @@ Idk (I don't know) the details yet, but from several articles I've read, it's po
 
 # What is BTS?
 
-A base transceiver station (BTS) or a baseband unit[1] (BBU) is a piece of equipment that facilitates wireless communication between user equipment (UE) and a network. UEs are devices like mobile phones (handsets), WLL phones, computers with wireless Internet connectivity, or antennas mounted on buildings or telecommunication towers. The network can be that of any of the wireless communication technologies like GSM, CDMA, wireless local loop, Wi-Fi, WiMAX or other wide area network (WAN) technology.
+A base transceiver station (BTS) or a baseband unit[1] (BBU) is a piece of equipment that facilitates wireless communication between user equipment (UE) and a network. UEs are devices like mobile phones (handsets), WLL phones, computers with wireless Internet connectivity, or antennas mounted on buildings or telecommunication towers. The network can be that of any of the wireless communication technologies like GSM, CDMA, wireless local loop, Wi-Fi, WiMAX or other wide area network (WAN) technology
 
-BTS is also referred to as the node B (in 3G networks) or, simply, the base station (BS). For discussion of the LTE standard the abbreviation eNB for evolved node B is widely used, and GNodeB for 5G.
+BTS is also referred to as the node B (in 3G networks) or, simply, the base station (BS). For discussion of the LTE standard the abbreviation eNB for evolved node B is widely used, and GNodeB for 5G
 
-Though the term BTS can be applicable to any of the wireless communication standards, it is generally associated with mobile communication technologies like GSM and CDMA. In this regard, a BTS forms part of the base station subsystem (BSS) developments for system management. It may also have equipment for encrypting and decrypting communications, spectrum filtering tools (band pass filters) and so on. Antennas may also be considered as components of BTS in general sense as they facilitate the functioning of BTS. Typically a BTS will have several transceivers (TRXs) which allow it to serve several different frequencies and different sectors of the cell (in the case of sectorised base stations). A BTS is controlled by a parent base station controller via the base station control function (BCF). The BCF is implemented as a discrete unit or even incorporated in a TRX in compact base stations. The BCF provides an operations and maintenance (O&M) connection to the network management system (NMS), and manages operational states of each TRX, as well as software handling and alarm collection. The basic structure and functions of the BTS remains the same regardless of the wireless technologies.
+Though the term BTS can be applicable to any of the wireless communication standards, it is generally associated with mobile communication technologies like GSM and CDMA. In this regard, a BTS forms part of the base station subsystem (BSS) developments for system management. It may also have equipment for encrypting and decrypting communications, spectrum filtering tools (band pass filters) and so on. Antennas may also be considered as components of BTS in general sense as they facilitate the functioning of BTS. Typically a BTS will have several transceivers (TRXs) which allow it to serve several different frequencies and different sectors of the cell (in the case of sectorised base stations). A BTS is controlled by a parent base station controller via the base station control function (BCF). The BCF is implemented as a discrete unit or even incorporated in a TRX in compact base stations. The BCF provides an operations and maintenance (O&M) connection to the network management system (NMS), and manages operational states of each TRX, as well as software handling and alarm collection. The basic structure and functions of the BTS remains the same regardless of the wireless technologies
 
 # What is Triangulation
 
@@ -136,9 +151,9 @@ Curiulation in Cell Phone Tracking:
 
 Triangulation is a mathematical technique used to determine the location of an object using information from at least three known reference points. In the context of cell phone tracking, triangulation involves using data from multiple sources, such as cellular signals, GPS, and Wi-Fi, to determine a cell phone's location with fairly high accuracy. Not just anyone can do it because it requires sensitive data such as IMEI, LAC, CID, etc. which are only accepted by the provider/network provider. However, it can still be used by the police because they are the authorities.
 
-Triangulation is so named because conceptually it looks like forming a triangle using three BTS towers that are simultaneously connected to our cellphone.
+Triangulation is so named because conceptually it looks like forming a triangle using three BTS towers that are simultaneously connected to our cellphone
 
-Each BTS tower is divided into three sectors, which we can call the Alpha, Beta and Gamma sectors (α, ß, Y). Each sector is used to measure the distance from the user's location to the BTS tower.
+Each BTS tower is divided into three sectors, which we can call the Alpha, Beta and Gamma sectors (α, ß, Y). Each sector is used to measure the distance from the user's location to the BTS tower
 
 # What is MCC & MNC? 
 
@@ -147,6 +162,28 @@ Mobile Country Codes (MCC) and Mobile Network Codes (MNC). Mobile Country Codes 
 Example MCC & MNC on Indonesian and the provider list 
 
 ![image](https://github.com/user-attachments/assets/01c3935e-8cb3-4788-a190-0385524dc7b7)
+
+# What is CDR (Cell Data Record)
+
+Cell Data Record (CDR) or Call Detail Record is a data record that contains information about phone calls or other telecommunication transactions. CDR can be used by cellular service providers for various purposes, such as billing, coverage, and analysis. Here is some of the information recorded in a CDR:
+
+1. Caller's name and phone number
+
+2. Name and phone number of the caller
+
+3. Date and time of the call
+
+4. Duration of the call
+
+5. Call completion status
+
+6. Features was used
+
+7. Call termination reason
+
+8. ID of the cell tower traversed 
+
+CDRs are collected periodically for processing into usage, capacity, performance and diagnostic reports
 
 # What is Cell Towers (Cell Mapper)
 
