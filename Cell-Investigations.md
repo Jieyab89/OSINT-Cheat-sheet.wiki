@@ -62,6 +62,48 @@ MSISDN (also known as Mobile Station International Subscriber Directory Number) 
 
 6. Other mobile components actively working with the HLR include the Gateway Mobile Switching Center (G-MSC), Visitor Location Register (VLR), and Authentication Center (AUC).
 
+# What is IMEI?
+
+![Imei](https://cdn.rri.co.id/berita/1/images/1690620141049-images_-_2023-07-29T154214.134/1690620141049-images_-_2023-07-29T154214.134.jpeg)
+
+IMEI (International Mobile Equipment Identity) is a unique serial number consisting of a 15-digit number used to identify mobile telecommunication devices, such as cell phones, tablets, and handheld computers. IMEI has several functions, including: 
+
+1. Activating GSM networks 
+2. Blocking lost or stolen devices 
+3. Ensuring the legality of telecommunication devices 
+4. Knowing complete information about the cell phone, such as type, brand, and production date 
+5. Checking the warranty period of the device 
+
+## Can IMEI be tracked? 
+
+```
+Only authorities such as authorities, law enforcement and providers
+```
+
+Yupsss, IMEI (International Mobile Equipment Identity) can be used to track a lost cell phone: 
+
+1. IMEI is a unique number that every cell phone device has
+2. The IMEI number cannot be changed
+3. The IMEI remains intact even if the phone runs out of battery, the mobile network is turned off, or the GPS is turned off
+
+To track your phone with IMEI, you can: 
+
+1. Record the phone's IMEI number
+2. Report the lost phone to the police and SIM card provider
+3. The authorities will do the tracking using the IMEI number 
+
+To find your phone's IMEI number, you can:
+
+1. Type *#06# in your phone's “Call” menu
+2. Go to your phone's “Settings” menu and select “About Phone”
+3. On you box phone there is a IMEI 
+
+For successful IMEI tracking, make sure your phone is connected to the internet or GPS and is on. Immediately do the tracking after the cell phone is lost so that the chances of tracking it are greater
+
+## Can IMEI change?
+
+Idk (I don't know) the details yet, but from several articles I've read, it's possible. But this is illegal, there may be impacts, I haven't studied this in detail
+
 # What is BTS?
 
 A base transceiver station (BTS) or a baseband unit[1] (BBU) is a piece of equipment that facilitates wireless communication between user equipment (UE) and a network. UEs are devices like mobile phones (handsets), WLL phones, computers with wireless Internet connectivity, or antennas mounted on buildings or telecommunication towers. The network can be that of any of the wireless communication technologies like GSM, CDMA, wireless local loop, Wi-Fi, WiMAX or other wide area network (WAN) technology.
