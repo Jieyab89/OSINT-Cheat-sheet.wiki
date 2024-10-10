@@ -26,6 +26,106 @@ You can perform several techniques to profile a phone number, note that this is 
 12. Check BANK register on their phone number
 13. Lookup on Telegram or other platform 
 
+# What is SIM card?
+
+![Sim card](https://assets.pikiran-rakyat.com/crop/0x0:0x0/703x0/webp/photo/2021/10/06/3336652715.jpg)
+
+A SIM card (Subscriber Identity Module or Subscriber Identification Module; lit: “Subscriber Identity Module” or ‘Subscriber Identification Module’) is an internal integrated circuit (ICC) physical electronic device that securely identifies and authenticates between a user and a wireless carrier. The subscriber is identified with an IMSI, International Mobile Subscriber Identity, and phone number
+
+## Types of SIM Cards
+
+### GSM
+
+GSM technology stands for Global System for Mobiles, and its foundation can be credited to Bell Laboratories in the 1970s. This technology uses a circuit-switched system and divides each signal of 200 kHz into 8 time slots of 25 kHz, operating in the 900 MHz, 800 MHz, and 1.8 GHz bands. It utilizes narrowband transmission techniques—essentially Time Division Multiple Access (TDMA). Data transfer speeds vary from 64 kbps to 120 kbps.
+
+### CDMA
+
+CDMA stands for Code Division Multiple Access, which describes a communication channel principle that uses spread-spectrum technology and a special encoding scheme, which is a combination of time division multiplexing and frequency division multiplexing.
+
+## What is eSIM?
+
+eSIM or digital SIM is a technology that allows users to use mobile plans without the need to use a physical SIM card. eSIM is a chip that is embedded directly inside an electronic device, such as a smartphone or tablet. Some of the advantages of eSIM compared to a physical SIM card include: 
+
+1. No need to change SIM cards to change numbers 
+
+2. Can store multiple carrier profiles in one device 
+
+3. Easier to switch between networks 
+
+4. Higher security as there is no risk of physical card loss or theft 
+
+5. Smoother connectivity when traveling or using multiple services simultaneously
+
+## How SIM Cards Work
+
+One of the most important functions of a SIM card is to identify you as the original subscriber. So, when you make a call, send a text, or share photos or videos, the SIM informs the phone which network is being used. It also informs the network to bill you for the services you use
+
+This is possible thanks to the IMSI (International Mobile Subscriber Identity) number and an authentication key that validates the IMSI. Think of this as your login details
+
+When you turn on your phone, the IMSI is retrieved from the SIM and sent to your network. Your network then looks up the IMSI in its internal database and also retrieves your IMSI's authentication key
+
+## Functions of a SIM Card
+
+**Identifying Customers**
+
+The IMSI programmed on the SIM card serves as the customer’s identity. Each IMSI is mapped to a phone number and stored in the HLR (Home Location Register) to allow the customer to be identified
+
+**Customer Authentication**
+
+This is the process where, using authentication algorithms on the SIM card, a unique response is provided by each customer based on the IMSI (stored on the SIM) and RAND (provided by the network). By matching this response with a value calculated by the network, legitimate customers gain access to the network and can use services from the mobile service provider. The SIM card becomes a key feature for mobile operation
+
+**Storage**
+
+It stores phone numbers and SMS messages
+
+**Applications**
+
+The SIM Toolkit or the GSM 11.14 standard enables the creation of applications on the SIM, providing basic information about requests and more
+
+## Functions of the PIN on a SIM Card
+
+![image](https://github.com/user-attachments/assets/9f658ca0-c1ce-431d-970a-fb0bdb11f960)
+
+In the image of the SIM card above, you will see it divided into several parts. Did you know that each individual part, called a pin, has its own function?
+
+**Pins on a SIM Card**
+
+**C1 - VCC (Power)**
+
+Function: Provides power supply to the chip inside the SIM card. Without VCC, the chip will not function
+
+**C2 - RST (Reset)**
+
+Function: Used to reset the SIM chip. If the chip needs to be restarted, this reset signal initiates the process
+
+**C3 - CLK (Clock)**
+
+Function: Provides a clock signal for the chip, helping to synchronize internal operations and communication with the mobile device
+
+**C4 - D+ (USB PAD OPTIONAL)**
+
+Function: This pin is for data communication, specifically in USB interface. This pin is optional and can be used if the SIM card supports USB connection
+
+**C5 - GND (Ground)**
+
+Function: Provides a ground path necessary to complete the electrical circuit, ensuring that the device operates safely and stably
+
+**C6 - VPP (Voltage Programming Power)**
+
+Function: Supplies additional power required during the programming of the chip SIM. Typically used when the SIM card is manufactured or updated
+
+**C7 - I/O (Input / Output)**
+
+Function: This pin is used for data communication between the SIM card and the mobile device. It allows the exchange of information, such as sending and receiving data
+
+**C8 - D- (USB PAD OPTIONAL)**
+
+Function: Similar to D+, this is another data communication pin for the USB interface. It is also optional and used if the SIM card supports USB connection
+
+**SIM card in nutshell**
+
+Each pin on a SIM card has a specific function that contributes to the operation and communication between the SIM card and the mobile device. These pins enable the SIM card to perform its tasks in user identification, authentication, and data storage
+
 # What is HLR?
 
 The Home Location Register (HLR) is a database that contains data related to customers authorized to use the Global System for Mobile Communications (GSM) network
