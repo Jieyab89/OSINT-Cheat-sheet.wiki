@@ -113,3 +113,15 @@ Social studies is the study of humans as individuals, communities and societies,
 28. BIAS
 
 Bias is a tendency or preference that influences the way a person thinks, acts or makes decisions. Biases can arise in a variety of contexts, such as in decision-making, judgment of others, or interpretation of information. Biases can be positive or negative, and are often unconscious (a prejudiced presentation of material)
+
+29. FININT 
+
+Financial intelligence is the gathering of information about the financial affairs of entities of interest, to understand their nature and capabilities, and predict their intentions. Generally the term applies in the context of law enforcement and related activities. One of the main purposes of financial intelligence is to identify [financial transactions](https://en.wikipedia.org/wiki/Financial_transaction) that may involve [tax evasion](https://en.wikipedia.org/wiki/Tax_evasion), [money laundering](https://en.wikipedia.org/wiki/Money_laundering) or some other criminal activity
+
+30. VOIP
+
+VoIP stands for Voice over Internet Protocol, a technology that allows users to make voice and video calls over the internet e.g WhatsApp, Discord
+
+32. Linguistics 
+
+Linguistics is the study of language in general, including local languages, Indonesian languages, or foreign languages. Linguistics is also called general linguistics. In linguistics, language is studied with its various aspects, such as Language sounds (phonology), Word forms (morphology), Sentences (syntax), Word meanings (semantics), Language context.
