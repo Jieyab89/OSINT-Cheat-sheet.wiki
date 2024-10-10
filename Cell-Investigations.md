@@ -76,9 +76,9 @@ IMEI (International Mobile Equipment Identity) is a unique serial number consist
 
 ## Can IMEI be tracked? 
 
-```
-Only authorities such as authorities, law enforcement and providers
-```
+>
+>Only authorities such as authorities, law enforcement and providers
+>
 
 Yupsss, IMEI (International Mobile Equipment Identity) can be used to track a lost cell phone: 
 
@@ -99,6 +99,24 @@ To find your phone's IMEI number, you can:
 3. On you box phone there is a IMEI 
 
 For successful IMEI tracking, make sure your phone is connected to the internet or GPS and is on. Immediately do the tracking after the cell phone is lost so that the chances of tracking it are greater
+
+### How it works
+
+1. The IMEI number is a unique 15-digit code that allows law enforcement to locate a phone by triangulating signals from nearby cell towers
+2. Collaboration with mobile network operators e.g (XL, TSEL, IM3). The law enforcers work with mobile network operators to access the network's database and identify the cell tower a device is connected to
+
+### Challenges
+
+1. One challenge is that IMEI numbers can be changed
+2. Legal restrictions. Law enforcement usually needs a warrant based on probable cause to track a cell phone
+
+To help the law enforcers recover a stolen phone, you can provide them with the IMEI number and other technical information. You can also take these steps to protect your phone:
+
+1. Use a strong PIN, passcode, password, or pattern
+2. Set up a tracking app on your phone
+3. Turn off message previews
+4. Back up your phone data regularly
+5. Set up two-factor authentication codes 
 
 ## Can IMEI change?
 
