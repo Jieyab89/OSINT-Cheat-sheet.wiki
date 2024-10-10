@@ -46,7 +46,7 @@ The IMSI uniquely identifies each Subscriber Identity Module (SIM) and serves as
 
 # What is MSISDN
 
-MSISDN (also known as Mobile Station International Subscriber Directory Number) is a list of telephone numbers for each subscription 
+MSISDN (also known as Mobile Station International Subscriber Directory Number aka phone number) is a list of telephone numbers for each subscription e.g +62XXXXXXXXXX
 
 # So what HLR for?
 
