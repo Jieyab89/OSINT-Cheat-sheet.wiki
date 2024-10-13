@@ -8,7 +8,7 @@ Data broker sites obtain information about you in several ways, both on and offl
 
 - Your web browsing history. Every time you use a search engine, a social media app, or other types of app, fill out an online quiz or enter a competition, or visit different websites, you're leaving an electronic trail
 
-- Data brokers use this to build up a picture of who you are. Web tracking installed on most websites collects information about your online activities. Data brokers use web scraping – a small piece of software or script that extracts data from any website – to gather that information.
+- Data brokers use this to build up a picture of who you are. Web tracking installed on most websites collects information about your online activities. Data brokers use web scraping a small piece of software or script that extracts data from any website to gather that information.
 
 - Public sources. This includes birth certificates, marriage licenses, divorce records, voter registration information, court records, bankruptcy records, motor vehicle records, and census data.
 
@@ -31,7 +31,7 @@ Using these different sources, data brokers piece together a wealth of informati
 10. Occupation
 11. Phone number
 12. Email addresses
-13. Buying habits – what you buy, when you buy it, and how much for
+13. Buying habits e.g what you buy, when you buy it, and how much for
 14. Personal interests and hobbies
 
 Potentially they may also know your income levels, some details of your health status, your political views, and any criminal records.
