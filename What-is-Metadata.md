@@ -101,9 +101,12 @@ JSON (JavaScript Object Notation) is a data format used to openly store and exch
 Example 
 
 ```
-  "publishedAt": "2024-07-18T14:11:35Z",
-    "channelId": "UCER4rvDnRBPr_ncYW4UCZjg",
-    "title": "Panas! Husein vs Monique Saling Adu Bukti Soal Pembebasan Sandera | Dua Sisi tvOne",
+{
+    "viewCount": "386536",
+    "likeCount": "5800",
+    "favoriteCount": "0",
+    "commentCount": "11644"
+}
 ```
 
 # Tools 
