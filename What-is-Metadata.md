@@ -1,6 +1,6 @@
 # Metadata
 
-Metadata is information that describes, explains, and facilitates the search, use, or management of data. Metadata can provide context and a deeper understanding of the data. Metadata can provide information such as: The origin of the data, Who created it, The purpose of creating the data 
+Metadata is information that describes, explains, and facilitates the search, use, or management of data. Metadata can provide context and a deeper understanding of the data. Metadata can provide information such as The origin of the data, Who created it, The purpose of creating the data 
 
 ## Example Metadata 
 
@@ -93,6 +93,18 @@ Metadata in IIM provides a way for individuals and organizations to add details 
 3. XMP 
 
 XMP or Extensible Metadata Platform is an XML standard for storing metadata in digital assets, such as photos, videos, and PDFs. XMP was developed by Adobe Systems Inc. and is an ISO standard
+
+4. JSON 
+
+JSON (JavaScript Object Notation) is a data format used to openly store and exchange information, both by humans and machines
+
+Example 
+
+```
+  "publishedAt": "2024-07-18T14:11:35Z",
+    "channelId": "UCER4rvDnRBPr_ncYW4UCZjg",
+    "title": "Panas! Husein vs Monique Saling Adu Bukti Soal Pembebasan Sandera | Dua Sisi tvOne",
+```
 
 # Tools 
 
