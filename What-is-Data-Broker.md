@@ -6,9 +6,13 @@ Data brokers are companies selling personal information about you. Data brokers 
 
 Data broker sites obtain information about you in several ways, both on and offline, connecting the dots to build comprehensive consumer profiles:
 
-Your web browsing history. Every time you use a search engine, a social media app, or other types of app, fill out an online quiz or enter a competition, or visit different websites, you're leaving an electronic trail. Data brokers use this to build up a picture of who you are. Web tracking installed on most websites collects information about your online activities. Data brokers use web scraping – a small piece of software or script that extracts data from any website – to gather that information.
-Public sources. This includes birth certificates, marriage licenses, divorce records, voter registration information, court records, bankruptcy records, motor vehicle records, and census data.
-Commercial sources. Your purchase history – what you’ve bought, when you bought it, how much for, and whether you used a coupon or loyalty card.
+- Your web browsing history. Every time you use a search engine, a social media app, or other types of app, fill out an online quiz or enter a competition, or visit different websites, you're leaving an electronic trail
+
+- Data brokers use this to build up a picture of who you are. Web tracking installed on most websites collects information about your online activities. Data brokers use web scraping – a small piece of software or script that extracts data from any website – to gather that information.
+
+- Public sources. This includes birth certificates, marriage licenses, divorce records, voter registration information, court records, bankruptcy records, motor vehicle records, and census data.
+
+- Commercial sources. Your purchase history, what you’ve bought, when you bought it, how much for, and whether you used a coupon or loyalty card.
 Your consent. When you sign up for things like a store’s loyalty program, you may have given your consent for your data to be shared without necessarily realizing it (unless you read the fine print).
 
 # What information do data brokers collect?
