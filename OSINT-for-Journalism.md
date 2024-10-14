@@ -16,10 +16,12 @@ Open Source Intelligence (OSINT) is a technique of gathering information from pu
 - Check Sources Cross-reference information from multiple reputable sources to confirm its validity.
 - Authenticate Media Use reverse image search and metadata analysis to verify the origin and context of images and videos.
 - Fact-Check Statements Compare statements and claims against publicly available records and data.
+- Must to know the 5W+1H understand the content as well as the context, history and verification of evidence.
 
 4. Monitoring and Alerts
 - Google Alerts Set alerts for specific search terms to get notified about the latest news or articles.
 - RSS Feeds Follow the news feed to keep up to date with the latest news.
+- Create your own tools, make web monitoring to scrapped and own have your own database, store some useful metadata.
 
 5. Context
 
