@@ -32,6 +32,10 @@ You can perform several techniques to profile a phone number, note that this is 
 
 A SIM card (Subscriber Identity Module or Subscriber Identification Module; lit: “Subscriber Identity Module” or ‘Subscriber Identification Module’) is an internal integrated circuit (ICC) physical electronic device that securely identifies and authenticates between a user and a wireless carrier. The subscriber is identified with an IMSI, International Mobile Subscriber Identity, and phone number
 
+## What is ICCID in SIM and eSIM?
+
+ICCID - Integrated circuit card identifierICCID stands for Integrated Circuit Card Identification, which is a unique serial number that identifies a SIM card. It can be seen on the back of the sim card, there are 19-22 digits 
+
 ## Types of SIM Cards
 
 ### GSM
@@ -140,14 +144,6 @@ HLR is a mobile network information database. HLR is an integral component of GS
 
 HLR will never be accurate. HLR will only show the location of the city where the number was issued or registered, not the location where we are now
 
-# What is IMSI? 
-
-The IMSI uniquely identifies each Subscriber Identity Module (SIM) and serves as the primary key for each record in the HLR
-
-# What is MSISDN
-
-MSISDN (also known as Mobile Station International Subscriber Directory Number aka phone number) is a list of telephone numbers for each subscription e.g +62XXXXXXXXXX
-
 # So what HLR for?
 
 1. HLR is updated whenever the SIM is transferred to another location area
@@ -161,6 +157,14 @@ MSISDN (also known as Mobile Station International Subscriber Directory Number a
 5. If the recipient appears in another MSC (for example, when traveling to another city), they still receive the message because the MSC notifies the HLR once the recipient is detected within its jurisdiction
 
 6. Other mobile components actively working with the HLR include the Gateway Mobile Switching Center (G-MSC), Visitor Location Register (VLR), and Authentication Center (AUC)
+
+# What is IMSI? 
+
+The IMSI uniquely identifies each Subscriber Identity Module (SIM) and serves as the primary key for each record in the HLR
+
+# What is MSISDN
+
+MSISDN (also known as Mobile Station International Subscriber Directory Number aka phone number) is a list of telephone numbers for each subscription e.g +62XXXXXXXXXX
 
 # What is IMEI?
 
@@ -324,3 +328,4 @@ VLR, IMSI, MSISDN, MRSN, Signaling, Teclo, VOIP, GSM, MCC, MSIN, SS7, HLR, VOIP,
 - [mcc and mnc](https://www.mcc-mnc.com/)
 - [ss7](https://www.slideshare.net/HandhikaYP/signaling-system-7-ss7-telekomunikasi)
 - [How can I find a Google account by phone number?](https://www.aware-online.com/en/how-can-i-find-a-google-account-by-phone-number/)
+- [SNIFING GSM IMSI CATCHER](https://medium.com/@boluksadettin_77351/sniffing-gsm-data-with-simple-imsi-catcher-and-gr-gsm-d5d23ffdebcf)
