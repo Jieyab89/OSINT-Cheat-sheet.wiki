@@ -245,6 +245,7 @@ Searching data flight record you can also check detail log and export in kml or 
 Half-duplex is a communication mode in which data can be sent and received, but not simultaneously. That is, devices in the network can take turns to send and receive signals, but cannot do so at the same time. Example:
 
 **Walkie-talkie: Users must press a button to speak, and they must release it to listen**
+
 **Radio: Radio stations can transmit information, but listeners cannot transmit information back at the same time**
 
 2. Full-Duplex
@@ -264,7 +265,9 @@ Simplex is a mode where data can only be sent in one direction. There is no abil
 In a networking context, half-duplex mode is often used in systems where two directions of communication are required, but not necessarily simultaneous. Here are some characteristics and applications of half-duplex networks:
 
 **Bandwidth Savings: Since only one direction is active at a time, half-duplex can save network bandwidth**
+
 **Simple Usage: Often used in simpler communication systems such as two-way radios**
+
 **LAN Networks: Some local networks (LANs) use half-duplex mode, especially in older devices, such as hubs**
 
 ### Pro and Cons 
@@ -272,11 +275,13 @@ In a networking context, half-duplex mode is often used in systems where two dir
 Pro
 
 * Simple and easier to implement
+
 * Reduced chances of data collisions as only one direction is active at a time
 
 Cons 
 
 * Slower communication speed compared to full-duplex as devices have to take turns in transmitting data
+
 * Inefficient for applications that require simultaneous communication
 
 ## Signal Type
@@ -302,6 +307,7 @@ Signals transmitted via radio waves at various frequencies. These signals cover 
 The process by which information is inserted into the carrier wave. Some commonly used modulation techniques are:
 
 * QAM (Quadrature Amplitude Modulation): Used in LTE to increase data capacity
+
 * PSK (Phase Shift Keying): Often used in digital communication systems
 
 6. Cell Selection Signal
@@ -385,7 +391,9 @@ Wi-Fi is a wireless networking technology that allows devices to connect and com
 ## Components of a Wi-Fi Network
 
 * Access Point (AP) A device that provides a wireless connection for other devices, such as a router. Access points connect devices to wired networks
+
 * Router a device that directs data traffic between a local network (LAN) and the internet. Wi-Fi routers combine the functions of routers and access points
+
 * Client Devices devices that connect to Wi-Fi networks, such as laptops, smartphones, tablets, and IoT devices
 
 ## Frequency 
@@ -395,16 +403,23 @@ Frequency: Wi-Fi operates at two main frequencies, 2.4 GHz and 5 GHz. The 2.4 GH
 **Standards: Some common Wi-Fi standards include:**
 
 * 802.11b: Speeds up to 11 Mbps (2.4 GHz)
+
 * 802.11g: Speeds up to 54 Mbps (2.4 GHz)
+
 * 802.11n: Up to 600 Mbps (2.4 GHz and 5 GHz)
+
 * 802.11ac: Speeds of up to several Gbps (5 GHz)
+
 * 802.11ax (Wi-Fi 6): Further improvements in speed, efficiency, and capacity
 
 ## Wi-Fi Network Security
 
 * WEP (Wired Equivalent Privacy): An early encryption method that is now considered insecure
+
 * WPA (Wi-Fi Protected Access): A more secure encryption method than WEP
+
 * WPA2: An upgrade from WPA with a stronger encryption algorithm
+
 * WPA3: The latest standard that offers better security and protection against attacks
 
 ## Case Study 
