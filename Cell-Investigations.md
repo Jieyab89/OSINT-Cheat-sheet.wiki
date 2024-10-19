@@ -329,3 +329,4 @@ VLR, IMSI, MSISDN, MRSN, Signaling, Teclo, VOIP, GSM, MCC, MSIN, SS7, HLR, VOIP,
 - [ss7](https://www.slideshare.net/HandhikaYP/signaling-system-7-ss7-telekomunikasi)
 - [How can I find a Google account by phone number?](https://www.aware-online.com/en/how-can-i-find-a-google-account-by-phone-number/)
 - [SNIFING GSM IMSI CATCHER](https://medium.com/@boluksadettin_77351/sniffing-gsm-data-with-simple-imsi-catcher-and-gr-gsm-d5d23ffdebcf)
+- [osmocom](https://osmocom.org/projects)
