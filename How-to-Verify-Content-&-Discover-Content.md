@@ -6,7 +6,7 @@ In the search for content, there is a need for verification, is it true or not? 
 
 ## How to Verify Content & Discover Content in Social Media 
 
-[Verify flow SOCMINT](https://www.bellingcat.com/app/uploads/2021/10/image21.png)
+![Verify flow SOCMINT](https://github.com/user-attachments/assets/479e72f6-3453-4c0b-aa66-d60614ce0726)
 
 ### First steps
 When looking at media shared online, it is helpful to be aware of some basic fact-checking principles to look for.
@@ -142,3 +142,6 @@ Detecting and verifying synthetic media is a complex task. Fast advancements in 
 - https://www.dw.com/en/fact-check-how-do-i-spot-a-deepfake/a-60029650
 - https://www.howtoverify.info/Image
 - https://www.bellingcat.com/resources/2021/11/01/a-beginners-guide-to-social-media-verification/
+- https://datajournalism.com/read/handbook/verification-3
+- https://researchguides.journalism.cuny.edu/factchecking-verification/UGC-verification
+- https://firstdraftnews.org/
