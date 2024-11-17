@@ -4,6 +4,33 @@
 
 In the search for content, there is a need for verification, is it true or not? You can apply **5W+1H** if you have studied **Bahasa Indonesian** subjects at school then you are familiar with this term. If you want to know more check [Intel Base Knowledge Jieyaboo](https://github.com/Jieyab89/OSINT-Cheat-sheet/wiki/Intelligence-Base-&-Knowledge-Base) Here's how to verify some content
 
+## How to Verify Content & Discover Content in Social Media 
+
+[Verify flow SOCMINT](https://www.bellingcat.com/app/uploads/2021/10/image21.png)
+
+### First steps
+When looking at media shared online, it is helpful to be aware of some basic fact-checking principles to look for.
+
+### 1. Originality
+
+During most high profile news incidents, a number of photographs and videos will appear online. Amongst these are likely to be misleading, recycled images and sometimes even outright fakes. It is therefore important to ascertain the originality of the media shared. For example, has a picture been repurposed or used before? Reverse image search platforms, which we will discuss later, are extremely simple to use and can quickly help uncover previous uses of an image online.  
+
+### 2. Who is the source of the photo or video online?
+
+Consider who the source of the photo or video is, what platform it was posted on and whether this may influence the veracity of the content. Was it posted on a site with poor moderation standards? Is the poster an anonymous individual or do they appear to be a real person? Have they posted about conspiracies previously? What do the responses to the post say and do they show a different side to the story? 
+
+### 3. Where was the photo or video taken?
+
+This is an expansive topic and is an important component of the work we do at Bellingcat. But if it can be proven that an event took place at a location separate to that claimed in a video, there is a good chance we can verify the information it contains is false. A guide to geolocation can be found [here](https://www.bellingcat.com/resources/how-tos/2014/07/09/a-beginners-guide-to-geolocation/). 
+
+### 4. When was the photo or video captured?
+
+Once a location has been established, chronolocation helps us to determine the time an event happened. If it can be proven that a video or image was taken at a time long before or after that which is claimed in a post, there is a good chance we can verify its claims as false. A guide to chronolocation can be found [here](https://medium.com/quiztime/lining-up-shadows-2351ae106cec).
+
+### 5. Why was it captured? 
+
+People post media online for all kinds of reasons. Some may be genuine but others may be doing so to further a political or personal viewpoint. It is important to understand the motivation behind posts. For example, if a post has been made by someone who has a history of posting about misinformation, conspiracies or from a heavily biased viewpoint, it is wise to exercise caution and carry out further checks as to the veracity of what they are posting.
+
 # Video
 
 The video verification process involves answering the following questions:
@@ -114,3 +141,4 @@ Detecting and verifying synthetic media is a complex task. Fast advancements in 
 
 - https://www.dw.com/en/fact-check-how-do-i-spot-a-deepfake/a-60029650
 - https://www.howtoverify.info/Image
+- https://www.bellingcat.com/resources/2021/11/01/a-beginners-guide-to-social-media-verification/
