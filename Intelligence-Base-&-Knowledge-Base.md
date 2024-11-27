@@ -124,4 +124,24 @@ VoIP stands for Voice over Internet Protocol, a technology that allows users to 
 
 32. Linguistics 
 
-Linguistics is the study of language in general, including local languages, Indonesian languages, or foreign languages. Linguistics is also called general linguistics. In linguistics, language is studied with its various aspects, such as Language sounds (phonology), Word forms (morphology), Sentences (syntax), Word meanings (semantics), Language context.
+Linguistics is the study of language in general, including local languages, Indonesian languages, or foreign languages. Linguistics is also called general linguistics. In linguistics, language is studied with its various aspects, such as Language sounds (phonology), Word forms (morphology), Sentences (syntax), Word meanings (semantics), Language context
+
+33. Chronolocation 
+
+Chronolocation refers to a way of mapping or relating an event or occurrence to the time and place where it happened. To describe an event or phenomenon that happened in a certain place and time
+
+34. Facade 
+
+Facade is the outer part of a building, usually referring to the front, but the facade can also refer to the sides and back. The facade includes elements such as walls, windows, doors, decorations, and materials used, and is often the most prominent element in forming the first impression of a building
+
+35. Explosive ordnance (EO) 
+
+EO is a term used to refer to various types of weapons or devices that contain explosives and are designed to explode or cause damage when triggered. Explosive ordnance includes a number of devices that can be found in military or war contexts
+
+36. UXO (Unexploded Ordnance) 
+
+UXO is a term that refers to explosive devices that have not exploded or failed to detonate as intended, and remain dangerous even when inactive. UXO can be any type of weapon or device used in warfare or military activity, such as a bomb, grenade, artillery shell, landmine or rocket 
+
+37. Euphoria 
+
+Euphoria is an emotional state characterized by feelings of ecstasy, excessive happiness, or overwhelming joy
