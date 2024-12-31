@@ -445,3 +445,4 @@ You need to spend money to make monitoring tools such as ships and planes or if 
 - https://www.youtube.com/watch?v=8eJk0zij1iM
 - https://p2ti.uma.ac.id/apa-bedanya-half-duplex-dan-full-duplex/
 - https://id.wikipedia.org/wiki/Duplex
+- https://wiki.wireshark.org/VoIP_calls
