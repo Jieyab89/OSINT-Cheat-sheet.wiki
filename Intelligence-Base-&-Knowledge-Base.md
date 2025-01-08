@@ -145,3 +145,7 @@ UXO is a term that refers to explosive devices that have not exploded or failed 
 37. Euphoria 
 
 Euphoria is an emotional state characterized by feelings of ecstasy, excessive happiness, or overwhelming joy
+
+38. Psychological Operations (PsyOps) 
+
+Psychological Operations is a strategy used to influence the thoughts, emotions, and behaviors of individuals or specific groups, with the aim of achieving military or political advantages. PsyOps involves the use of information, propaganda, and communication techniques to influence the perceptions and attitudes of adversaries or even the general public
