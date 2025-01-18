@@ -152,4 +152,8 @@ Psychological Operations is a strategy used to influence the thoughts, emotions,
 
 39. Buzzer 
 
-A "buzzer" is a person or group who actively promotes or spreads specific messages, opinions, or content on social media platforms to influence public opinion, support a political candidate or party, promote a brand, or sway a particular audience. In essence, a buzzer acts as an online influencer or paid promoter who may share posts, tweets, or videos in a way that amplifies a particular narrative or agenda. This practice is often seen in political campaigns, product promotions, or public relations efforts, where buzzers may be paid or hired to generate attention and engagement through social media.
+A "buzzer" is a person or group who actively promotes or spreads specific messages, opinions, or content on social media platforms to influence public opinion, support a political candidate or party, promote a brand, or sway a particular audience. In essence, a buzzer acts as an online influencer or paid promoter who may share posts, tweets, or videos in a way that amplifies a particular narrative or agenda. This practice is often seen in political campaigns, product promotions, or public relations efforts, where buzzers may be paid or hired to generate attention and engagement through social media
+
+40. Sketches 
+
+Sketches refer to drawings or illustrations made to depict individuals or objects relevant to an intelligence operation or investigation. It can be a drawing of a person's face (facial sketch), a map, or a diagram depicting a location, building, or other significant object. They are used to assist intelligence agents in identifying individuals or understanding a particular situation based on the information that has been gathered
