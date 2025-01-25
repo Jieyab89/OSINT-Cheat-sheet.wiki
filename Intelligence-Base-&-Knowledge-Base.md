@@ -112,7 +112,7 @@ Social studies is the study of humans as individuals, communities and societies,
 
 28. BIAS
 
-Bias is a tendency or preference that influences the way a person thinks, acts or makes decisions. Biases can arise in a variety of contexts, such as in decision-making, judgment of others, or interpretation of information. Biases can be positive or negative, and are often unconscious (a prejudiced presentation of material)
+Bias is a tendency or preference that influences the way a person thinks, acts or makes decisions. Biases can arise in a variety of contexts, such as in decision-making, judgment of others, or interpretation of information. Biases can be positive or negative, and are often unconscious (a prejudiced presentation of material) It should be emphasized that everyone has BIAS, our role is to study so as not to get carried away with our own BIAS, there are factors such as environment, point of view and other things. We should not be complacent about being stupid or anything with the BIAS we have
 
 29. FININT 
 
@@ -157,3 +157,7 @@ A "buzzer" is a person or group who actively promotes or spreads specific messag
 40. Sketches 
 
 Sketches refer to drawings or illustrations made to depict individuals or objects relevant to an intelligence operation or investigation. It can be a drawing of a person's face (facial sketch), a map, or a diagram depicting a location, building, or other significant object. They are used to assist intelligence agents in identifying individuals or understanding a particular situation based on the information that has been gathered
+
+41. Slang
+
+Slang is a seasonal, unofficial language variety used by teenagers or certain social groups for internal communication with the intention that non-members of the group will not understand. You can check at in the Slang dictionary or Slang language in the region
