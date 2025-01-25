@@ -161,3 +161,11 @@ Sketches refer to drawings or illustrations made to depict individuals or object
 41. Slang
 
 Slang is a seasonal, unofficial language variety used by teenagers or certain social groups for internal communication with the intention that non-members of the group will not understand. You can check at in the Slang dictionary or Slang language in the region
+
+42. Integrity 
+
+Integrity is a trait or state that shows complete unity, honesty, and authority. Integrity can also be defined as consistency between one's words, beliefs, and actions
+
+43. Unique Data 
+
+Unique Data mean in searching for data or information, specify unique data such as time, region, posture, telephone number, identity, email address or brand or other things that unique, some of these things will be useful for narrowing down information so that it is not too broad
