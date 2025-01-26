@@ -169,3 +169,21 @@ Integrity is a trait or state that shows complete unity, honesty, and authority.
 43. Unique Data 
 
 Unique Data mean in searching for data or information, specify unique data such as time, region, posture, telephone number, identity, email address or brand or other things that unique, some of these things will be useful for narrowing down information so that it is not too broad
+
+44. Hunch (feeling)
+
+A hunch is a person's ability to sense what will happen in the future. It can also be defined as intuition or innate knowledge. 
+Hunches can arise after seeing circumstances, indications, or signs. It can be a feeling or a gut feeling that comes before something happens
+
+45. Pun 
+
+A pun is a play on words that changes the meaning of a word or phrase into a new one, resulting in a different meaning from the original. It is often used to convey humor, satire, or jokes. Even to censor or avoid information, for example from a wiretap, it can usually be translated into typos, emojis or words that only the community understands like a code or morse
+
+46. Instincts 
+
+Instincts are patterns of behavior that are inborn and not learned. Instinct is also called instinct or garizah. 
+Instincts have several functions, including: Adapting to the environment, Survival, Breeding. Strong instincts can help a person make better decisions and avoid adverse situations. We often use instinct and guesswork when searching for information
+
+47. Provocation 
+
+Provocation is an act or behavior done intentionally to trigger an emotional reaction, controversy, or debate. Provocation can also be defined as the act of inciting or manipulating someone
