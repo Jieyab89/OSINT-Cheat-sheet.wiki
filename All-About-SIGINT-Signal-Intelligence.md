@@ -237,7 +237,6 @@ Searching data flight record you can also check detail log and export in kml or 
 
 ![image](https://github.com/user-attachments/assets/048e8275-7462-4750-9be8-a8cb5f841e73)
 
-
 ## Signals in Telecommunications
 
 1. Half-Duplex
@@ -379,6 +378,8 @@ The fourth generation (4G) of mobile networks, LTE offers significantly higher d
 A technology used in 5G networks. NR is designed to increase capacity and speed, and support more and faster connections for connected devices
 
 ## Case Study 
+
+https://wiki.wireshark.org/VoIP_calls 
 
 https://github.com/Jieyab89/OSINT-Cheat-sheet/wiki/Cell-Investigations
 
