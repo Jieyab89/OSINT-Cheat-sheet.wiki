@@ -10,7 +10,11 @@ Tracking a phone or cell number is very difficult only for the authorities, you 
 
 On this case you can use like sigploit for simulation or other tool, you can see on the refference on the bottom 
 
-*There is hardware like bladerf 
+*There is hardware like bladerf. List of hardware 
+
+- [OSINT-Cheat-sheet-osint-for-red-team](https://github.com/Jieyab89/OSINT-Cheat-sheet#osint-for-red-team)
+- [RFSec-ToolKit](https://github.com/cn0xroot/RFSec-ToolKit?tab=readme-ov-file) 
+- [osmocom](https://osmocom.org/projects/baseband/wiki/Hardware)
 
 ## What You Can Do?
 
