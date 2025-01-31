@@ -1,6 +1,6 @@
 # OSINT Cell or Phone Number Profiling 
 
-Tracking a phone or cell number is very difficult only for the authorities, you cannot do it because there is no access to data and information from these protocols such as GSM, LTE, UMTS and law. You can do that but in a small radius or frequency (certain) For example 
+Tracking a phone or cell number is very difficult only for the authorities, you cannot do it because there is no access to data and information from these protocols such as GSM, LTE, UMTS and law then ethic. You can do that but in a small radius or frequency (certain), as for networks such as 4G, LTE, 5G have encryption so it is difficult to intercept. For example 
 
 **HackRF:** HackRF One is an SDR (Software-Defined Radio) device that can capture and transmit signals from 1 MHz to 6 GHz. This means it can capture signals from most radio frequencies used in mobile communications, including GSM, UMTS, LTE, and 5G. HackRF is more advanced and has a wider frequency range compared to RTL-SDR, as well as transmission capabilities, allowing for further experimentation
 
@@ -13,7 +13,7 @@ On this case you can use like sigploit for simulation or other tool, you can see
 You can perform several techniques to profile a phone number, note that this is not tracking a location in real time but you can find information about the phone number such as who owns it? Where are they registered? Is this number still active? If you find a number then you can do as below:
 
 1. Phone number lookup like reverse phone number and other 
-2. Check the contact name on the phone book, get contact, true call or other 
+2. Check the contact name on the phone book (yellow pages), get contact, true call or other 
 3. Check the e wallet 
 4. Check the reset password on social media or email address 
 5. HLR lookup
@@ -25,6 +25,7 @@ You can perform several techniques to profile a phone number, note that this is 
 11. Carrier info such as what is provider, MNC, MCC and country 
 12. Check BANK register on their phone number
 13. Lookup on Telegram or other platform 
+14. Chek the digits phone number comes from? For example, Indonesiam Semarang on the island of Central Java or a phone number from a government or private institution
 
 # What is SIM card?
 
