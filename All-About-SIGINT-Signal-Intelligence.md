@@ -383,6 +383,8 @@ https://wiki.wireshark.org/VoIP_calls
 
 https://github.com/Jieyab89/OSINT-Cheat-sheet/wiki/Cell-Investigations
 
+https://www.p1sec.com/blog/presenting-qcsuper-a-tool-for-capturing-your-2g-3g-4g-air-traffic-on-qualcomm-based-phones
+
 # Wireless Fidelit Signal 
 
 ![image](https://github.com/user-attachments/assets/4e6033fe-1182-4e0f-ae47-b1dec7632d17)
