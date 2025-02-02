@@ -339,3 +339,4 @@ VLR, IMSI, MSISDN, MRSN, Signaling, Teclo, VOIP, GSM, MCC, MSIN, SS7, HLR, VOIP,
 - [How can I find a Google account by phone number?](https://www.aware-online.com/en/how-can-i-find-a-google-account-by-phone-number/)
 - [SNIFING GSM IMSI CATCHER](https://medium.com/@boluksadettin_77351/sniffing-gsm-data-with-simple-imsi-catcher-and-gr-gsm-d5d23ffdebcf)
 - [osmocom](https://osmocom.org/projects)
+- [QCSUPER: A tool for capturing your 2G/3G/4G air traffic on QUALCOMM-based phones](https://forum.seccodeid.com/d/presenting-qcsuper-a-tool-for-capturing-your-2g-3g-4g-air-traffic-on-qualcomm-based-phones)
