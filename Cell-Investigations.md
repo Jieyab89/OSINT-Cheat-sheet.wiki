@@ -340,3 +340,6 @@ VLR, IMSI, MSISDN, MRSN, Signaling, Teclo, VOIP, GSM, MCC, MSIN, SS7, HLR, VOIP,
 - [SNIFING GSM IMSI CATCHER](https://medium.com/@boluksadettin_77351/sniffing-gsm-data-with-simple-imsi-catcher-and-gr-gsm-d5d23ffdebcf)
 - [osmocom](https://osmocom.org/projects)
 - [QCSUPER: A tool for capturing your 2G/3G/4G air traffic on QUALCOMM-based phones](https://forum.seccodeid.com/d/presenting-qcsuper-a-tool-for-capturing-your-2g-3g-4g-air-traffic-on-qualcomm-based-phones)
+- [GPRS & GGSN](https://en.wikipedia.org/wiki/GPRS_core_network)
+- [Signalling based trace activation from SGSN towards GGSN](https://patents.google.com/patent/EP2051548A1/en)
+- [GSM Arch Network](https://mobilepacketcore.com/gprs-network-architecture/)
