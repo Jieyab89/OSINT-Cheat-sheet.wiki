@@ -343,3 +343,5 @@ VLR, IMSI, MSISDN, MRSN, Signaling, Teclo, VOIP, GSM, MCC, MSIN, SS7, HLR, VOIP,
 - [GPRS & GGSN](https://en.wikipedia.org/wiki/GPRS_core_network)
 - [Signalling based trace activation from SGSN towards GGSN](https://patents.google.com/patent/EP2051548A1/en)
 - [GSM Arch Network](https://mobilepacketcore.com/gprs-network-architecture/)
+- [OsmoGGSN](https://ftp.osmocom.org/docs/osmo-ggsn/master/osmoggsn-vty-reference.pdf)
+- [OsmocomGGSN User Manual](https://ftp.osmocom.org/docs/osmo-ggsn/master/osmoggsn-usermanual.pdf)
