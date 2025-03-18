@@ -187,3 +187,7 @@ Instincts have several functions, including: Adapting to the environment, Surviv
 47. Provocation 
 
 Provocation is an act or behavior done intentionally to trigger an emotional reaction, controversy, or debate. Provocation can also be defined as the act of inciting or manipulating someone
+
+48. Sentiment analysis
+
+Sentiment analysis is the process of analyzing digital text to determine whether the emotional tone of the message is positive, negative, or neutral. Today, companies have large volumes of text data such as emails, customer support chat transcripts, social media comments, and reviews. It used by Journalist and news portal or other things 
