@@ -191,3 +191,7 @@ Provocation is an act or behavior done intentionally to trigger an emotional rea
 48. Sentiment analysis
 
 Sentiment analysis is the process of analyzing digital text to determine whether the emotional tone of the message is positive, negative, or neutral. Today, companies have large volumes of text data such as emails, customer support chat transcripts, social media comments, and reviews. It used by Journalist and news portal or other things 
+
+49. UAV (Unmanned Aerial Vehicle)
+
+A UAV (Unmanned Aerial Vehicle) is an unmanned aircraft used to fly in the air and collect data or images. In the context of OSINT (Open Source Intelligence), these UAVs are used to collect information from the sky, such as pictures or videos of a place, which can be analysed to find out things
