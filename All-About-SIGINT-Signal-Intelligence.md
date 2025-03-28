@@ -431,6 +431,10 @@ Trace SSID with Wigle
 
 ![image](https://github.com/user-attachments/assets/26bde054-1eb8-4c96-b38f-8a5aad5cf163)
 
+Other 
+
+[OSINT: Tracking the Suspect's Precise Location Using Wigle.net](https://www.hackers-arise.com/post/osint-tracking-the-suspect-s-precise-location-using-wigle-net)
+
 ### Where data come from in Wigle?
 
 The data on Wigle.net comes from the contributions of (open source) users who scan Wi-Fi networks using the Wigle app. Users collect information such as SSID, signal strength, and location when they connect or scan a network
