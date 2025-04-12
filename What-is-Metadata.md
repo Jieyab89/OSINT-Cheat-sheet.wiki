@@ -109,6 +109,10 @@ Example
 }
 ```
 
+# Metadata in a Nutshell
+
+Other metadata is very diverse. Metadata is a fingerprint or signature (Sign) regarding the information that will be extracted, for example metadata in social media contains timestamp, reaction, username, location, user agent, device info and IP address and others. Well, this can be called metadata for its respective formats, there are JSON, XML and others depending on the platform. You can perform data extraction for information searches and narrow down the information with the aim of finding clues in investigations.
+
 # Tools 
 
 1. Exiftool 
