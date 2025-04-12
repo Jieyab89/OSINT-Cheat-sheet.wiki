@@ -48,7 +48,8 @@ Example:
 
 If your domain is example.com, the MX record might say:
 
-10 mail.example.com
+**10 mail.example.com**
+
 
 This means all emails sent to @example.com will go to the server mail.example.com.
 
@@ -68,7 +69,8 @@ DKIM (which checks if the email was changed in transit)
 
 Example DMARC record:
 
-_dmarc.example.com  IN  TXT  "v=DMARC1; p=reject; rua=mailto:report@example.com"
+**_dmarc.example.com  IN  TXT  "v=DMARC1; p=reject; rua=mailto:report@example.com"**
+
 This means:
 
 Use DMARC version 1.
