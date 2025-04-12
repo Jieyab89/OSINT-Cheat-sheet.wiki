@@ -23,6 +23,7 @@ Note that you need to know the email address or username or phone number or fing
 At this point it is the same as before, you need to understand the concept of web programming and the business flow of your platofrm or target site and pentesting, there are many sites or platforms such as social media that we can collect usernames, this cool name is username enumatrion, we can find out whether the username is registered or not? Then try using a password reset or advanced search to find the email address and phone number of the account owner, if found then valid. Example 
 
 https://portswigger.net/burp/documentation/desktop/testing-workflow/authentication-mechanisms/guessing-usernames-for-known-users
+
 https://portswigger.net/burp/documentation/desktop/testing-workflow/authentication-mechanisms/enumerating-usernames 
 
 4. Email permutation
@@ -46,7 +47,6 @@ An MX record is a DNS setting that tells where emails for your domain should be 
 Example:
 
 If your domain is example.com, the MX record might say:
-
 
 10 mail.example.com
 
@@ -80,6 +80,7 @@ Send reports to report@example.com.
 Conclusion 
 
 MX record = Where your email goes.
+
 DMARC = How to protect your email from being used by spammers or hackers.
 
 ![image](https://github.com/user-attachments/assets/6bb80535-4ecc-4fa1-a2d3-da7a700656c3)
