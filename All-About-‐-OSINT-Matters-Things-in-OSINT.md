@@ -44,4 +44,8 @@ Desc
 
 Desc
 
+- Captcha and Rate limiting 
+
+Desc about http request and header 
+
 Please patient i will added soon 
