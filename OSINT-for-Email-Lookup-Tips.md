@@ -4,7 +4,7 @@ There are various ways, to search for an email address, such as social media, wh
 
 1. Data breach
 
-Data breach, as we know. A data breach can be used to find detailed information, the impact of a data breach is very broad depending on the content of the data. In many cases there are addresses, full names, cell phone numbers and email addresses. You can use breach data to search for information, there are lots of data brokers that you can use or you can search for the breach data yourself through forums, darknet or darkweb sites and others. For example like this 
+Data breach, as we know. A data breach can be used to find detailed information, the impact of a data breach is very broad depending on the content of the data. In many cases there are addresses, full names, cell phone numbers and email addresses. You can use data breach to search for information, there are lots of data brokers that you can use or you can search for the data breach yourself through forums, darknet or darkweb sites and others. For example like this 
 
 ![image](https://github.com/user-attachments/assets/097971c7-6878-4fd8-bfd4-d486a4fcd65b)
 
@@ -12,7 +12,7 @@ Customize it to your target, and always be careful with the data breach disclosu
 
 2. Reset password function 
 
-You can take advantage of the password reset on each platrofm or target site that you want to collect. It should be noted that this requires research and knowledge of web programming and IT security, you must find endpoints and do research such as pentesting and then you use it to match the email address connected to whose account? Who owns it. Many social media platforms give us information about whether the email address is registered or not or if you have a lot of money you can buy APIs on each of these platforms or buy OSINT platforms, but if you have your own expertise you can create your own microservice and then input it into postman. Example like this 
+You can take advantage of the password reset on each platrofm or target site that you want to collect. It should be noted that this requires research and knowledge of web programming and IT security, you must find endpoints and do research such as pentesting and then you use it to match the email address connected to whose account? Who owns it. Many social media platforms give us information about whether the email address is registered or not or if you have a lot of money you can buy APIs on each of these platforms or buy OSINT platforms, but if you have your own expertise you can create your own microservice and then input it into postman or create your automation tool like email finder. Example like this 
 
 ![image](https://github.com/user-attachments/assets/518950cd-db02-4d20-b1c0-eb9c85d10fcc)
 
@@ -28,13 +28,15 @@ https://portswigger.net/burp/documentation/desktop/testing-workflow/authenticati
 
 4. Email permutation
 
-You can search using email permutation, if you have found a username then when looking at the response it turns out to be censored like t***@gmail.com well you can use the email permutator to find which is probably a valid email
+You can search using email permutation, if you have found a username then when looking at the response it turns out to be censored like t***@gmail.com well you can use the email permutator to find which is probably a valid email, you can check by brute force or manually from the result (check the image)
 
 ![image](https://github.com/user-attachments/assets/538dd98d-1d12-4b88-9f05-1a2e0df975bf)
 
 It should be noted, you need to understand what the format of each platofrm or email server is like, for example, if the email address is connected to AD, it usually has a format such as first name.last name then followed by a domain, such as Microsoft email or business email for example. 
 
-test.wagyu@suyab.local
+username "test jieyab wagyu"
+Domain "suyab.local"
+email "test.wagyu@suyab.local"
 
 5. Check MX and DMARC 
 
@@ -85,11 +87,11 @@ MX record = Where your email goes.
 
 DMARC = How to protect your email from being used by spammers or hackers.
 
-![image](https://github.com/user-attachments/assets/6bb80535-4ecc-4fa1-a2d3-da7a700656c3)
+![image](https://github.com/user-attachments/assets/e844c578-283a-495e-b6ab-acacdb445227)
 
 6. Scrapping
 
-You can use web scrapping to search for email addresses on the internet. For this point, you need to know about programming and HTTP because each site has security such as WAF and other things, so you need to understand details about computers or IT security. Example 
+You can use web scrapping to search for email addresses on the internet. For this point, you need to know about programming and HTTP because each site has security such as WAF and other things, so you need to understand details about computers or IT security. Example code 
 
 ```
 import requests
@@ -113,7 +115,7 @@ for email in unique_emails:
     print(email)
 ```
 
-7. Data broker or platform 
+7. Data broker or OSINT platform 
 
 You can use the broker's data as well as the available OSINT tools platform. If you have more money you can subscribe to the OSINT tools available. As for the free ones like GHUNT, Holehe and others you can search for them in my repo
 
