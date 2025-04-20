@@ -195,3 +195,7 @@ Sentiment analysis is the process of analyzing digital text to determine whether
 49. UAV (Unmanned Aerial Vehicle)
 
 A UAV (Unmanned Aerial Vehicle) is an unmanned aircraft used to fly in the air and collect data or images. In the context of OSINT (Open Source Intelligence), these UAVs are used to collect information from the sky, such as pictures or videos of a place, which can be analysed to find out things
+
+50. Small Arms and Light Weapons (SALW)
+
+SALW stands for “Small Arms and Light Weapons”, which refers to various types of light weapons that can be carried and used by one or two people. The term is often used in the context of global security and stability, especially in relation to the circulation of illegal weapons and their negative impacts. 
