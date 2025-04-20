@@ -31,9 +31,10 @@ You can perform several techniques to profile a phone number, note that this is 
 9. Dork the phone number 
 10. Search phone number on social media 
 11. Carrier info such as what is provider, MNC, MCC and country 
-12. Check BANK register on their phone number
-13. Lookup on Telegram or other platform 
-14. Chek the digits phone number comes from? For example, Indonesiam Semarang on the island of Central Java or a phone number from a government or private institution
+12. Check bank register on their phone number
+13. Lookup on Telegram account or other platform sosial media (maybe you can use bot, or search manual on each platform)
+14. Chek the digits phone number comes from? For example, Indonesian Semarang on the island of Central Java or a phone number from a government or private institution 
+15. Check on OSINT platform tools (in my case there is a unique you can found the owner phone number or information about the phone number in OSINT tools)
 
 # What is SIM card?
 
