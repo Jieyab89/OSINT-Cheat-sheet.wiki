@@ -44,6 +44,10 @@ For example, if you are researching the influence of the VOC on local government
 
 - You can avoid repetition and contribute new value to your research.
 
+# Science and Argiculture
+
+You can do science research with historical data, such as previous research knowledge, formulas, artifacts, evidence that has been stored in the past. This is useful for completing your research data by utilizing ancient data. Then in the world of argiculture you can also use it for needs about nature, such as climate, topography in antiquity, for example, such as the use of previous satellite data that has been captured to search for data or climate in an area to determine what plants are suitable or recognize topography in an area, this can be used by scientists, scientists and geographers.  
+
 Notes
 
 I will add resources about this history, for data search, history and sources that you can read. And other case on here OK
