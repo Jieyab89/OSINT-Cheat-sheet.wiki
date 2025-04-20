@@ -445,6 +445,7 @@ You need to spend money to make monitoring tools such as ships and planes or if 
  
 # Reff 
 
+- https://archive.ph/2NO9h
 - https://id.wikipedia.org/wiki/Sistem_Identifikasi_Otomatis
 - https://id.wikipedia.org/wiki/Sistem_pengawasan_tergantung_otomatis%E2%80%93siaran
 - https://id.wikipedia.org/wiki/Registrasi_pesawat
