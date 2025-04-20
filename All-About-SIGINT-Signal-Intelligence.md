@@ -453,3 +453,4 @@ You need to spend money to make monitoring tools such as ships and planes or if 
 - https://p2ti.uma.ac.id/apa-bedanya-half-duplex-dan-full-duplex/
 - https://id.wikipedia.org/wiki/Duplex
 - https://wiki.wireshark.org/VoIP_calls
+- https://en.wikipedia.org/wiki/Lawful_interception
