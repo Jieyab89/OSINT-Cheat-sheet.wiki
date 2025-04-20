@@ -32,4 +32,16 @@ Desc
 
 Desc 
 
+- Mental and Pschology 
+
+Desc 
+
+- BIAS 
+
+Desc 
+
+- Laws 
+
+Desc
+
 Please patient i will added soon 
