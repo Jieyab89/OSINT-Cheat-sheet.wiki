@@ -327,6 +327,7 @@ VLR, IMSI, MSISDN, MRSN, Signaling, Teclo, VOIP, GSM, MCC, MSIN, SS7, HLR, VOIP,
 
 # Reffernce 
 
+- [Lawful interception](https://en.wikipedia.org/wiki/Lawful_interception)
 - [IMSI CATCHER](https://sls.eff.org/technologies/cell-site-simulators-imsi-catchers)
 - [Telkom University](https://openlibrary.telkomuniversity.ac.id/pustaka/91838/perencanaan-jaringan-umts-pada-frekuensi-900-mhz-studi-kasus-area-yogyakarta.html)
 - [Wikipedia 4G](https://id.wikipedia.org/wiki/4G#)
