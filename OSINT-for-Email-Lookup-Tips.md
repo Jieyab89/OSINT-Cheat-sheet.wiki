@@ -135,4 +135,12 @@ Google dorking is a popular way to search for data such as email addresses, user
 site:edu OR site:ac.id "<degree>. <name>" "@gmail.com"
 ```
 
+# 11. Recognize the domain extension 
+
+If you understand what domain extensions like .com and other things are. You can take advantage of the meaning of domain extensions, for details see below 
+
+https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains
+
+As for other techniques such as Whois, you can find out the owner of the domain or about the web, for example commercial sites, communities, tv and others, for example such as @gmail.com, @icloud.com and other things, well this email you can recognise there are many email formats that can be used for instructions or information about email.
+
 *Soon i will added if there is a new technique OK!
