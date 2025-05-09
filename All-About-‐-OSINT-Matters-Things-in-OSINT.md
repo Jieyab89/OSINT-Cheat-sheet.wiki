@@ -269,4 +269,12 @@ Platform, every country must have its own platform like Indonesia many use Faceb
 
 Understand your search area, this is a blind spot for OSINT practitioners. If you do not know the area you are going to explore, it is very difficult, because in the search process you have to narrow down or narrow the data search, if you do not know this, the information presented will be very broad, including paid tools, so what should you do? As in the previous point, you need to know the region, culture, social media that is often used and the rules that exist in countries in this world. This is very important, so always read and research to increase your knowledge. And don't forget to look at your target area, for example, like a threat actor (TA). Usually, people like this already know OPSEC and have adequate skills in terms of how to communicate, tools and their own security such as networks or encrypted requests. This is a problem for investigators
 
+## - Blind Spot
+
+Know your blind spots, for example you lack in language, knowledge of weapons (SALW) or physics. Blind spots are also a bugbear for investigators. Therefore, it is necessary to work in a team and be organized, each person has their own blind spots, therefore always fill in new knowledge, both basic and advanced, for your general knowledge
+
+## - Espionage and Wiretapping
+
+Many investigators or OSINT practitioners are exposed to wiretapping or espionage when conducting searches, for example, they are trapped in social engineering, forgetting about OPSEC which will later become a leak in your strategy, therefore prepare AV and sandboxing for further protection, especially when downloading attachments that we do not know about. Also be careful of unknown zero day attacks. Many of these unpublished security holes are like business if you know the zerodium platform. These zero day attacks are very vulnerable that will not be known
+
 Please patient i will added soon 
