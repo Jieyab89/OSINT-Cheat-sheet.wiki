@@ -16,7 +16,7 @@ As an OSINT investigator or practitioner, there must be something that will make
 
 ## - Legit Check
 
-As an OSINT or prediction investigator, the most important thing is the accuracy and authenticity of the data. I often find news or news portals that fulfill clickbait or headlines that contain hyperbole, when accessed and read there are no important points taken and do not get answers and conclude in depth. As an OSINT analyst, we are required to read news from many sources or look for data from many sources to compare data, and take important points such as 5W + 1H, take existing evidence and verify data to ensure data accuracy and store evidence, conduct data mapping and sentiment analysis to strengthen the data we will collect and present
+As an OSINT practitioner or investigator, the most important thing is the accuracy and authenticity of the data. I often find news or news portals that fulfill clickbait or headlines that contain hyperbole, when accessed and read there are no important points taken and do not get answers and conclude in depth. As an OSINT analyst, we are required to read news from many sources or look for data from many sources to compare data, and take important points such as 5W + 1H, take existing evidence and verify data to ensure data accuracy and store evidence, conduct data mapping and sentiment analysis to strengthen the data we will collect and present
 
 ## - Propaganda 
 
