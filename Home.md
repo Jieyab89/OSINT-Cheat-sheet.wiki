@@ -1,6 +1,6 @@
 # Welcome to Jieyabooo Xiè Jí'ān Jieyab 谢吉 - OSINT Cheat sheet wiki!
 
 Recommended to read this first [Welcome Jieyaboo Xiè Jí'ān Jieyab 谢吉 Wiki OSINT](
-https://github.com/Jieyab89/OSINT-Cheat-sheet/wiki/Welcome-to-the-OSINT%E2%80%90Cheat%E2%80%90sheet-wiki!)
+https://github.com/Jieyab89/OSINT-Cheat-sheet/wiki/Welcome-to-the-OSINT%E2%80%90Cheat%E2%80%90sheet-wiki!) & [All About OSINT Matters Things in OSINT](https://github.com/Jieyab89/OSINT-Cheat-sheet/wiki/All-About-OSINT-Matters-Things-in-OSINT)
 
 Criticism and suggestions? Try to go to the discussion and Q&A or visiting my website Seccodeid Forums, Owner is very grateful if you correct my Wiki, feel free and always share the best information
