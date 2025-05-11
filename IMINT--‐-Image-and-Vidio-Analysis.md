@@ -14,6 +14,6 @@ Images and videos can provide crucial evidence. Here’s how to analyze them:
 
 Example case 
 
-DESC ABOUT SAT IMG, COMPARE, SENSOR AND REMOTE SENSIG (SOON)
+DESC ABOUT SAT IMG, COMPARE now vs before, SENSOR AND REMOTE SENSIG (SOON), censored area and how to bypass
 
 Soon, i will added......
