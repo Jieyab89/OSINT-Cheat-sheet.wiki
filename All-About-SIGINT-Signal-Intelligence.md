@@ -104,6 +104,12 @@ Detail info about ship
 
 ![image](https://github.com/user-attachments/assets/1e76d944-8ff9-4f8b-8afb-1fcfc2defa0f)
 
+History and detail about ship 
+
+![image](https://github.com/user-attachments/assets/59f9d0bf-8f82-49f6-a5aa-8cb510404e2b)
+
+Url : [SC ENTERPRISE LIX](https://www.marinetraffic.com/en/ais/details/ships/shipid:704911/mmsi:525019531/imo:9200835/vessel:SC_ENTERPRISE_LIX)
+
 ### Need to know
 
 You need a VHF antenna in search of when to pick up radio signals
