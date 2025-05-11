@@ -14,4 +14,6 @@ Images and videos can provide crucial evidence. Here’s how to analyze them:
 
 Example case 
 
+DESC ABOUT SAT IMG, COMPARE, SENSOR AND REMOTE SENSIG (SOON)
+
 Soon, i will added......
