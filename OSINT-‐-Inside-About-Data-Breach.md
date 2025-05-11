@@ -50,7 +50,7 @@ Hmmmm, I think try to buy a legal OSINT tool or you join a legal agency or commi
 
 ## Understand Law Enforcement
 
-I think this is why every country has law enforcement. Because they are legal and legitimate agencies and have the authority and permission, for example, like the FBI arrested the admin of the breach forums aka pompurin, from what articles I read there are OPSEC leaks such as crypto exchanges using KYC, not using VPN, and there is the use of breach data as a clue for investigation. Then they take down the site by giving a warrant to the relevant domain platform or domain register such as google domains, namecheap etc. to take down and then change the NS page, see below
+I think this is why every country has law enforcement. Because they are legal and legitimate agencies and have the authority and permission, for example, like the FBI arrested the admin of the breach forums aka pompurin, from what articles I read there are OPSEC leaks such as crypto exchanges using KYC, not using VPN, and there is the use of breach data as a clue for investigation. Then they take down (seizure) the site by giving a warrant to the relevant domain platform or domain register such as google domains, namecheap etc. To take down (seizure) and then change the NS, page, see below
 
 > Before seizure
 > breachforums.is.    IN  A   104.21.52.204  ; Cloudflare or original VPS
@@ -63,3 +63,7 @@ Why do they get rich data? And what are some of the uses of leaked data? I think
 ## Is Data Breach Useful for Investigation?
 
 From what I know and some of the articles I have read the answer is “YES” Because with this data breach and can be accessed by the public or OSINT this can be used as a clue to the investigation, for example there is a leaked email address whose contents are username, email address, IP, geolocation, order or chat history. Then from the data it will be traced back to look for search points and conclude a case, how about the rule of law? Hmmmm in my opinion OSINT is indeed a gray area so this is difficult to conclude, in my opinion it will be different in the eyes of the law and in the eyes of civilians or professionals for research for example, but from the articles I have read some have used data breaches for their investigations but with notes not clear text and censored, still comply with applicable ethics and laws, many articles you can read there are those who use data brokers, telegram bots or related commercial tools
+
+## Conclusions
+
+In my opinion and some articles that I read, indeed this data breach can be useful to be used as a search clue or information to be collected, but there is a foundation, for example OSINT tools, media or journalists, cyber investigators or forensics that have clear objectives and are protected by existing laws, from the articles I read there are some such as communities or organizations that use data breaches for their analysis, but I don't know for sure in the eyes of the law what it is like, but I think with this we can understand the flow of investigation and the data they have collected and analyzed why can it be caught? What is the cause especially for threat actors (TA), some of them use commercial tools that are fully supported and rich data. If you want to make any corrections about legal issues or this article I would welcome it, let me know.
