@@ -10,7 +10,7 @@ Many people ask about the role of data breaches within the scope of OSINT, such 
 
 Many OSINT tools around the world like Maltego, Intel471, Stealmole, Have i pwnd and etc. Are commercial tools for OSINT that can be used for law enforcement, companies or enterprises and banks and others. Companies like these have clear permissions and licences and objectives. Tools like this from what I have tried and know they can collect information such as dark web indexing, data leaks, ilegal market, telegram dump, malware stealers and threat intel, they will process this information to be correlated and given a risk rate which will later be used for the delivery or reporting of information, tools like this are similar to those on Github or homemade but there are differences such as data collected in clear text, not processed and there is a lack of data and certainly different from the commercial version. But why are they still operating and not being prosecuted? The answer is in three words: 'legal loophole + licence + plausible deniability.' Here is an example:
 
-Metadata: 
+Metadata commercial tool was collected: 
 
 - Title dump or post 
 - Post content (without full data)
