@@ -67,3 +67,5 @@ From what I know and some of the articles I have read the answer is “YES” Be
 ## Conclusions
 
 In my opinion and some articles that I read, indeed this data breach can be useful to be used as a search clue or information to be collected, but there is a foundation, for example OSINT tools, media or journalists, cyber investigators or forensics that have clear objectives and are protected by existing laws, from the articles I read there are some such as communities or organizations that use data breaches for their analysis, but I don't know for sure in the eyes of the law what it is like, but I think with this we can understand the flow of investigation and the data they have collected and analyzed why can it be caught? What is the cause especially for threat actors (TA), some of them use commercial tools that are fully supported and rich data. If you want to make any corrections about legal issues or this article I would welcome it, let me know.
+
+i will added more soon, be pattient
