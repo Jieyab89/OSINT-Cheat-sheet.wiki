@@ -117,8 +117,9 @@ You need a VHF antenna in search of when to pick up radio signals
 * You must know the IMO and MMSI numbers
 * You must know the ship's name 
 * You must know the place where the ship is docked
+* You need must know the ship name or brand, photo or logo 
 
-This is for use in searches 
+This is for use in when searches 
 
 # ADS-B (Automatic Dependent Surveillance-Broadcast)
 
@@ -212,6 +213,7 @@ Aircraft information is a general term that includes all data related to the air
 * You need to know the flight code 
 * You need to know the location and time
 * You know the destination of the airplane from Departure to Arrival
+* You need to know the brand this plane or photo or logo company 
 
 # Study Case 
 
@@ -390,6 +392,10 @@ https://wiki.wireshark.org/VoIP_calls
 https://github.com/Jieyab89/OSINT-Cheat-sheet/wiki/Cell-Investigations
 
 https://www.p1sec.com/blog/presenting-qcsuper-a-tool-for-capturing-your-2g-3g-4g-air-traffic-on-qualcomm-based-phones
+
+## GSM or Signal Pentesting? 
+
+Hmmmm I can't talk about this in detail, and there are legal restrictions and laws. Its hard to do 
 
 # Wireless Fidelit Signal 
 
