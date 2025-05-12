@@ -82,7 +82,7 @@ In social media, you will definitely find pros and cons. In Indonesia, there are
 
 Propaganda is the dissemination of information aimed at influencing public opinion and behavior. Propaganda can be facts, arguments, rumors, half-truths or lies. Propaganda can be done using symbols that have meaning, such as gestures, words, banners, music, clothing, hairstyles, and designs.
 
-# TOOLS 
+# Tools 
 
 You can also check on this repo 
 
