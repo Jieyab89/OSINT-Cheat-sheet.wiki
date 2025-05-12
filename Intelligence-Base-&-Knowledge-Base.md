@@ -198,4 +198,20 @@ A UAV (Unmanned Aerial Vehicle) is an unmanned aircraft used to fly in the air a
 
 50. Small Arms and Light Weapons (SALW)
 
-SALW stands for “Small Arms and Light Weapons”, which refers to various types of light weapons that can be carried and used by one or two people. The term is often used in the context of global security and stability, especially in relation to the circulation of illegal weapons and their negative impacts. 
+SALW stands for “Small Arms and Light Weapons”, which refers to various types of light weapons that can be carried and used by one or two people. The term is often used in the context of global security and stability, especially in relation to the circulation of illegal weapons and their negative impacts
+
+51. Anti Money Laundering (AML)
+
+AML (Anti-Money Laundering) refers to a set of actions and procedures designed to prevent and detect money laundering activities. Money laundering is the process of hiding the origins of money obtained from illegal activities, such as corruption or drug trafficking, to make it appear legitimate. AML includes various steps taken by banks and other financial institutions, such as verifying customer identities, tracking suspicious transactions, and reporting suspicious activities to the relevant authorities. The goal is to protect the financial system from misuse
+
+52. Technical Surveillance Counter-Measures (TSCM)
+
+Technical Surveillance Counter-Measures (TSCM) is a way to protect important information from being eavesdropped or stolen. For example, if someone tries to listen in on conversations or spy using hidden devices like microphones or cameras, TSCM will find and disable those devices. The goal is to protect privacy and ensure information security
+
+53. Personally Identifiable Information (PII)
+
+PII (Personally Identifiable Information) refers to any information that can be used to identify an individual. This includes details like your name, address, phone number, email, face, fingerprint, retina, social security number, or even online identifiers like your IP address. Protecting PII is important because it helps prevent identity theft and ensures privacy
+
+54. Protected Health Information (PHI)  
+
+PHI (Protected Health Information) refers to any information about an individual's health status, healthcare provision, or payment for healthcare services that is protected by privacy laws, like HIPAA (Health Insurance Portability and Accountability Act) in the U.S. PHI includes things like medical records, test results, insurance information, and other personal health details that must be kept confidential to protect a person's privacy
