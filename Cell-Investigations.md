@@ -2,6 +2,8 @@
 
 Before you read the artcile. recommended to read this first [All of About SIGINT](https://github.com/Jieyab89/OSINT-Cheat-sheet/wiki/All-About-SIGINT-Signal-Intelligence)
 
+_NOTES: Everything in my repository is for educational purposes, I am not responsible for misuse (take your own risk). In the world of OSINT is a gray area so I don't want to get involved in your problems, I aim to provide education for everyone_
+
 Tracking a phone or cell number is very difficult only for the authorities, you cannot do it because there is no access to data and information from these protocols such as GSM, LTE, UMTS and law then ethic. You can do that but in a small radius or frequency (certain), as for networks such as 4G, LTE, 5G have encryption so it is difficult to intercept. For example 
 
 **HackRF:** HackRF One is an SDR (Software-Defined Radio) device that can capture and transmit signals from 1 MHz to 6 GHz. This means it can capture signals from most radio frequencies used in mobile communications, including GSM, UMTS, LTE, and 5G. HackRF is more advanced and has a wider frequency range compared to RTL-SDR, as well as transmission capabilities, allowing for further experimentation
