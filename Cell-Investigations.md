@@ -36,6 +36,15 @@ You can perform several techniques to profile a phone number, note that this is 
 14. Chek the digits phone number comes from? For example, Indonesian Semarang on the island of Central Java or a phone number from a government or private institution 
 15. Check on OSINT platform tools (in my case there is a unique you can found the owner phone number or information about the phone number in OSINT tools)
 
+Getting interruptions from phone numbers?
+
+I know everyone has experienced this, such as scam calls, chat bots, spam chats and other things. Here are
+
+1. Block the phone number
+2. Change the privacy in the settings of each application or your smartphone, so that unrecognized phone numbers cannot contact you
+3. Report it to the relevant parties such as the platform or law enforcement
+4. Counterattack in the same way or eliminate the account 
+
 # What is SIM card?
 
 ![Sim card](https://assets.pikiran-rakyat.com/crop/0x0:0x0/703x0/webp/photo/2021/10/06/3336652715.jpg)
