@@ -277,4 +277,8 @@ Know your blind spots, for example you lack in language, knowledge of weapons (S
 
 Many investigators or OSINT practitioners are exposed to wiretapping or espionage when conducting searches, for example, they are trapped in social engineering, forgetting about OPSEC which will later become a leak in your strategy, therefore prepare AV and sandboxing for further protection, especially when downloading attachments that we do not know about. Also be careful of unknown zero day attacks. Many of these unpublished security holes are like business if you know the zerodium platform. These zero day attacks are very vulnerable that will not be known
 
+## - User or Account Privacy Settings 
+
+There are many accounts out there that already understand what privacy is. So that they have configured the privacy of each social media account or smartphone for security, for example, such as locked accounts, resticted ages, temporary emails or every post has been made settings such as blocking comments and cannot be shared publicly, this will make it difficult to investigate because with this privacy, investigators will make extra efforts to obtain this information. Therefore, setting your account and smartphone to privacy for security on the internet, many have provided tutorials or you can find out in your respective account or smartphone device
+
 Please patient i will added soon 
