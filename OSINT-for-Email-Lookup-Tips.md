@@ -141,6 +141,6 @@ If you understand what domain extensions like .com and other things are. You can
 
 https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains
 
-As for other techniques such as Whois, you can find out the owner of the domain or about the web, for example commercial sites, communities, tv and others, for example such as @gmail.com, @icloud.com and other things, well this email you can recognise there are many email formats that can be used for instructions or information about email.
+As for other techniques such as Whois also check the Whois history, you can find out the owner of the domain or about the web, for example commercial sites, communities, tv and others, for example such as @gmail.com, @icloud.com, phone number, address and other things, well this email you can recognise there are many email formats that can be used for instructions or information about email.
 
 *Soon i will added if there is a new technique OK!
