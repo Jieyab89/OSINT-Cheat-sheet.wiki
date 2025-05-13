@@ -24,6 +24,10 @@ You can also see the structure and geolocation of ancient history, such as artif
 ![image](https://github.com/user-attachments/assets/f89d6d6d-4cc2-4907-aef5-07334f19b952)
 ![image](https://github.com/user-attachments/assets/fb35897f-73ef-4a8d-8e56-92bd0639152f)
 
+Monas Jakarta Now 
+
+You can view at Google street view [Monas Jakarta 2023](https://maps.app.goo.gl/y6E34MYvijfBvL3d8)
+
 # Historical Conflict 
 
 In this case, you can also find out what caused the conflict in the country? For example, the VOC in Indonesia which colonized Indonesia to the allies and Japan. For example, we can take important points from the incident, for example, there was corruption or forced labor carried out during the Dutch colonial period in Indonesia, this we can learn about the conflict that occurred, who was involved and what the consequences were.
