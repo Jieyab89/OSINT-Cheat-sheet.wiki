@@ -16,4 +16,6 @@ Example case
 
 DESC ABOUT SAT IMG, COMPARE now vs before, SENSOR AND REMOTE SENSIG (SOON), censored area and how to bypass
 
+Risk sat img platform like there is an issue of fines if it is detrimental for example falling into a civilian area or a region, broken satellite or malfunction
+
 Soon, i will added......
