@@ -215,3 +215,7 @@ PII (Personally Identifiable Information) refers to any information that can be 
 54. Protected Health Information (PHI)  
 
 PHI (Protected Health Information) refers to any information about an individual's health status, healthcare provision, or payment for healthcare services that is protected by privacy laws, like HIPAA (Health Insurance Portability and Accountability Act) in the U.S. PHI includes things like medical records, test results, insurance information, and other personal health details that must be kept confidential to protect a person's privacy
+
+55. Cyber Incident Response (CIR)
+
+CIR (Cyber Incident Response) is a structured process for detecting, analyzing, handling, and recovering systems from cybersecurity incidents, such as malware attacks, data leaks, or hacking. The goal is to minimize the impact of the attack, secure the system, and collect evidence for forensics or follow-up investigations
