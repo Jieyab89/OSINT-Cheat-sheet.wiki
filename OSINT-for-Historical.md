@@ -16,6 +16,10 @@ You can study historical maps of your own country from a specific period of time
 ![image](https://github.com/user-attachments/assets/d6a93a9a-53eb-49ed-a036-4480e8bfaed1)
 ![image](https://github.com/user-attachments/assets/1dfa9c80-9950-44c9-93e4-427a3234b504)
 
+Monas Jakarta Now 
+
+You can view at Google street view [Monas Jakarta 2023](https://maps.app.goo.gl/y6E34MYvijfBvL3d8)
+
 # Historical Building 
 
 You can also see the structure and geolocation of ancient history, such as artifacts, for example why is there a train station in Indonesia? Who is that Dutch lady? Why is this necessary? For example, you are looking for research on the origin of the area such as culture, who influenced it, the beginning of the incident. For example, you want to know what the "Dutch Noni Ghost" is that is famous in Indonesia and has become an urban legend. Until you can find the truth by verifying
@@ -24,9 +28,11 @@ You can also see the structure and geolocation of ancient history, such as artif
 ![image](https://github.com/user-attachments/assets/f89d6d6d-4cc2-4907-aef5-07334f19b952)
 ![image](https://github.com/user-attachments/assets/fb35897f-73ef-4a8d-8e56-92bd0639152f)
 
-Monas Jakarta Now 
+Now the name is Lawang Sewu 
 
-You can view at Google street view [Monas Jakarta 2023](https://maps.app.goo.gl/y6E34MYvijfBvL3d8)
+![image](https://github.com/user-attachments/assets/e61ce672-6488-4459-b9d8-1a8928eccb93)
+
+Built: Started in 1904, completed around 1907. If you visit Indonesia, especially the island of Central Java, don't forget to visit this
 
 # Historical Conflict 
 
