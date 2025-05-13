@@ -58,6 +58,14 @@ You can read the documentation to understand the source of the imagery, basicall
 
 These satellites provide very useful data for climate analysis, wildfire monitoring and other environmental studies.
 
+# Understand Terms in War
+
+This includes laws of war, war vocabulary, weapons information such as SALW, EO, EXO or anything else that you will often find in information searches. There is a lot of information data that you can search for such as OSMP, information about SALW (already in this repo) or search for information for the military, as well as analysis methods in the concept of war and geolocation tips and the use of satellites, as long as I try to analyze wars such as Gaza and Israel there are many challenges such as SALW, geolocation, propaganda news, (MASINT) and requires satellite data for data accuracy and also uses SOCMINT for further information collection and existing datasets such as from the UN (UN) or other datasets that I have provided in this repo, analyzing wars takes a long time and seeing disturbing content such as screams, gunshots and others 
+
+Example case with sat image 
+
+soon i will added 
+
 Reff
 
 - https://www.bellingcat.com/resources/2024/04/25/oshit-seven-deadly-sins-of-bad-open-source-research/
