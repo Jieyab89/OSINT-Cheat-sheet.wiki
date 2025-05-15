@@ -263,7 +263,7 @@ Language, in this world (Earth) there are many languages ​​such as Chinese, 
 
 ![image](https://github.com/user-attachments/assets/298b0c29-df26-4151-8032-1eeb1a044462)
 
-Platform, every country must have its own platform like Indonesia many use Facebook or other social media, so with China there are differences in platforms like QQ, Weibo, We chat and others. You need to know what platforms are often used in each country. And each platform has its own rules such as registration using the original number from that country, address and KYC that applies in that country. This makes it difficult for investigators to dive into the platform, and always remember that each country has its own internet rules, so it needs to be known and always researched
+Platform, every country must have its own platform like Indonesia many use Facebook or other social media, so with China there are differences in platforms like QQ, Weibo, We chat, Douyin and others. You need to know what platforms are often used in each country. And each platform has its own rules such as registration using the original number from that country, address and KYC that applies in that country. This makes it difficult for investigators to dive into the platform, and always remember that each country has its own internet rules, so it needs to be known and always researched, maybe this article will help you check this "[SOCMINT for China](https://www.osint.industries/post/advanced-osint-for-china-socmint-on-wechat-weibo-and-more)"
 
 ## - Knowing Your Area 
 
@@ -275,10 +275,14 @@ Know your blind spots, for example you lack in language, knowledge of weapons (S
 
 ## - Espionage and Wiretapping
 
-Many investigators or OSINT practitioners are exposed to wiretapping or espionage when conducting searches, for example, they are trapped in social engineering, forgetting about OPSEC which will later become a leak in your strategy, therefore prepare AV and sandboxing for further protection, especially when downloading attachments that we do not know about. Also be careful of unknown zero day attacks. Many of these unpublished security holes are like business if you know the zerodium platform. These zero day attacks are very vulnerable that will not be known
+Many investigators or OSINT practitioners are exposed to wiretapping or espionage when conducting searches, for example, they are trapped in social engineering, forgetting about OPSEC which will later become a leak in your strategy, therefore prepare AV and sandboxing for further protection, especially when downloading attachments that we do not know about. Also be careful of unknown zero day attacks. Many of these unpublished security holes are like business if you know the zerodium platform. These zero day attacks are very vulnerable that will not be known. Be careful with scrappers, many bots and scrapper accounts are scattered to collect information such as chat, media, phone numbers and documents in your group, channel or website and social media
 
 ## - User or Account Privacy Settings 
 
 There are many accounts out there that already understand what privacy is. So that they have configured the privacy of each social media account or smartphone for security, for example, such as locked accounts, resticted ages, temporary emails or every post has been made settings such as blocking comments and cannot be shared publicly, this will make it difficult to investigate because with this privacy, investigators will make extra efforts to obtain this information. Therefore, setting your account and smartphone to privacy for security on the internet, many have provided tutorials or you can find out in your respective account or smartphone device
+
+## Lack of Data and Validate Data 
+
+Sooon 
 
 Please patient i will added soon 
