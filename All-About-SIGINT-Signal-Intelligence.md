@@ -568,6 +568,8 @@ You need to spend money to make monitoring tools such as ships and planes or if 
  
 # Reff 
 
+- https://www.oracle.com/in/internet-of-things/#:~:text=The%20Internet%20of%20Things%20(IoT,and%20systems%20over%20the%20internet.
+- https://www.geeksforgeeks.org/introduction-to-internet-of-things-iot-set-1/
 - https://archive.ph/2NO9h
 - https://id.wikipedia.org/wiki/Sistem_Identifikasi_Otomatis
 - https://id.wikipedia.org/wiki/Sistem_pengawasan_tergantung_otomatis%E2%80%93siaran
