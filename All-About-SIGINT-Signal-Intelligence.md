@@ -451,6 +451,117 @@ Other
 
 The data on Wigle.net comes from the contributions of (open source) users who scan Wi-Fi networks using the Wigle app. Users collect information such as SSID, signal strength, and location when they connect or scan a network
 
+## Wifi Pentesting 
+
+### Evil Twin 
+
+Evil twin is a cyberattack that utilizes fake Wi-Fi networks to masquerade as official Wi-Fi networks in public places. The attacker creates a Wi-Fi access point that looks similar to the official network, such as the same name or SSID (Service Set Identifier), so users connect to the fake network without realizing it. 
+
+By connecting to these fake Wi-Fi networks, users do not realize that their data will pass through a server controlled by the attacker. The attacker can monitor, steal, or even modify the data transmitted by the user through the fake network. 
+Some examples of data misuse by attackers after successfully connecting to the evil twin network:
+
+- Stealing account credentials
+
+Attackers can steal passwords, usernames, and other account information entered by users while accessing websites or online applications
+
+- Monitoring online activity
+
+Attackers can monitor data sent and received by users, including emails, messages, and other personal information
+
+- Committing financial fraud
+
+Attackers can use the stolen information to commit financial fraud, such as making illegal transactions in the user's bank account
+
+- Infecting devices
+
+Attackers can infect users' devices with malware or viruses through fake Wi-Fi networks
+
+### Brute Force Attack  
+
+A brute force attack is a hacking method that uses trial and error to crack passwords, login credentials, and encryption keys. It is a simple yet reliable tactic for gaining unauthorized access to individual accounts and organizations' systems and networks.
+
+### Jammer 
+
+A signal jammer is a device that blocks or interferes with radio signals, such as cellular, Wi-Fi, GPS, or Bluetooth signals. It works by emitting radio signals that can disrupt or prevent the reception of desired signals. How a Signal Jammer Works:
+
+- Emits Radio Signals
+
+The signal jammer emits the same or similar radio signal as the signal you want to block
+
+- Disrupts Reception
+
+The radio signals emitted by the jammer will interfere or even prevent the receiving device from recognizing the signals it is supposed to
+
+Example:
+
+A cellular signal jammer can prevent cell phones from receiving signals from BTS towers
+
+Types of Signal Jammer:
+
+- Cellular Signal Jammer: Targets cellular signals (GSM, CDMA, 2G, 3G, 4G)
+
+- Wi-Fi Jammer: Blocks Wi-Fi signals
+
+- GPS Jammer: Interferes with GPS signals
+
+- Bluetooth Jammer: Blocks Bluetooth signals
+
+Uses of Signal Jammer:
+
+- Secret Meeting Security. Ensures no communication can be heard outside the confidential meeting
+
+- VIP Area Security. Prevents interference of certain signals in important areas
+
+- Research and Testing. Assists researchers in conducting communication network testing
+
+### SSID Spam
+
+SSID Spam is a term for attacks against Wi-Fi networks that involve sending a large number of fake network names (SSIDs) to confuse and annoy users or devices trying to connect
+
+### DNS Spoofing 
+
+DNS spoofing, also known as DNS cache poisoning, is a type of cyberattack where an attacker manipulates the Domain Name System (DNS) to redirect users to a fake website. This is often done to steal login credentials or personal information. How it works:
+
+- DNS and IP Addresses
+
+The DNS translates domain names (like "www.example.com") into IP addresses that computers use to communicate
+
+- Exploiting DNS Servers
+
+Attackers exploit vulnerabilities in DNS servers, replacing legitimate IP addresses with their own
+
+- Redirecting Users
+
+When a user tries to visit a legitimate website, they are unknowingly redirected to the attacker's fake site
+
+- Collecting Information:
+
+Once on the fake site, users may be prompted to enter login credentials, which the attacker can then steal
+
+Examples of DNS Spoofing:
+
+A user typing "www.bank.com" is redirected to a fake bank website that looks similar but redirects them to a login page that steals their credentials
+
+A user visiting a website that is known to be safe may be redirected to a malicious site due to a DNS cache being poisoned. 
+An attacker can use DNS spoofing to redirect users to a site that installs malware or hijacks their device
+
+*Notes : You must be on the same network 
+
+### MITM 
+
+Man-in-the-Middle (MITM) attacks are a type of cyberattack where an attacker surreptitiously intercepts communications between two parties believing they are communicating directly with each other,. The attacker can intercept, alter, or even mimic the conversation, similar to someone intercepting communications between two people
+
+And other attacks 
+
+## Wifi Pentesting Hardware 
+
+- [wifi-pineapple](https://shop.hak5.org/products/wifi-pineapple)
+- [flipperzero](https://flipperzero.one/)
+- [raspberrypi](https://www.raspberrypi.com/)
+- [hackrf](https://greatscottgadgets.com/hackrf/one/)
+
+*Other harwdware pentesting you can chaining the attack 
+
 # Tips 
 
 You need to spend money to make monitoring tools such as ships and planes or if you are lazy to make them you can subscribe to platforms such as ADSB aircraft tracking or AIS tracker and HLR lookup as well as other platform tools used, I recommend buying existing and trusted ones to save time
