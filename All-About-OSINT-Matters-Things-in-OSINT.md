@@ -287,7 +287,7 @@ Data format, in collecting information some investigators must have encountered 
 
 ## Lack of Data and Validate Data 
 
-As for the challenges in collecting information such as little data obtained or too much data obtained, this is an important thing to do such as sorting data as well as narrowing data such as the name of the target and its region or age, if little data is obtained then what must be done is to try to dive further, there are still many sources of sources that you can take such as from paid OSINT platforms, HUMINT roles or you search for your own data and do your own scrapping.
+As for the challenges in collecting information such as little data obtained or too much data obtained, this is an important thing to do such as sorting data as well as narrowing data such as the name of the target and its region or age, if little data is obtained then what must be done is to try to dive further, there are still many sources of sources that you can take such as from paid OSINT platforms, HUMINT or CSINT roles or you search for your own data and do your own scrapping.
 
 Data verification, this part needs to be understood by investigators, such as sorting data, collecting scenarios that occur, analyzing sources that have been found, for example whether this name goes to school in A and the location is in B then try to find other connecting data, for example social media, close friends' posts and other things to be used as clues in verifying data. I have discussed verification techniques in this Wiki, please read it yourself, it is related to 5W + 1H.
 
