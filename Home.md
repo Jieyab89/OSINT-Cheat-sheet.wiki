@@ -6,6 +6,8 @@
 
 **Update Notes:** I was edit and added new wiki, soon i will make it better from my stuff and other researcher. Sorry if my English bad 
 
+![image](https://github.com/user-attachments/assets/dc2cb0ee-d2eb-4883-a02f-3b3b44ed92b5)
+
 ## Pro Tips 
  
 Recommended to read this first [Welcome Jieyaboo Xiè Jí'ān Jieyab 谢吉 Wiki OSINT](
