@@ -2,7 +2,7 @@
 
 ## Read Me 
 
-**_NOTES:** Everything in my repository is for educational purposes, I am not responsible for misuse (take your own risk). In the world of OSINT is a gray area so I don't want to get involved in your problems, I aim to provide education for everyone_
+**NOTES:** Everything in my repository is for educational purposes, I am not responsible for misuse (take your own risk). In the world of OSINT is a gray area so I don't want to get involved in your problems, I aim to provide education for everyone
 
 **Update Notes:** I was edit and added new wiki, soon i will make it better from my stuff and other researcher. Sorry if my English bad 
 
