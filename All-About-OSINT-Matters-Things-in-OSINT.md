@@ -291,5 +291,8 @@ As for the challenges in collecting information such as little data obtained or 
 
 Data verification, this part needs to be understood by investigators, such as sorting data, collecting scenarios that occur, analyzing sources that have been found, for example whether this name goes to school in A and the location is in B then try to find other connecting data, for example social media, close friends' posts and other things to be used as clues in verifying data. I have discussed verification techniques in this Wiki, please read it yourself, it is related to 5W + 1H.
 
+## Data Censorship
+
+Desc soon im tired............ 
 
 Please patient i will added soon 
