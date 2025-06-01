@@ -38,6 +38,10 @@ OPSEC. You should apply this for example. Don't use your real name, address, or 
 
 Delete some of your digital footprints such as photos, links and other things 
 
+5. Use your own device
+
+If you are traveling or in public, try to use your own devices such as the internet, cellphones, chargers and so on, this is to reduce wiretapping and access from the public that you do not know, use the right device and always be vigilant, don't forget to set your cellphone security and turn off bluetooth if not in use, turn off the wifi auto connect, turn off the gsm network temporarily
+
 ### Take a notes 
 
 I am not here to teach or doxing, it should be noted that everyone does not want to be disturbed by their privacy so respect everyone's privacy, why is there or happens doxing? From my knowledge and existing data, doxing is often done by irresponsible people with backgrounds such as envy (crab mentality), not liking you (haters), you are a scammer or cheater, you are a noisy or troublemaker who can cause racial and religious, social and disturbing things and there are ignorant people. Of the existing data there are also such as journalists or opinion makers exposed to doxing despite using scientific data and existing evidence. So don't invade people's privacy, don't use doxing on anyone
