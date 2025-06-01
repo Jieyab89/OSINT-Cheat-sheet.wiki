@@ -47,6 +47,14 @@ I know everyone has experienced this, such as scam calls, chat bots, spam chats 
 3. Report it to the relevant parties such as the platform or law enforcement
 4. Counterattack in the same way or eliminate the account 
 
+## Does smartphone security help avoid phone number tracking?
+
+Hmmmmmm, Security settings on smartphones, such as Apple’s Lockdown Mode on iPhones or other brand, focus primarily on client-side protections. These include blocking malicious web scripts, restricting app permissions, disabling invasive tracking features, preventing unknown contacts or numbers from reaching the user, and requiring explicit privacy permissions for each app.
+
+However, these settings do not provide complete protection. As long as you are connected to a mobile network (internet or GSM), your location can still be tracked. Despite differences in network technologies used in each country — such as UMTS (3G), LTE (4G), or NR (5G) — tracking remains possible depending on infrastructure and regulations
+
+Moreover, your phone number can still be profiled through third-party services like GetContact, Truecaller, and others, even without your explicit consent
+
 # What is SIM card?
 
 ![Sim card](https://assets.pikiran-rakyat.com/crop/0x0:0x0/703x0/webp/photo/2021/10/06/3336652715.jpg)
