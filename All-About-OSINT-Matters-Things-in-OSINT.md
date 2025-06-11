@@ -299,6 +299,14 @@ Desc about data censored and how to bypass and analysis them then challenges in 
 
 Desc about system changes such as endpoints, algorithms, API and http requests, rules on each platform such as social media, search engines and other things, this will cause problems with the tools you have created, such as endpoint changes, dead services or other things so you need more time to learn each platform (soon)
 
+## Insider 
+
+Describe about insider on gathering information 
+
+## CSINT 
+
+Describe closed source 
+
 * Im tired now, sorry about that i was take a note 
 
 Please patient i will added soon 
