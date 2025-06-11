@@ -293,6 +293,12 @@ Data verification, this part needs to be understood by investigators, such as so
 
 ## Data Censorship
 
-Desc soon im tired............ 
+Desc about data censored and how to bypass and analysis them then challenges in collecting osint when the source is censored (soon)
+
+## Service or System Changes
+
+Desc about system changes such as endpoints, algorithms, API and http requests, rules on each platform such as social media, search engines and other things, this will cause problems with the tools you have created, such as endpoint changes, dead services or other things so you need more time to learn each platform (soon)
+
+* Im tired now, sorry about that i was take a note 
 
 Please patient i will added soon 
