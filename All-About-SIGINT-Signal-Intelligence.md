@@ -545,13 +545,11 @@ A user typing "www.bank.com" is redirected to a fake bank website that looks sim
 A user visiting a website that is known to be safe may be redirected to a malicious site due to a DNS cache being poisoned. 
 An attacker can use DNS spoofing to redirect users to a site that installs malware or hijacks their device
 
-*Notes : You must be on the same network 
-
 ### MITM 
 
 Man-in-the-Middle (MITM) attacks are a type of cyberattack where an attacker surreptitiously intercepts communications between two parties believing they are communicating directly with each other,. The attacker can intercept, alter, or even mimic the conversation, similar to someone intercepting communications between two people
 
-And other attacks 
+And other attacks, mostly attack you must be on the same network 
 
 ## Wifi Pentesting Hardware 
 
