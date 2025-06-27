@@ -223,3 +223,7 @@ PHI (Protected Health Information) refers to any information about an individual
 55. Cyber Incident Response (CIR)
 
 CIR (Cyber Incident Response) is a structured process for detecting, analyzing, handling, and recovering systems from cybersecurity incidents, such as malware attacks, data leaks, or hacking. The goal is to minimize the impact of the attack, secure the system, and collect evidence for forensics or follow-up investigations
+
+56. Grey Literature 
+
+Grey literature is a type of information produced outside traditional publishing and distribution channels, such as scientific journals or books. Examples include research reports, conference papers, theses, dissertations, government documents, and other similar materials. Grey literature is often not indexed in general bibliographic databases and may be difficult to find or access through normal publication channels
