@@ -1,4 +1,4 @@
-# OSINT Category (Intelligence Base) 
+# OSINT and Other Category (Intelligence Base) 
 
 1. OSINT
 
@@ -227,3 +227,7 @@ CIR (Cyber Incident Response) is a structured process for detecting, analyzing, 
 56. Grey Literature 
 
 Grey literature is a type of information produced outside traditional publishing and distribution channels, such as scientific journals or books. Examples include research reports, conference papers, theses, dissertations, government documents, and other similar materials. Grey literature is often not indexed in general bibliographic databases and may be difficult to find or access through normal publication channels
+
+57. Direction Finding
+
+Direction Finding (DF) is the process of determining the direction from which a radio signal or electromagnetic wave originates. It involves the use of antennas and receivers to detect and analyze signals, enabling the location of the signal source to be determined. DF has a wide range of applications, including military, aviation, maritime, and even sports such as radio orienteering
