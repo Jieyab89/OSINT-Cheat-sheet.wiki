@@ -293,24 +293,26 @@ Data verification, this part needs to be understood by investigators, such as so
 
 ## Data Censorship
 
-Desc about data censored and how to bypass and analysis them then challenges in collecting osint when the source is censored (soon)
+Sometimes when searching for data, there is data that is censored, such as censorship of text, faces, satellite data, and others. There are various types of censorship, such as web UI or app censorship, or censorship using mosaics, as well as standard censorship methods like using a brush (iOS) and others. I have tried several techniques to remove censorship (unblur), but for mosaics it is very difficult. I have tried using tools from this repository, ChatGPT, and other editing methods, but the results were unsatisfactory. However, some censorship can still be seen, such as when the censorship is not thick enough and there are gaps, example, like the sensor on iOS, which can be bypassed with manual editing (depending on the censor). If the user is careless, it can still be seen. If it's satellite censorship, you can look for other satellite resources, such as Maxar, Bing, Planet, NASA, Sentinel, and others. Usually, you can see satellite data to bypass the censorship. If you know more how to unblur on data censorship, let me know!
 
 ## Service or System Changes
 
-Desc about system changes such as endpoints, algorithms, API and http requests, rules on each platform such as social media, search engines and other things, this will cause problems with the tools you have created, such as endpoint changes, dead services or other things so you need more time to learn each platform (soon)
+In OSINT (Open Source Intelligence) practice, changes to endpoints, algorithms, APIs (such as end-to-end requests), and HTTP requests from various platforms—especially social media and search engines—pose significant challenges. Even minor changes, such as altered URL structures, stricter API rules, or discontinued services (dead services), can render the OSINT tools you’ve developed ineffective. Additionally, major platforms frequently update their data access rules and policies, both technically and legally. For example, changes to search algorithms can disrupt scraping logic, or API quota restrictions can cause your system to be quickly blocked. As a result, you must spend additional time re-learning the systems and behaviors of each platform, and re-adjusting your tools to remain relevant and functional.
 
 ## Insider 
 
-Describe about insider on gathering information 
+As for sources of information from insiders, there are special rooms for exchanging information with insiders to obtain information, whether paid or rented, or disguised. For example, there are insiders who leak secrets about the lighting in city A, and then the enemy obtains this information to prepare for battle. Insiders usually infiltrate and blend into organizations or communities. Therefore, insiders are difficult to detect; the more tactically sophisticated they are, the harder it is to identify who the insiders are
 
 ## CSINT 
 
-Describe closed source 
-
-* Im tired now, sorry about that i was take a note 
-
-Please patient i will added soon 
+Closed intelligence sources, or CSINT. Civilians and journalists cannot view this data. Civilian residents and journalists may cite this data at press conferences or in publications, as it is classified and only the government or specific entities with authorized access may obtain it. Examples include health information (PHI), bank information, information from informants, legal information, and others. This data is classified and likely contains sensitive information. This data can be utilized by law enforcement agencies, governments, or international entities for further investigations, clue searches, real-time data, and narrowing down searches. Therefore, access to this data is not available to just anyone.
 
 ## Grey Literature 
 
-Desc 
+Grey literature is a type of information produced outside traditional publishing and distribution channels, such as scientific journals or books. Examples include research reports, conference papers, theses, dissertations, government documents, and other similar materials. Grey literature is often not indexed in general bibliographic databases and may be difficult to find or access through normal publication channels 
+
+## Unique Data 
+
+Unique data refers to data that is permanent or has distinguishing characteristics that cannot be duplicated. Examples include identification numbers, email addresses, mobile phone numbers, usernames, IDs, transaction IDs, fingerprints, genes, iris patterns, IMSI, IMEI, bank account numbers, or other similar information. This unique data can be used to narrow down your search results to prevent them from spreading too widely. Imagine you're searching for a name—there are many similar names in the world, and while some names are unique, they may not be the right ones. To speed up your search, use unique data as a search guide to make it faster and more targeted. For example, from an email address, you can obtain a social media username, along with phone number and location information. You can search for that data based on those clues, for example, if balabala@gmail.com is registered on Instagram, there will be location, friends, and phone number information. You can search faster by category, such as name or phone number in that area.
+
+*Please patient i will added soon
