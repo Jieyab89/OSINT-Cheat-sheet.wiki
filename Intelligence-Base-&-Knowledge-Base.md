@@ -231,3 +231,7 @@ Grey literature is a type of information produced outside traditional publishing
 57. Direction Finding
 
 Direction Finding (DF) is the process of determining the direction from which a radio signal or electromagnetic wave originates. It involves the use of antennas and receivers to detect and analyze signals, enabling the location of the signal source to be determined. DF has a wide range of applications, including military, aviation, maritime, and even sports such as radio orienteering
+
+58. Undercover 
+
+Undercover generally means disguising oneself or working secretly without revealing one's true identity, an investigative technique used by law enforcement agencies to infiltrate a group or organization.
