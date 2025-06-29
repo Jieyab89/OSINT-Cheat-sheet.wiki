@@ -323,4 +323,8 @@ Know the context, for example you are collecting information but you do not know
 
 This is similar to the previous point about “knowing the context,” but I will explain again about conflicting information. Many netizens often make comments without fully understanding the information, relying on hearsay and fake news (hoaxes), such as claims that a shaman can find missing people using method A, B, or C, or can multiply money, or the emergence of fake news, for example, that the president of Country A is distributing free glasses and spray, which in reality has no effect or is just a scam, i.e., fake. Your role here is to try to use reasoning, logic, and knowledge from fields such as geography, social sciences, religion, and others to verify the information and conduct research to find scientific data and evidence to support your arguments when presenting the information
 
+## - Deleted Data (source)
+
+Deleted data makes it difficult to find information. For example, there is a news article that has been indexed by Google or other search engines, but the content has been deleted. Try using Google cache, cache in other search engines such as Bing, Yandex, and others. Also check social media, you might find something there. If you can't find it, try searching on the Wayback Machine or other archive sites. Enter the domain and search for the article you're looking for. However, it's important to note that archived data isn't guaranteed to be found, as it depends on whether someone has already archived it online, taken a screenshot, used Httrack, or shared it on social media or reuploaded it
+
 *Please patient i will added soon
