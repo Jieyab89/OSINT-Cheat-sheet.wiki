@@ -234,4 +234,7 @@ Direction Finding (DF) is the process of determining the direction from which a 
 
 58. Undercover 
 
-Undercover generally means disguising oneself or working secretly without revealing one's true identity, an investigative technique used by law enforcement agencies to infiltrate a group or organization.
+Undercover generally means disguising oneself or working secretly without revealing one's true identity, an investigative technique used by law enforcement agencies to infiltrate a group or organization
+
+59. POI (Point of Interest)
+Point of Interest (POI) is a point, entity, or behavior that attracts the attention of analysts because it has informational value, connections, or potential influence on a specific goal. In short, POI is a key indicator that marks where valuable information, hidden motivations, and potential influences lie. Here are some examples of POIs: active social media accounts during political events or interest in emotional reactions such as reactions, ego, and identity (personal) regarding engagement and having the motivation do that 
