@@ -16,9 +16,13 @@ This is the same as a public profile, but I will explain in this social media, s
 
 3. Data Breach 
 
-As we all know, data leakage is a terrible thing. Because if the data has been leaked, it will be difficult to delete because there are already many people or platforms that download or store and other things, this leaked data is often used by irresponsible people to poison you. This is different from legal OSINT platforms or tools, legal OSINT tools do not display naked data or clear text, but only part of it and there is censorship, but there are some that cannot be done by this person because of the limited data they have. However, data breach is a terrible scourge because it is very easy to misuse
+As we all know, data leaks are terrible and scary things. Once data has been leaked, it is difficult to delete because many people or platforms have already downloaded or stored it, and this leaked data is often used by irresponsible individuals to dox you. This is different from legal OSINT platforms or tools. Legal OSINT tools do not display raw data or clear text, and most purchases or ownership of these tools need to be verified through KYC, legal access, or companies with specific purposes (not just anyone), but there are some tools that display a small portion of the data and have censorship. There are also tools that do not censor data. Each tool has its own characteristics. Legal tools have strict EULAs or ToS, for example, data cannot be distributed to the public or other parties, and they comply with rules and regulations
 
-There is also other information but I can't explain in detail, although this is for a good cause, there is still the potential to be misused by irresponsible parties
+4. Malware and log stealers
+
+As we know, many people are affected by malware and stealers, from professionals to the general public. Many irresponsible people use these data dump stealers to hack and dox you, while others intimidate and steal from you depending on their motives. Regardless, strengthen your passwords, change them, and use a mobile 2FA application and recovery code
+
+There is also other information, but I cannot explain it in detail. Even though this is for a good purpose, there is still the potential for misuse by irresponsible parties.
 
 ## How to prevent 
 
