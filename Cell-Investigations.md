@@ -35,7 +35,7 @@ You can perform several techniques to profile a phone number, note that this is 
 11. Carrier info such as what is provider, MNC, MCC and country 
 12. Check bank register on their phone number
 13. Lookup on Telegram account or other platform sosial media (maybe you can use bot, or search manual on each platform)
-14. Chek the digits phone number comes from? For example, Indonesian Semarang on the island of Central Java or a phone number from a government or private institution 
+14. Chek the digits phone number where comes from? For example, Indonesian Semarang on the island of Central Java or a phone number from a government or private institution, each phone number have a pattern from city, country  
 15. Check on OSINT platform tools (in my case there is a unique you can found the owner phone number or information about the phone number in OSINT tools)
 
 Getting interruptions from phone numbers?
@@ -45,7 +45,9 @@ I know everyone has experienced this, such as scam calls, chat bots, spam chats 
 1. Block the phone number
 2. Change the privacy in the settings of each application or your smartphone, so that unrecognized phone numbers cannot contact you
 3. Report it to the relevant parties such as the platform or law enforcement
-4. Counterattack in the same way or eliminate the account 
+4. Counter attack in the same way or eliminate the account e.g massive report, spam call 
+5. Temporary enable air plane mode 
+6. Disable 2G and 3G signal mode this available on each device 
 
 ## Does smartphone security help avoid phone number tracking?
 
