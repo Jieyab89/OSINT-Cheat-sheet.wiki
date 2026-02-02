@@ -55,7 +55,7 @@ CSINT is Cyber ​​Security Intelligence In the world of intelligence, CSINT r
 
 Also 
 
-CSINT stands for “Closed-Source Intelligence”. This is information that is not publicly available, such as law enforcement data, education records, banking records, or medical records, this come from closed source like informan or other things 
+CSINT stands for “Closed Source Intelligence”. This is information that is not publicly available, such as law enforcement data, goverment data, education records, banking records, or medical records, this come from closed source like informan, goverment database, banking database and etc or other things
 
 14. Espionage
 
