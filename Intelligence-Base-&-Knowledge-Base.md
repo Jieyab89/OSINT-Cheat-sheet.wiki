@@ -1,5 +1,8 @@
 # OSINT and Other Category (Intelligence Base) 
 
+> Knowledge base and acronym likely glosarium
+>
+
 1. OSINT
 
 Open Source Intelligence. In point one, OSINT search and Collection of information through open sources or the public internet. In contrast to intelligence obtained through secret methods or hidden, OSINT utilizes information available to general. 
