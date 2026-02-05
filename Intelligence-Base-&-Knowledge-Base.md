@@ -239,3 +239,11 @@ Undercover generally means disguising oneself or working secretly without reveal
 59. POI (Point of Interest)
 
 Point of Interest (POI) is a point, entity, or behavior that attracts the attention of analysts because it has informational value, connections, or potential influence on a specific goal. In short, POI is a key indicator that marks where valuable information, hidden motivations, and potential influences lie. Here are some examples of POIs: active social media accounts during political events or interest in emotional reactions such as reactions, ego, and identity (personal) regarding engagement and having the motivation do that 
+
+60. LLM (Large Language Model)
+
+An LLM is an AI system trained on massive amounts of text. It learns patterns in language so it can understand questions and generate human-like responses. LLMs are used for chatbots, writing help, coding assistance, translation, and summarizing information (LLM its produce language)
+
+61. LGM (Large Geotemporal Model)
+
+An LGM is an AI system trained on large amounts of geographic data over time, such as satellite images, weather records, and environmental changes. It learns how places on Earth change across months or years and can help analyze or predict things like floods, droughts, deforestation, or urban growth (LGM its understand and predict changes on Earth across space and time)
