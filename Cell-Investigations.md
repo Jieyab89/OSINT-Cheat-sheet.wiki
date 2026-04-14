@@ -370,3 +370,5 @@ VLR, IMSI, MSISDN, MRSN, Signaling, Teclo, VOIP, GSM, MCC, MSIN, SS7, HLR, VOIP,
 - [GSM Arch Network](https://mobilepacketcore.com/gprs-network-architecture/)
 - [OsmoGGSN](https://ftp.osmocom.org/docs/osmo-ggsn/master/osmoggsn-vty-reference.pdf)
 - [OsmocomGGSN User Manual](https://ftp.osmocom.org/docs/osmo-ggsn/master/osmoggsn-usermanual.pdf)
+- [SPECTRAL-GSM: A Web-Based GSM Interception Platform Built on OsmocomBB
+](https://www.rtl-sdr.com/spectral-gsm-a-web-based-gsm-interception-platform-built-on-osmocombb/)
