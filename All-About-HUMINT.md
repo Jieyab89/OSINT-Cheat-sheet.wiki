@@ -2,7 +2,7 @@
 
 # Whats is HUMINT?
 
-HUMINT stands for Human Intelligence, which is a type of intelligence obtained from people or sources as the primary source of information. It draws on real-world psychological and social factors, such as conversations, interviews, observations, social relationships, and trust. As we know, humans are social beings who depend on one another; they possess emotions, egos, psychological traits, facial expressions, body language, and points of interest (POI). Therefore, the information obtained can be directly observed by exploiting human vulnerabilities. In short, HUMINT is a method of gathering information through people whether by speaking, observing, or building relationships. It sounds simple, this method is crucial for gathering information
+HUMINT stands for Human Intelligence, which is a type of intelligence obtained from people or sources as the primary source of information. It draws on real-world psychological and social factors, such as conversations, interviews, observations, social relationships, and trust. As we know, humans are social beings who depend on one another they possess emotions, egos, psychological traits, facial expressions, body language, and points of interest (POI). Therefore, the information obtained can be directly observed by exploiting human vulnerabilities. In short, HUMINT is a method of gathering information through people whether by speaking, observing, or building relationships. It sounds simple, this method is crucial for gathering information
 
 # Key Points on HUMINT
 
@@ -10,12 +10,12 @@ HUMINT stands for Human Intelligence, which is a type of intelligence obtained f
 
 ## Basic Information (Infomation Gathering of Target)
 
-Understand your target’s background information, such as POIs, regions, or areas. In HUMINT, an important first step is to gather basic information or background details about the target, such as their identity, environment, and activities. This will serve as your foundation for approaching the target, establishing closer relationships, and building trust all of which are essential for penetrating deeper into enemy territory and minimizing the risk of error. With this approach, you already have basic information about your target and are identifying vulnerabilities in them—much like conducting reconnaissance during an assessment. You can identify your target’s vulnerabilities, such as a need for validation, a high ego, and other traits you discover. This initial information serves as the foundation for determining which approach is most suitable.
+Understand your target’s background information, such as POIs, regions, or areas. In HUMINT, an important first step is to gather basic information or background details about the target, such as their identity, environment, and activities. This will serve as your foundation for approaching the target, establishing closer relationships, and building trust all of which are essential for penetrating deeper into enemy territory and minimizing the risk of error. With this approach, you already have basic information about your target and are identifying vulnerabilities in them much like conducting reconnaissance during an assessment. You can identify your target’s vulnerabilities, such as a need for validation, a high ego, and other traits you discover. This initial information serves as the foundation for determining which approach is most suitable.
 
 ## Linguistics or Language
 
 Linguistics refers to the field of study that explores language how it is used, structured, and interpreted by individuals as well as within social and cultural contexts. Linguistics in a nutshell: Linguistics is the study of how humans speak and use language
-Why is it important? When entering a target region, you must understand the local language and culture to appear legitimate and authentic; at the very least, you should have some basic knowledge of the local culture, the language, current trends, and slang if necessary. This helps avoid detection of deception or linguistic manipulation and ensures you fully grasp the language in that region including capturing the nuances of meaning.
+Why is it important? When entering a target region, you must understand the local language and culture to appear legitimate and authentic at the very least, you should have some basic knowledge of the local culture, the language, current trends, and slang if necessary. This helps avoid detection of deception or linguistic manipulation and ensures you fully grasp the language in that region including capturing the nuances of meaning.
 There are many more benefits of linguistics, such as understanding a person’s background for example, their dialect, social environment, and educational level—as well as analyzing and observing during situations like interviews.
 
 ## Region and Environment
@@ -36,7 +36,7 @@ After that, you can map out and strategize for your target area. This can be use
 
 ## Approach or Relationship (Communication)
 
-In HUMINT (Human Intelligence), building relationships is a crucial step because information cannot be obtained directly without the trust of the source or target. People are not quick to share information with strangers; trust is the key to HUMINT and helps mitigate risks
+In HUMINT (Human Intelligence), building relationships is a crucial step because information cannot be obtained directly without the trust of the source or target. People are not quick to share information with strangers trust is the key to HUMINT and helps mitigate risks
 How do you do it? Build communication gradually for example, by interacting with them authentically and step-by-step. Start with small talk, be friendly and non-threatening, adapt to the target’s environment, and listen more than you speak. Alternatively, you can adopt a cover identity—for instance, posing as a news reporter or a new garbage collector working in your neighborhood. Find the right topics and atmosphere to approach the target, and this approach must be consistent
 
 ## POI (Point of Interest)
@@ -65,12 +65,12 @@ The role of a negotiator in HUMINT is to control the situation, establish commun
 
 In HUMINT (Human Intelligence), there are various risks and threats that can arise. For example, the leakage of an informant’s identity, incorrect or manipulated information, failure to build trust and establish a relationship with the target, misreading the situation, and pressure on the informant during information collection
 The greatest risk is the failure or lack of information in identifying the target, leading to a failure to communicate and establish a relationship with the target. Language barriers in gathering information, as well as socio-cultural factors, can lead to misunderstandings and unwanted risks.
-The most difficult aspect of HUMINT is establishing relationships and building trust; information is highly dependent on the relationships and trust that have been established. If trust is not properly established, the information obtained will be insufficient or even fail, leading to operational challenges. Therefore, to avoid and reduce risks, create more than three plans and do not rush the process, as this requires a long time—much like building a reputation
+The most difficult aspect of HUMINT is establishing relationships and building trust information is highly dependent on the relationships and trust that have been established. If trust is not properly established, the information obtained will be insufficient or even fail, leading to operational challenges. Therefore, to avoid and reduce risks, create more than three plans and do not rush the process, as this requires a long time—much like building a reputation
 
 # Accuracy for Information
 
 Factors affecting HUMINT accuracy. Source credibility (whether the informant is trustworthy), the psychological state of the source or target (stress, emotions, fear), communication methods and relationship-building, as well as trust. Accuracy in HUMINT is crucial because information obtained from human sources can be influenced by misperceptions, emotions, or manipulation, so it must be verified through other sources
-Information from HUMINT can indeed be effective and accurate, but this depends on field conditions and the information-gathering techniques you employ; while such information may be valid, it is highly susceptible to manipulation if you do not observe in greater detail and understand the target’s behavior. As much as possible, you should have evidence such as photos, audio recordings, physical items, and other materials—and a clear understanding of the actual conditions on the ground. Do not simply assume that data obtained from HUMINT is correct; it must undergo a verification process and be compared with other sources
+Information from HUMINT can indeed be effective and accurate, but this depends on field conditions and the information-gathering techniques you employ while such information may be valid, it is highly susceptible to manipulation if you do not observe in greater detail and understand the target’s behavior. As much as possible, you should have evidence such as photos, audio recordings, physical items, and other materials—and a clear understanding of the actual conditions on the ground. Do not simply assume that data obtained from HUMINT is correct it must undergo a verification process and be compared with other sources
 
 # HUMINT Framework
 
