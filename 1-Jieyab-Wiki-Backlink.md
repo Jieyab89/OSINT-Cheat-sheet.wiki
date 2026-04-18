@@ -1,4 +1,4 @@
-# Jieyab89 gitbook pages 
+# Jieyab89 gitbook pages and site 
 
 ![image](https://github.com/user-attachments/assets/4fbcfb43-f4de-4e3d-8825-a3873bdd439d)
 
@@ -56,3 +56,5 @@ Sitemap : https://jieyab89-osint.gitbook.io/jieyab89-osint-cheat-sheet-wiki-tips
 - [https://jieyab89-osint.gitbook.io/jieyab89-osint-cheat-sheet-wiki-tips/osint-tool-resouces-usage/sexual-abuse-how-to-revenge](https://jieyab89-osint.gitbook.io/jieyab89-osint-cheat-sheet-wiki-tips/osint-tool-resouces-usage/sexual-abuse-how-to-revenge)
 - [https://jieyab89-osint.gitbook.io/jieyab89-osint-cheat-sheet-wiki-tips/osint-tool-resouces-usage/osint-for-military](https://jieyab89-osint.gitbook.io/jieyab89-osint-cheat-sheet-wiki-tips/osint-tool-resouces-usage/osint-for-military)
 - [https://jieyab89-osint.gitbook.io/jieyab89-osint-cheat-sheet-wiki-tips/osint-tool-resouces-usage/osint-for-journalist-and-activist](https://jieyab89-osint.gitbook.io/jieyab89-osint-cheat-sheet-wiki-tips/osint-tool-resouces-usage/osint-for-journalist-and-activist)
+- [All About Darkweb Assesment and Analysis](https://jieyab89-osint.gitbook.io/jieyab89-osint-cheat-sheet-wiki-tips/osint-tool-resouces-usage/all-about-darkweb-tips-darkweb-osint-assessments)
+- [All About HUMINT](https://jieyab89-osint.gitbook.io/jieyab89-osint-cheat-sheet-wiki-tips/osint-tool-resouces-usage/all-about-humint) 
