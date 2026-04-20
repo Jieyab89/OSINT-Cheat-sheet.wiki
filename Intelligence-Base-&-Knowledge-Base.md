@@ -250,3 +250,11 @@ An LLM is an AI system trained on massive amounts of text. It learns patterns in
 61. LGM (Large Geotemporal Model)
 
 An LGM is an AI system trained on large amounts of geographic data over time, such as satellite images, weather records, and environmental changes. It learns how places on Earth change across months or years and can help analyze or predict things like floods, droughts, deforestation, or urban growth (LGM its understand and predict changes on Earth across space and time)
+
+62. LBS (Location-Based Service)
+
+Location-Based Service (LBS) tracking determines a device's location using nearby cellular network towers rather than GPS satellites. It acts as a reliable backup when GPS signals are unavailable, such as indoors or in urban canyons, offering lower battery consumption but lower accuracy (meters) compared to GPS 
+
+63. Emotional Intelligence
+
+Emotional intelligence (EI or EQ) is the ability to perceive, understand, manage, and use emotions effectively in oneself and others. It is crucial for high performance, leadership, and building healthy relationships, often serving as a better predictor of success than IQ. Key components include self-awareness, self-regulation, motivation, empathy, and social skills, all of which can be developed
