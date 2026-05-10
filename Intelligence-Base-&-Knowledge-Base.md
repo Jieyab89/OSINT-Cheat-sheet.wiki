@@ -260,3 +260,7 @@ Location-Based Service (LBS) tracking determines a device's location using nearb
 63. Emotional Intelligence
 
 Emotional intelligence (EI or EQ) is the ability to perceive, understand, manage, and use emotions effectively in oneself and others. It is crucial for high performance, leadership, and building healthy relationships, often serving as a better predictor of success than IQ. Key components include self-awareness, self-regulation, motivation, empathy, and social skills, all of which can be developed
+
+64. Lone Wolf
+
+Lone Wolf is a term used to describe an independent individual who tends to be solitary and feels more comfortable working or making decisions on their own rather than relying on a group. They are usually focused on personal goals, independent in their thinking, and not overly attached to social dynamics or group hierarchies 
