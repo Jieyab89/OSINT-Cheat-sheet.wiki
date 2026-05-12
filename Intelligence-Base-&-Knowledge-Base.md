@@ -264,3 +264,7 @@ Emotional intelligence (EI or EQ) is the ability to perceive, understand, manage
 64. Lone Wolf
 
 Lone Wolf is a term used to describe an independent individual who tends to be solitary and feels more comfortable working or making decisions on their own rather than relying on a group. They are usually focused on personal goals, independent in their thinking, and not overly attached to social dynamics or group hierarchies 
+
+65. Blueprint 
+
+Blueprint is a detailed design that forms the main basis for building, creating, or developing something, providing clear direction and structure. Blueprints not only provide an overview, but also encompass concepts, structures, systems, and the steps required to realise an idea in practice. In various fields, blueprints are used as the main guidelines to ensure that the process runs more smoothly, is better organised, and is in line with the planned objectives. For this reason, blueprints are often considered the foundation on which projects, works, or systems can be built and developed effectively
