@@ -6,6 +6,8 @@ Doxing (also called doxing or doxxing) is the act of publicly disseminating some
 
 Many people have shared their experiences with me and from social media, many people have been doxed, many critical people have been targeted by doxing. There are also people who are emotional like not accepting your arguments or things that give your interlocutor defeat then you will be doxed. This is very disturbing. So where is the data come from? Why they can do this? There are many ways to do this but I won't go into them further but I will outline them
 
+Please maintain online etiquette—don’t dox someone just because you lost an argument, out of hatred, or because that person is innocent and not a criminal. Honestly, this is a stupid thing to do. Do you think doxing someone makes you look cool? Impressive? Not to me. If you dox an innocent person just because you lost an argument in a debate, or out of hatred for someone, that’s a stupid thing to do. If you want to dox someone, do it to people who are actually guilty and evil—that will be more helpful to others—but report it ethically and don’t spread it all over the internet. I do not support doxing, remember. If you want to report someone, report them to the authorities, such as the police or law enforcement
+
 ### Public Profile
 
 Public information such as you use your full name, include an email address, location or region and link other social media as well as additional documents such as profile photos, your status and friends of your friends. And this data has been indexed by search engines such as Google, Bing and others. As for public profiles from third parties such as brokerage data sites, archives, government sites, documents indexed by search engines and other patterns that I cannot mention in detail
@@ -25,7 +27,7 @@ There is also other information, but I cannot explain it in detail. Even though 
 
 ### Insiders 
 
-Be careful of insiders. There are many out there who might hate you; they’ll do anything to get you into trouble. These insiders can provide information such as your name, school, address, and who you are—either explicitly or just the basics. Doxers and these insiders are very disruptive and annoying. I think that even if they can’t dox you—for example, if they can’t find your data—there are times when these insiders will leak your information
+Be careful of insiders. There are many out there who might hate you they’ll do anything to get you into trouble. These insiders can provide information such as your name, school, address, and who you are either explicitly or just the basics. Doxers and these insiders are very disruptive and annoying. I think that even if they can’t dox you for example, if they can’t find your data here are times when these insiders will leak your information e.g your friend leak your information
 
 # How to prevent
 
