@@ -268,3 +268,11 @@ Lone Wolf is a term used to describe an independent individual who tends to be s
 65. Blueprint 
 
 Blueprint is a detailed design that forms the main basis for building, creating, or developing something, providing clear direction and structure. Blueprints not only provide an overview, but also encompass concepts, structures, systems, and the steps required to realise an idea in practice. In various fields, blueprints are used as the main guidelines to ensure that the process runs more smoothly, is better organised, and is in line with the planned objectives. For this reason, blueprints are often considered the foundation on which projects, works, or systems can be built and developed effectively
+
+66. Mainstream 
+
+Mainstream is an English term that means “the dominant or widely accepted trend,” referring to ideas, lifestyles, cultures, or styles that are embraced, liked, and considered normal by the majority of society. Things that are mainstream are generally popular, conventional, and commonly found in everyday life
+
+67. AI Slop 
+
+AI slop refers to low-quality, bland, or meaningless digital content that is mass-produced using generative AI, often with little to no human oversight. This type of content includes images, videos, and text that flood social media platforms (such as the “Shrimp Jesus” images on Facebook) and are typically created for clickbait purposes and quick monetization
