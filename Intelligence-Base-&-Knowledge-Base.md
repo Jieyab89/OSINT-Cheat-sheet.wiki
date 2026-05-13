@@ -276,3 +276,7 @@ Mainstream is an English term that means “the dominant or widely accepted tren
 67. AI Slop 
 
 AI slop refers to low-quality, bland, or meaningless digital content that is mass-produced using generative AI, often with little to no human oversight. This type of content includes images, videos, and text that flood social media platforms (such as the “Shrimp Jesus” images on Facebook) and are typically created for clickbait purposes and quick monetization
+
+68. Shell Company 
+
+A shell company is a corporate entity that is legally established but has no active business operations, no physical office, and no employees. Such companies often exist only on paper or consist solely of legal documents
