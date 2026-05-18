@@ -288,3 +288,7 @@ An attack surface is a mapping used to identify vulnerabilities across all expos
 70. Offshore Account 
 
 An offshore account is a bank or financial account opened outside the country where the account holder resides or operates, typically used for international transactions, asset protection, financial privacy, or cross-border business structures
+
+71. Enumeration 
+
+Enumeration  is the process of gathering and identifying detailed information about a target or system to identify assets, services, users, configurations, and vulnerabilities. For example, it involves identifying misconfigurations on a server or discovering database backups, error messages, or other relevant information within the target system that could potentially be exploited
