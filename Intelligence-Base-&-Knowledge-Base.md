@@ -280,3 +280,10 @@ AI slop refers to low-quality, bland, or meaningless digital content that is mas
 68. Shell Company 
 
 A shell company is a corporate entity that is legally established but has no active business operations, no physical office, and no employees. Such companies often exist only on paper or consist solely of legal documents
+
+69. Attack Surface 
+An attack surface is a mapping used to identify vulnerabilities across all exposed assets in order to uncover potential initial access paths, security weaknesses, and potential pivots between assets within a system or organizational environment. Examples include data leaks, document leaks, IP addresses, DNS, employees, and others
+
+70. Offshore Account 
+
+An offshore account is a bank or financial account opened outside the country where the account holder resides or operates, typically used for international transactions, asset protection, financial privacy, or cross-border business structures
