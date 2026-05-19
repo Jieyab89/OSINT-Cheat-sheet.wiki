@@ -293,6 +293,6 @@ An offshore account is a bank or financial account opened outside the country wh
 
 Enumeration  is the process of gathering and identifying detailed information about a target or system to identify assets, services, users, configurations, and vulnerabilities. For example, it involves identifying misconfigurations on a server or discovering database backups, error messages, or other relevant information within the target system that could potentially be exploited
 
-# Combolist
+# 72. Combolist
 
 A combolist is a collection of credential data that typically contains pairs of email addresses or usernames and passwords in a simple format such as email:password. This data generally originates from database breaches, phishing, information-stealing malware (infostealers), or the consolidation of various older breaches into a single large list. It is called a “combo” because it combines account identities with their passwords. In the world of cybersecurity, combolists are often associated with credential stuffing—automated login attempts across multiple services using leaked credentials, exploiting the habit of users reusing the same password across many sites. However, on the defensive side, security firms also use this type of data to detect compromised accounts and alert users to change their passwords and enable two-factor authentication
