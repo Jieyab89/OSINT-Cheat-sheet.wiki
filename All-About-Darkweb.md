@@ -1,3 +1,7 @@
+# All About Darkweb
+
+Tips and trick for DARKINT (dark web intelligence) assesment and analysis, info gath
+
 # What is Darkweb?
 
 The dark web is the World Wide Web content that exists on darknets (overlay networks) that use the Internet, but require specific software, configurations, or authorization to access. Through the dark web, private computer networks can communicate and conduct business anonymously without divulging identifying information, such as a user's location. The dark web forms a small part of the deep web, the part of the web not indexed by web search engines, although sometimes the term deep web is mistakenly used to refer specifically to the dark web
@@ -81,13 +85,9 @@ How does the DOJ (Department of Justice) take over dangerous websites—both on 
 If it’s an onion site? Since onion sites are not regulated by IANA and ICANN, there are several methods available, though I cannot specify them explicitly. Here are some ways they take over:
 
 1. Seizing the VPS. Onion sites can run on a VPS; you can set one up yourself using the TOR service
-
 2. Misconfiguration on the onion site
-
 3. Seizing the physical server actually running the operation
-
 4. Obtaining the onion site’s private key
-
 5. Conducting undercover and insider operations (for details, read about HUMINT)
 
 Read more : https://jieyab89-osint.gitbook.io/jieyab89-osint-cheat-sheet-wiki-tips/osint-tool-resouces-usage/all-about-darkweb-tips-darkweb-osint-assessments 
