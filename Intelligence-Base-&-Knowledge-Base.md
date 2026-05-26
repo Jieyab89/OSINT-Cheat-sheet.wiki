@@ -296,3 +296,7 @@ Enumeration  is the process of gathering and identifying detailed information ab
 # 72. Combolist
 
 A combolist is a collection of credential data that typically contains pairs of email addresses or usernames and passwords in a simple format such as email:password. This data generally originates from database breaches, phishing, information-stealing malware (infostealers), or the consolidation of various older breaches into a single large list. It is called a “combo” because it combines account identities with their passwords. In the world of cybersecurity, combolists are often associated with credential stuffing—automated login attempts across multiple services using leaked credentials, exploiting the habit of users reusing the same password across many sites. However, on the defensive side, security firms also use this type of data to detect compromised accounts and alert users to change their passwords and enable two-factor authentication
+
+# 73. Decoy 
+
+A decoy is a lure, trap, or fake object that is used to trick, distract, or lure a target into a certain direction. The term is very popular in business strategy (the decoy effect), the military, and gaming. It can be used to trick enemy radar, waste enemy ammo, or divert attacks from real military assets or other things in intelligence
