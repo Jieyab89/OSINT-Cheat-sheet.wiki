@@ -300,3 +300,15 @@ A combolist is a collection of credential data that typically contains pairs of 
 # 73. Decoy 
 
 A decoy is a lure, trap, or fake object that is used to trick, distract, or lure a target into a certain direction. The term is very popular in business strategy (the decoy effect), the military, and gaming. It can be used to trick enemy radar, waste enemy ammo, or divert attacks from real military assets or other things in intelligence
+
+# 74. Pivoting 
+
+Pivoting is a technique for moving from one piece of information to another related piece of information in order to expand an investigation. From one small clue (information) finding another clue and then continuing to investigate e.g username to parsing social media like Instagram, Facebook then check the each results 
+
+# 75. Parsing
+
+Parsing is the process of extracting, breaking down, and then organizing raw data into a format that is easier to read or analyze. It transforms unstructured data into structured information. For example, extracting phone numbers or reading file metadata
+
+# 76. Data Correlation
+
+Data correlation is the process of linking different data sets to identify relationships, patterns, or commonalities. It involves combining pieces of information to form a clearer picture. E.g. Email darkfox77@mail.com. Twitter username darkfox, GitHub uses the same email address
