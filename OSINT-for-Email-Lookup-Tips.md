@@ -151,4 +151,8 @@ If the email uses a Google service—such as @gmail.com or similar—check for i
 
 Parse the data you’ve found—such as aliases, company names, first and last names, commonly used usernames, nicknames, and other information—and map it to various email services like Google or Gmail, or to the domains you’ve identified, for example. For the username “ABC,” you can parse this data to create email addresses—this is similar to a brute-force or email permutator attack—but using the wordlist you have from the clues you’ve found, such as ABC@gmail.com, ABC@tes.com, ABC1337@gmail.com, etc. Doing this usually uncovers details you might have missed if your information hits a dead end
 
+# 14. Pivoting and Data Correlation
+
+Try pivoting if you’ve hit a dead end with your information, try digging deeper into the clues you’ve found—such as a username, frequently used services, interests, or points of interest (POIs)—and the correlations between the data you’ve uncovered. Use techniques like rainbow tables—for instance, performing brute-force attacks and email permutations based on the clues and correlated data you’ve uncovered. If that yields no results, try pivoting to other sources, such as forums they frequently visit, e-commerce sites, or related business information, among others. This depends on your enumeration and reconnaissance efforts; I typically parse through large datasets and pivot to uncover hidden email addresses
+
 *Soon i will added if there is a new technique OK!
