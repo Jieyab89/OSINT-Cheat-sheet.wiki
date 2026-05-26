@@ -141,6 +141,14 @@ If you understand what domain extensions like .com and other things are. You can
 
 https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains
 
-As for other techniques such as Whois also check the Whois history, you can find out the owner of the domain or about the web, for example commercial sites, communities, tv and others, for example such as @gmail.com, @icloud.com, phone number, address and other things, well this email you can recognise there are many email formats that can be used for instructions or information about email.
+As for other techniques such as Whois also check the Whois history, you can find out the owner of the domain or about the web, for example commercial sites, communities, tv and others, for example such as @gmail.com, @icloud.com, phone number, address and other things, well this email you can recognise there are many email formats that can be used for instructions or information about email
+
+# 12. Check the Google Service 
+
+If the email uses a Google service—such as @gmail.com or similar—check for information like exported IDs, GAIA, Google Maps, and other Google services. If you’re skilled in programming, I recommend creating your own script to enumerate Google services; however, if you’re not, you can use platforms like Epios, OSINT Industries, and others. Checking Google services on these platforms can sometimes reveal interesting findings
+
+# 13. Parsing the Information was Collected 
+
+Parse the data you’ve found—such as aliases, company names, first and last names, commonly used usernames, nicknames, and other information—and map it to various email services like Google or Gmail, or to the domains you’ve identified, for example. For the username “ABC,” you can parse this data to create email addresses—this is similar to a brute-force or email permutator attack—but using the wordlist you have from the clues you’ve found, such as ABC@gmail.com, ABC@tes.com, ABC1337@gmail.com, etc. Doing this usually uncovers details you might have missed if your information hits a dead end
 
 *Soon i will added if there is a new technique OK!
