@@ -233,7 +233,7 @@ CIR (Cyber Incident Response) is a structured process for detecting, analyzing, 
 
 Grey literature is a type of information produced outside traditional publishing and distribution channels, such as scientific journals or books. Examples include research reports, conference papers, theses, dissertations, government documents, and other similar materials. Grey literature is often not indexed in general bibliographic databases and may be difficult to find or access through normal publication channels
 
-# 57. Direction Finding
+# 57. Direction Finding (DF)
 
 Direction Finding (DF) is the process of determining the direction from which a radio signal or electromagnetic wave originates. It involves the use of antennas and receivers to detect and analyze signals, enabling the location of the signal source to be determined. DF has a wide range of applications, including military, aviation, maritime, and even sports such as radio orienteering
 
@@ -372,3 +372,51 @@ On adult forums or websites, “Lolita” is often misused as a sexual term refe
 # 91. Gooner 
 
 "Gooner" often refers to someone who spends too much time on or is obsessed with pornographic content or excessive masturbation. It is almost always used in an NSFW (adult) context
+
+# 92. Wardriving
+
+Wardriving is the activity of searching for and mapping public or private Wi-Fi networks and telecommunications signals while traveling in a vehicle. This activity is typically performed using a laptop or smartphone equipped with a wireless device, antenna, and GPS to detect and record the location of the signals found
+
+# 93. GNSS
+
+GNSS (Global Navigation Satellite System) is a satellite-based navigation system used to determine location, speed, direction, and time globally. GNSS encompasses various navigation satellite systems such as GPS, GLONASS, Galileo, and BeiDou. This technology is widely used in smartphones, vehicles, aviation, shipping, mapping, and modern tracking and navigation systems
+
+# 94. Dataset 
+
+A dataset is a structured collection of data for analysis, AI/machine learning training, research, or information processing. Datasets can contain text, numbers, images, audio, video, or metadata collected from various sources
+
+# 95. Data Harvesting 
+
+Data harvesting is the process of collecting large amounts of data from various digital sources, such as websites, social media, applications, IoT devices, and online networks. The collected data can include user information, metadata, activities, locations, and even behavioral patterns for analysis, marketing, research, or system development purposes. For example, a password storage system using a database is considered password harvesting
+
+# 96. APT
+
+An Advanced Persistent Threat (APT) is a type of organized cyberattack carried out covertly, continuously, and targeted against specific targets such as companies, governments, or critical infrastructure. APT perpetrators typically possess advanced technical capabilities, substantial resources, and long-term goals such as espionage, data theft, sabotage, or permanent access to the victim's system. Unlike traditional attacks, APTs focus on infiltrating the target network slowly to avoid detection, then maintaining access to the target network for as long as possible while gathering information or conducting specific operations
+
+# 97. Prohibited Commercial
+
+Prohibited Commercial is a term that refers to business activities, trade, or commercial transactions prohibited by law, regulation, company policy, or specific platform terms. This prohibition typically applies to activities that are illegal, high-risk, unethical, or contrary to compliance rules. Examples include the trade in illegal goods, fraudulent transactions, money laundering, the sale of stolen data, or services that violate government regulations or digital platform policies
+
+# 98. Power Parity Purchasing
+
+Purchasing Power Parity (PPP) is an economic concept used to compare currency values ​​and the cost of living between countries based on the purchasing power of similar goods and services. PPP is often used to measure living standards, economic strength, and income comparisons more realistically than simply using exchange rates. For example, the price of food or daily necessities in one country may be cheaper even if its currency is lower
+
+# 99. BTS
+
+A BTS (Base Transceiver Station) is a telecommunications device or tower that transmits and receives radio signals between a cellular operator's network and user devices, such as smartphones. BTSs are a key component of a telco network, providing calls, SMS, and 4G and 5G data connections. Each BTS typically has multiple antennas and a coverage sector that regulates signal coverage in a specific area
+
+# 100. Triangulation 
+
+Triangulation is a method of determining the location of an object or device by comparing the direction, distance, or signal strength of multiple reference points. This technique is commonly used in GNSS, telecommunications networks, Wi-Fi, radar, and location tracking systems. In telecommunications, triangulation is often used to estimate a device's position based on multiple base stations or signal sources around the target
+
+# 101. Azimuth 
+
+Azimuth is a horizontal angle used to determine an object's orientation relative to north. Its value is measured clockwise from 0° to 360°. In telecommunications and RF (RF (Radio Frequency) is an electromagnetic wave used for wireless communication over the air. RF is used in various technologies such as Wi-Fi, Bluetooth, radio, television, GPS/GNSS, RFID, and even 4G and 5G cellular networks), azimuth is often used to indicate the direction of a base station (BTS) antenna or antenna sector. For example, an antenna with an azimuth of 90° points east. This concept is also used in navigation, GNSS, mapping, military, and geospatial surveying
+
+# 102. CellMapper 
+
+CellMapper is an application and crowdsourcing platform used to map cellular networks such as GSM, LTE, 4G, and 5G based on user-collected data. This application utilizes GPS and radio information from smartphones to display BTS/tower locations, signal strength, antenna sectors, and cellular operator coverage on a digital map. CellMapper is often used for telco network analysis, signal optimization, RF surveys, network troubleshooting, and telecommunications research
+
+# 103. RF (Radio Frequency)
+
+RF (Radio Frequency) refers to the radio frequency used to send and receive wireless communications over the air. RF technology is used in Wi-Fi, Bluetooth, radio communications, RFID, GPS/GNSS, and even 4G and 5G cellular networks. In telecommunications, RF is related to signal analysis, antennas, frequency spectrum, and wireless communication between devices
