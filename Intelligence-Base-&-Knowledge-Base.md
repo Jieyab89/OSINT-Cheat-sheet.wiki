@@ -312,3 +312,47 @@ Parsing is the process of extracting, breaking down, and then organizing raw dat
 # 76. Data Correlation
 
 Data correlation is the process of linking different data sets to identify relationships, patterns, or commonalities. It involves combining pieces of information to form a clearer picture. E.g. Email darkfox77@mail.com. Twitter username darkfox, GitHub uses the same email address
+
+# 77. Typosquatting 
+
+Typosquatting is a cyberattack and brand-hijacking technique where threat actors register look-alike domain names—relying on common spelling or typing mistakes—to deceive users. Attackers use these sites to distribute malware, host phishing scams, or serve up ad-heavy pages to steal credentials or siphon web traffic
+
+# 78. Encoding 
+
+Encoding is the process of converting data or information from one format to another according to specific rules, so that the data can be stored, transmitted, or processed more efficiently and securely—for example, Base64, URL-encoding, etc
+
+# 79. Hashing 
+
+Hashing is a one-way mathematical process that converts data (text, files, or passwords) into a unique, fixed-length string of random characters, known as a hash value or digest. It is a one-way process used to verify the authenticity or integrity of data (it cannot be reversed). Examples include MD5, SHA, etc
+
+# 80. Encryption 
+
+Encryption is the process of securing data by converting the original information (plaintext) into unreadable random code (ciphertext) using mathematical algorithms. This data can only be restored to its original form by a party that possesses the correct decryption key. Symmetric Encryption: Uses the same key for both locking (encryption) and unlocking (decryption). It is fast and efficient, but both parties must have the key beforehand. Asymmetric Encryption (Public Key): Uses two different keys. The public key is used for encryption (and can be shared with anyone), and the private key is used for decryption (known only to you). End-to-End Encryption (E2EE): A system where messages are encrypted directly on the sender’s device and decrypted only on the recipient’s device. For example, AES, DES, RSA. Encryption methods include ECB (Electronic Codebook), CBC (Cipher Block Chaining), and CFB (Cipher Feedback)
+
+# 81. UTF
+
+UTF stands for Unicode Transformation Format. It is a character encoding standard that computers use to translate binary numbers (0s and 1s) into human-readable text, letters, symbols, or emojis. Before UTF existed, computers used standards like ASCII, which were very limited and could not display non-Latin characters (such as Arabic, Chinese, or Japanese) or emojis. UTF was created so that every character from every language in the world would have the same unique code on every computer system. Here are the most commonly used types of UTF: UTF-8, UTF-16, UTF-32
+
+# 82. Cookie
+
+A cookie (or HTTP cookie) is a small text file sent by a website and stored on your computer or mobile device by your web browser as you browse the internet. Main Functions of CookiesSession Management: Keeps you logged in to your social media or email account, so you don’t have to enter your username and password every time you navigate to a new page. Personalization: Remembering the settings you’ve chosen, such as language (e.g., selecting Indonesian), display theme (dark/light), or items you’ve added to your online shopping cart and tracking on the site
+
+# 83. API
+
+API stands for Application Programming Interface. An API is a set of rules and protocols that allows one application or software to communicate and exchange data with other applications automatically. Simply put, an API acts like a “waiter” in a restaurant. You (the user) order food (request) through the server, the server relays it to the kitchen (server), and then the server brings the food (response) back to your table. Popular API Protocols/ArchitecturesRESTful API (REST): The most popular architecture today, using standard HTTP protocols (GET, POST, PUT, DELETE). It is very lightweight and flexible.SOAP: An older, more rigid protocol that uses XML format. It is typically used by the banking sector due to its very strict security standards.GraphQL: A modern alternative to REST developed by Facebook. It allows clients to request only the specific data they need, thereby conserving data usage
+
+# 84. HTTP Request
+
+An HTTP request is an electronic message sent by a client (such as a web browser, mobile app, or client API) to a server to request data or perform a specific action. Every time you type a website address, click a button, or submit a form, your device is sending an HTTP request. Example POST, GET, HEAD and have a HTTP request header, HTTP response header, HTTP Body 
+
+# 85. Browser Fingerprints 
+
+Browser fingerprinting is an advanced tracking technique used by websites to identify and uniquely identify your device based on a combination of unique settings in your browser and operating system. Unlike cookies, which are artificial files stored on your device, browser fingerprinting uses native information that your device voluntarily transmits when sending an HTTP request, example user agent, timezone, pixel layout and etc 
+
+# 86. Red District
+
+A red-light district is an urban area where businesses related to the commercial sex industry—such as prostitution, adult stores (sex shops), and strip clubs—are concentrated (a district where brothels are concentrated)
+
+# 87. Macro Documents
+
+A macro document is a document (such as a Word, Excel, or PowerPoint file) that contains a macro—a series of commands or automated code scripts designed to instantly perform repetitive tasks. In the Microsoft Office environment, macros are written using a programming language called VBA (Visual Basic for Applications)
