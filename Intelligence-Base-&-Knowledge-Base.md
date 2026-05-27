@@ -448,3 +448,7 @@ Lateral movement is a technique of transferring access from one system to anothe
 # 110. DOH
 
 DNS over HTTPS (Technology / Computer)In the world of networking and cybersecurity, DoH is a protocol that encrypts website address (DNS) requests and lookups using HTTPS. Function. Hides your browsing activity from internet providers (ISPs) or hackers, so that your privacy and security online are better protected 
+
+# 111. Surveillance 
+
+Surveillance generally means close supervision or monitoring. For example, monitoring using CCTV cameras, drones, or tracking software can be used in tactical intelligence or other fields, depending on the context. This surveillance can be processed and analyzed in visual formats, such as maps, nodes, or graphs, and can be combined with face recognition for similar data enrichment in surveillance and monitoring
