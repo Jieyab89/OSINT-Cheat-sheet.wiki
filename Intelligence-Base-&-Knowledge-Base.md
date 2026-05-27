@@ -420,3 +420,31 @@ CellMapper is an application and crowdsourcing platform used to map cellular net
 # 103. RF (Radio Frequency)
 
 RF (Radio Frequency) refers to the radio frequency used to send and receive wireless communications over the air. RF technology is used in Wi-Fi, Bluetooth, radio communications, RFID, GPS/GNSS, and even 4G and 5G cellular networks. In telecommunications, RF is related to signal analysis, antennas, frequency spectrum, and wireless communication between devices
+
+# 104. Sandboxing 
+
+Sandboxing is a technique for running files, applications, or code in an isolated environment to analyze their behavior without affecting the underlying system. In cybersecurity, sandboxes are used to safely detect malware, malicious payloads, and suspicious activity
+
+# 105. C2 (Command Control)
+
+C2 (Command and Control) is a server or infrastructure used by malware and APT operators to communicate with victim devices. Through C2, attackers can send commands, receive stolen data, update payloads, or remotely control the malware
+
+# 106. Supply Chain Attack 
+
+A supply chain attack is an attack method that involves infiltrating trusted third-party software, libraries, vendors, or services. This technique allows malware to spread widely through updates, dependencies, or official software distribution
+
+# 107. Zero Day 
+
+A zero-day, or 0-day, vulnerability is a security vulnerability that is unknown or unpatched by the vendor. Because no patch is available, zero-day exploits are often used by APTs to gain initial access to systems with a high success rate
+
+# 108. Obfuscated 
+
+Obfuscating is a technique that disguises code, scripts, or payloads to make them difficult to read and analyze. Obfuscated malware is typically used to evade detection by antivirus software, security analysts, and monitoring systems
+
+# 109. Lateral Movement 
+
+Lateral movement is a technique of transferring access from one system to another within an internal network after the attacker has successfully gained access to the initial device. The goal is to expand control, obtain sensitive data, or reach key targets within the victim's network
+
+# 110. DOH
+
+DNS over HTTPS (Technology / Computer)In the world of networking and cybersecurity, DoH is a protocol that encrypts website address (DNS) requests and lookups using HTTPS. Function. Hides your browsing activity from internet providers (ISPs) or hackers, so that your privacy and security online are better protected 
