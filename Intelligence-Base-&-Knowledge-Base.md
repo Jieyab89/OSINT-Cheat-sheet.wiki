@@ -356,3 +356,19 @@ A red-light district is an urban area where businesses related to the commercial
 # 87. Macro Documents
 
 A macro document is a document (such as a Word, Excel, or PowerPoint file) that contains a macro—a series of commands or automated code scripts designed to instantly perform repetitive tasks. In the Microsoft Office environment, macros are written using a programming language called VBA (Visual Basic for Applications)
+
+# 88. PDF (Pedo)
+
+"Pedofile" or "PDF" is slang commonly found on forums and is used to refer to a pedophile
+
+# 89. Lolita 
+
+On adult forums or websites, “Lolita” is often misused as a sexual term referring to children or teenagers. This stems from a perversion
+
+# 90. Minor 
+
+"Minor" is a legal and social term for a person who has not yet reached the age of majority as recognized by the state. So “adulthood” isn't just about physical maturity or behavior, but legal status. In short, a minor
+
+# 91. Gooner 
+
+"Gooner" often refers to someone who spends too much time on or is obsessed with pornographic content or excessive masturbation. It is almost always used in an NSFW (adult) context
