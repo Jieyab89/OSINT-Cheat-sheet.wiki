@@ -488,3 +488,7 @@ A proverb is a short saying passed down through generations that conveys a meani
 # 120. Fake Environment 
 
 A fake environment is an artificial or simulated environment designed to mimic a real system for testing, development, training, or security purposes without affecting the actual system. This environment is used so that developers or systems can safely conduct experiments before deploying to the actual environment (production environment)
+
+# 121. Context 
+
+Context refers to the circumstances, situation, background, or conditions that help explain the meaning of something so that it can be understood more accurately. Context is used to ensure that a word, sentence, action, or event is not misinterpreted. For example, when you search for information, you must at least understand the context as a foundation; otherwise, the results will be BIASED and include a lot of irrelevant information, because keywords, slang, and paragraphs can have multiple meanings and differ in meaning if you don’t know the context. Our role is to understand the information we’re going to use and to identify and deduce the context 
