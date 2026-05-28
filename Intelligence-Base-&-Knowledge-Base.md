@@ -468,3 +468,15 @@ SWAT (Special Weapons and Tactics) is a special police unit. Its members are tra
 # 115. RoE
 
 RoE (Rules of Engagement) are legal and tactical protocols that govern when and how law enforcement officers (such as SWAT teams in the U.S.) or military personnel may use force, including lethal force
+
+# 116. Proxy 
+
+A proxy is an intermediary server that acts as a defensive barrier between an internal network (user devices) and an external network (the internet). In the world of cybersecurity, a proxy is not merely a tool for hiding identity, but a means of controlling data traffic to prevent cyberattacks. For example: Forward Proxy: Ensures security from the inside out. Connects a group of internal users to the public internet while filtering out harmful websites. Reverse Proxy: Ensures security from the outside in. Placed in front of a company’s web server to filter, inspect, and secure requests from the internet before they reach sensitive data
+
+# 117. EDR (Endpoint Detection and Response)
+
+The SOC (Security Operations Center) and EDR (Endpoint Detection and Response) serve as the "eyes, ears, and ground forces" for cybersecurity analysts. EDR is the primary tool for monitoring, detecting, and responding to threats directly at the endpoint level—such as laptops, employee computers, servers, and IoT devices
+
+# 118. SOC (Security Operations Center)
+
+The SOC (Security Operations Center) is the main command center for the Blue Team. If the Blue Team is the overarching umbrella for all the tactics, people, and technologies tasked with defending the organization, then the SOC is the physical or virtual location where that team works every day to monitor attacks in real time. The SOC is the frontline that never sleeps. Analysts within the SOC constantly monitor security dashboards for signs of intrusion. The SOC collects all logs and data from other Blue Team tools (such as firewalls, proxies, EDR, and antivirus) into a single centralized system called SIEM (Security Information and Event Management)
