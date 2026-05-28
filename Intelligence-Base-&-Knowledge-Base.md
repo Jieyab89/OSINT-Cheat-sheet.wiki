@@ -452,3 +452,19 @@ DNS over HTTPS (Technology / Computer)In the world of networking and cybersecuri
 # 111. Surveillance 
 
 Surveillance generally means close supervision or monitoring. For example, monitoring using CCTV cameras, drones, or tracking software can be used in tactical intelligence or other fields, depending on the context. This surveillance can be processed and analyzed in visual formats, such as maps, nodes, or graphs, and can be combined with face recognition for similar data enrichment in surveillance and monitoring
+
+# 112. Dopamine 
+
+Dopamine is a natural chemical in the brain that acts as a neurotransmitter (a messenger). Often referred to as the “happiness hormone,” dopamine plays a major role in regulating motivation, learning, and feelings of pleasure, as well as prompting you to repeat satisfying activities
+
+# 113. Breaching (SWAT)
+
+In SWAT operations, “breaching” refers to a tactic involving forced entry to gain rapid access to a locked building or an area barricaded by the enemy. It is a crucial initial step before the team carries out a raid in high-risk situations such as hostage rescues
+
+# 114. SWAT
+
+SWAT (Special Weapons and Tactics) is a special police unit. Its members are trained and equipped with specialized weapons to handle high-risk situations that are beyond the capabilities of regular police officers, such as hostage rescues, dangerous arrests, and counterterrorism operations
+
+# 115. RoE
+
+RoE (Rules of Engagement) are legal and tactical protocols that govern when and how law enforcement officers (such as SWAT teams in the U.S.) or military personnel may use force, including lethal force
