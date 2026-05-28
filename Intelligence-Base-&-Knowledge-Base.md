@@ -480,3 +480,11 @@ The SOC (Security Operations Center) and EDR (Endpoint Detection and Response) s
 # 118. SOC (Security Operations Center)
 
 The SOC (Security Operations Center) is the main command center for the Blue Team. If the Blue Team is the overarching umbrella for all the tactics, people, and technologies tasked with defending the organization, then the SOC is the physical or virtual location where that team works every day to monitor attacks in real time. The SOC is the frontline that never sleeps. Analysts within the SOC constantly monitor security dashboards for signs of intrusion. The SOC collects all logs and data from other Blue Team tools (such as firewalls, proxies, EDR, and antivirus) into a single centralized system called SIEM (Security Information and Event Management)
+
+# 119. Proverb 
+
+A proverb is a short saying passed down through generations that conveys a meaning, advice, or life lesson. Proverbs are typically used to describe human experiences, offer warnings, or convey wisdom in a concise and memorable way
+
+# 120. Fake Environment 
+
+A fake environment is an artificial or simulated environment designed to mimic a real system for testing, development, training, or security purposes without affecting the actual system. This environment is used so that developers or systems can safely conduct experiments before deploying to the actual environment (production environment)
