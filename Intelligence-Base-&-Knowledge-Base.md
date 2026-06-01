@@ -508,3 +508,27 @@ A guerrilla strategy is an unconventional, low-resource, high-impact approach th
 # 125. Whistleblower 
 
 A whistleblower is a person who reveals illegal, unethical, fraudulent, or harmful activities happening inside an organization, company, or government institution. They usually expose misconduct to authorities, the media, or the public in order to protect public interest, accountability, or safety, even though doing so may involve personal or professional risk
+
+# 126. OCR (Optical Character Recognition)
+
+OCR (Optical Character Recognition) is a technology that scans and recognizes text in images, photos, or physical documents (such as scanned paper), then converts it into editable and searchable digital text
+
+# 127. BLOB
+
+BLOB stands for Binary Large Object. In software development (dev) and the IT world, it is a special data type used to store large binary data (such as images, videos, audio, or document files) as a single, complete unit within a database or cloud storage. It is generally used to manage unstructured files that cannot be stored as plain text (such as strings or integers). In practice, storing files directly in a database using the BLOB data type often makes the database slow and heavy. Therefore, developers usually prefer to store the physical files on a dedicated storage service (such as AWS S3 or Google Cloud Storage) and only store the link (URL) within the database
+
+# 128. Poll
+
+Poll. In the context of software development and IT professionals, polling (or polled I/O) is a technique in which a system or application continuously and periodically checks the status (data request) of a server, system, or device. This term has a different meaning from the general concept of polling (as in a survey). In web or backend application development, polling is the process where a client (such as a website or mobile app) sends repeated requests at specific time intervals to check for data updates or task status
+
+# 129. Webhook 
+
+A webhook is an automated method of communication between applications that sends data in real time as soon as an event occurs. In software development and IT operations, webhooks act as “instant messengers” that trigger specific actions without requiring the receiving system to constantly check for updates (polling)
+
+# 130. IoC  
+
+Indicators of Compromise (IoCs) are forensic artifacts or evidence left behind on a network or endpoint that suggest a security breach or cyberattack has already occurred. Acting as digital breadcrumbs, they help cybersecurity teams identify intrusions, contain active threats, and mitigate damage. Common Types of IoCs. Network-Based: Unusual outbound traffic, connections to unknown/malicious IP addresses, anomalous DNS requests, or massive spikes in database requests. Host-Based: Suspicious file hashes, unauthorized registry or system file changes, and unexpected software installations. Account-Based: Multiple failed logins (brute-force) or geographic irregularities (e.g., successful logins from countries where the organization does not operate). Email-Based: Spoofed sender addresses, malicious attachments, or missing authentication records (SPF, DKIM, DMARC)
+
+# 131. LNK File
+
+An LNK file is a shortcut file in Windows that serves as a link to quickly open a file, folder, or application. This file stores the path information of the original object and is very small in size because it does not contain the main data. It functions like a hyperlink. When you double-click an LNK file, Windows will open the target file or program
