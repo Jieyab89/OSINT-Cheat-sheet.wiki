@@ -532,3 +532,7 @@ Indicators of Compromise (IoCs) are forensic artifacts or evidence left behind o
 # 131. LNK File
 
 An LNK file is a shortcut file in Windows that serves as a link to quickly open a file, folder, or application. This file stores the path information of the original object and is very small in size because it does not contain the main data. It functions like a hyperlink. When you double-click an LNK file, Windows will open the target file or program
+
+# 132. YARA
+
+YARA rules are specialized, open-source pattern-matching scripts used by security analysts to identify, classify, and detect malware or suspicious activity based on text strings, binary data, or byte sequences. Think of them as a highly advanced "GREP" for files and memory.They are heavily utilized in incident response, threat hunting, and malware analysis to establish unique "fingerprints" for malicious code
