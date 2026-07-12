@@ -20,42 +20,51 @@ This is the same as a public profile, but I will explain in this social media, s
 
 As we all know, data leaks are terrible and scary things. Once data has been leaked, it is difficult to delete because many people or platforms have already downloaded or stored it, and this leaked data is often used by irresponsible individuals to dox you. This is different from legal OSINT platforms or tools. Legal OSINT tools do not display raw data or clear text, and most purchases or ownership of these tools need to be verified through KYC, legal access, or companies with specific purposes (not just anyone), but there are some tools that display a small portion of the data and have censorship. There are also tools that do not censor data. Each tool has its own characteristics. Legal tools have strict EULAs or ToS, for example, data cannot be distributed to the public or other parties, and they comply with rules and regulations
 
-### Malware and log stealers
+### Malware and Log Stealers
 
 As we know, many people are affected by malware and stealers, from professionals to the general public. Many irresponsible people use these data dump stealers to hack and dox you, while others intimidate and steal from you depending on their motives. Regardless, strengthen your passwords, change them, and use a mobile 2FA application and recovery code
 There is also other information, but I cannot explain it in detail. Even though this is for a good purpose, there is still the potential for misuse by irresponsible parties
 
-### Insiders 
+### Insiders (Whistleblower)
 
-Be careful of insiders. There are many out there who might hate you they’ll do anything to get you into trouble. These insiders can provide information such as your name, school, address, and who you are either explicitly or just the basics. Doxers and these insiders are very disruptive and annoying. I think that even if they can’t dox you for example, if they can’t find your data here are times when these insiders will leak your information e.g your friend leak your information
+Be careful of insiders e.g friends, organization also individual. There are many out there who might hate you they’ll do anything to get you into trouble. These insiders can provide information such as your name, school, address, and who you are either explicitly or just the basics. Doxers and these insiders are very disruptive and annoying. I think that even if they can’t dox you for example, if they can’t find your data here are times when these insiders will leak your information e.g your friend leak your information
 
-# How to prevent
+### Data Broker 
 
-## Reduce public sharing of your personal information
+Data brokers are individuals, groups, or companies that collect, manage, enrich, archive, and distribute data from various sources for sale, exchange, or transfer to other parties. The data they hold may be obtained through techniques such as web scraping, automated data collection (crawling), aggregation from open sources, purchasing data from commercial providers, partnerships with information providers, or the maintenance of continuously compiled data archives. Consequently, data brokers often possess historical databases containing information that is no longer available on the internet but remains stored in their internal archives
 
+Data brokers generally have the ability to link disparate pieces of information from various sources to generate comprehensive profiles or insights regarding individuals, organizations, digital assets, or events. In addition to periodic data collection via scraping and crawling, they perform data normalization, deduplication, correlation, and archiving to build and maintain up-to-date repositories
+
+## How to prevent
+
+1. Reduce public sharing of your personal information
 Reduce sharing personal information about you, such as your problems, romantic relationships, your background, your family as in the real world, especially on social media
 
-## Watch out for your friends
+2. Watch out for your friends
 
-Friends can become weapons to attack you, we don't know but it will happen. Like your friends leaking information, storing information about you and even scrapping in your social media, so it's worth knowing
+Friends can become weapons to attack you, we don't know but it will happen. Like your friends leaking information, storing information about you and even scrapping in your social media, so it's worth knowing is likely whistleblower also insider
 
-## Understanding OPSEC
+3. Understanding OPSEC
 
 OPSEC. You should apply this for example. Don't use your real name, address, or phone number on public accounts, use different usernames and emails for each platform, use VPN, separate your email address for personal and social media, apply 2FA on every social media account, always be aware of social engineering (Social E). You must understand how their attacks, there is a lot of OPSEC that you can apply, but I can't explain in detail, OPSEC is a secret thing that is done to everyone
 
-## Delete digital footprints
+4. Delete digital footprints
 
 Delete some of your digital footprints such as photos, links and other things
 
-## Use your own device
+5. Use your own device
 
 If you are traveling or in public, try to use your own devices such as the internet, cellphones, chargers and so on, this is to reduce wiretapping and access from the public that you do not know, use the right device and always be vigilant, don't forget to set your cellphone security and turn off bluetooth if not in use, turn off the wifi auto connect, turn off the gsm network temporarily
 
-## Change password and add 2FA (MFA)
+6. Change password and add 2FA (MFA)
 
 If your credentials are compromised, change your password immediately, always use 2FA or MFA, and monitor your login information and activity while your account is compromised or has been hacked. If possible, delete all activity logs, change all old configurations, and enable MFA or 2FA
 
-# Take a notes
+7. Canary Trap
+
+This concept is known as a canary trap or seeded information, a technique in which unique variations are embedded into the information distributed to each recipient in order to identify the source of a leak if the information is disclosed to unauthorized parties. Example, create a scenario or set up a specific condition regarding the dissemination of your data. For instance, share information with multiple people but introduce slight variations—such as claiming to be a member of "Hacker Team ABC" that breached "Company ABC" using "Technique ABCD." By using these variations as unique identifiers (or "keys") for each recipient, you can track the source of the leak should the confidential information be exposed; in short, this functions like a canary token
+
+## Take a notes
 
 I am not here to teach or doxing, it should be noted that everyone does not want to be disturbed by their privacy so respect everyone's privacy, why is there or happens doxing? From my knowledge and existing data, doxing is often done by irresponsible people with backgrounds such as envy (crab mentality), not liking you (haters), you are a scammer or cheater, you are a noisy or troublemaker who can cause racial and religious, social and disturbing things and there are ignorant people. Of the existing data there are also such as journalists or opinion makers exposed to doxing despite using scientific data and existing evidence. So don't invade people's privacy, don't use doxing on anyone
 
