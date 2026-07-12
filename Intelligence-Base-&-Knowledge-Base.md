@@ -544,3 +544,15 @@ A shadowban is a measure taken by social media platforms to surreptitiously rest
 # 134. DOI (Digital Object Identifier)
 
 A Digital Object Identifier (DOI) is a system of unique and permanent alphanumeric identifiers used globally to specifically identify digital documents. In the global academic and publishing sectors, the DOI serves as an official standard of identity for journal articles, conference proceedings, theses, books, and scientific datasets. The system was developed by the International DOI Foundation (IDF) and is officially managed by international registration agencies such as Crossref or DataCite. The advent of the DOI has revolutionized the way the academic world archives, tracks, and integrates digital scholarly work on a global scale
+
+# 135. Insider
+
+An insider is an individual or group with authorized or unauthorized access to an organization's internal information, systems, assets, or resources that have not been made public. Such access is gained through their position, relationships, job responsibilities, business partnerships, or direct involvement with the organization. By virtue of the trust placed in them and their access privileges, an insider can gain knowledge of sensitive information—such as customer data, internal documents, business strategies, trade secrets, system credentials, and operational plans—that is inaccessible to external parties
+
+# 136. Data Broker 
+
+Data brokers are individuals, groups, or companies that collect, manage, enrich, archive, and distribute data from various sources for sale, exchange, or transfer to other parties. They obtain data through methods such as web scraping, automated crawling, open-source aggregation, commercial data providers, partnerships, and long-term data archiving. As a result, they often maintain historical databases containing information that is no longer publicly available online
+
+# 137. Canary Trap
+
+Canary Trap is an information security and intelligence technique in which each recipient is given a slightly different version of the same confidential information. If the information is leaked, the unique variation allows the distributor to identify the likely source of the disclosure and trace the leak back to a specific recipient
