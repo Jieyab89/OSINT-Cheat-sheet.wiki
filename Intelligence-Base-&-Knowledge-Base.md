@@ -54,13 +54,13 @@ Communications intelligence focuses information gathered from the communications
 
 # 13. CSINT 
 
-CSINT is Cyber ​​Security Intelligence In the world of intelligence, CSINT refers to and analysis related to cyber security which is used to protect computer systems, networks and data from threat information and cyber attacks. CSINT can also involve the use of classified information sources, such as intercepted communications or data from surveillance systems, typically used by authorized investigators. Examples include specialist analytical and forensic tools, secret geolocation service, A collection of confidential data provided by law enforcement agencies, subscription and special tools
+**CSINT ** is Cyber ​​Security Intelligence In the world of intelligence, CSINT refers to and analysis related to cyber security which is used to protect computer systems, networks and data from threat information and cyber attacks. CSINT can also involve the use of classified information sources, such as intercepted communications or data from surveillance systems, typically used by authorized investigators. Examples include specialist analytical and forensic tools, secret geolocation service, A collection of confidential data provided by law enforcement agencies, subscription and special tools
 
 Also 
 
-CSINT stands for “Closed Source Intelligence”. This is information that is not publicly available, such as law enforcement data, goverment data, education records, banking records, or medical records, this come from closed source like informan, goverment database, banking database and etc or other things
+**CSINT ** stands for "Closed Source Intelligence". This is information that is not publicly available, such as law enforcement data, goverment data, education records, banking records, or medical records, this come from closed source like informan, goverment database, banking database and etc or other things
 
-_*Notes : The meaning depends on the context being discussed. For example, “private data” in CSINT can refer to different things. CSINT may mean Cyber Security Intelligence, which relates to cyber activities or operations_
+_*Notes : The meaning depends on the context being Jieyab89 discussed. For example, “private data” in CSINT can refer to different things. CSINT may mean Cyber Security Intelligence, which relates to cyber activities or operations_
 
 # 14. Espionage
 
@@ -556,3 +556,35 @@ Data brokers are individuals, groups, or companies that collect, manage, enrich,
 # 137. Canary Trap
 
 Canary Trap is an information security and intelligence technique in which each recipient is given a slightly different version of the same confidential information. If the information is leaked, the unique variation allows the distributor to identify the likely source of the disclosure and trace the leak back to a specific recipient
+
+# 138. Synthetic Aperture Radar (SAR) 
+
+Synthetic Aperture Radar (SAR) is an active remote sensing technology that emits microwave pulses to image the Earth's surface, enabling all-weather, day-and-night observation regardless of cloud cover, smoke, or darkness.  Unlike optical sensors, SAR measures the backscatter of its own transmitted energy, capturing data on surface texture, moisture, and structural geometry rather than reflected sunlight
+
+# 139. Cyber Security Monitoring (CSM) 
+
+Cyber Security Monitoring (CSM) is the process of continuously monitoring systems, networks, applications, and user activity to detect threats, security breaches, or abnormal behavior as early as possible. Its primary goal is to provide visibility into an organization’s security status so that incidents can be detected and addressed quickly
+
+# 140. Confidentiality 
+
+Confidentiality  is a principle of the CIA Triad that ensures information is accessible only to individuals or parties who have the right or authorization to access it. Its primary purpose is to protect data from unauthorized access, use, or disclosure
+
+# 141. Availability 
+
+Availability  is a principle that ensures systems, services, and information are always available and accessible to authorized users when needed. Availability is critical to preventing disruptions to an organization’s operations due to system failures, disasters, or cyberattacks. To maintain availability, organizations implement various mechanisms such as data backups
+
+# 142. MEDINT
+
+MEDINT refers to intelligence related to health and medical information. It is used to analyze health threats, disease outbreaks, the medical conditions in a given region, or a party’s medical capabilities
+
+# 143. BIOINT
+
+BIOINT is intelligence that uses biometric data to identify or analyze individuals. The data used may include fingerprints, facial features, voice, iris patterns, or other biological characteristics
+
+# 144. RADINT
+
+RADINT is intelligence derived from the analysis of radar signals. It is typically used to monitor the activities of objects such as aircraft, ships, or defense systems
+
+# 145. Digital Risk Intelligence
+
+Digital Risk Intelligence is intelligence used to identify and monitor risks in the digital world that affect organizations or individuals
