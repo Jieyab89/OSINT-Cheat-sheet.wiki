@@ -588,3 +588,7 @@ RADINT is intelligence derived from the analysis of radar signals. It is typical
 # 145. Digital Risk Intelligence
 
 Digital Risk Intelligence is intelligence used to identify and monitor risks in the digital world that affect organizations or individuals
+
+# 146. Metaphor 
+
+Metaphor is a figure of speech that directly compares one thing to another to express a deeper meaning, without using comparison words such as "like" or "as". It is used to explain ideas, feelings, or concepts in a more creative and powerful way by connecting them with something familiar. Metaphors help people understand complex meanings more easily and make descriptions more interesting and memorable
