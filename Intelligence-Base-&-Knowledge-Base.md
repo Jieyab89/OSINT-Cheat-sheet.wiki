@@ -592,3 +592,7 @@ Digital Risk Intelligence is intelligence used to identify and monitor risks in 
 # 146. Metaphor 
 
 Metaphor is a figure of speech that directly compares one thing to another to express a deeper meaning, without using comparison words such as "like" or "as". It is used to explain ideas, feelings, or concepts in a more creative and powerful way by connecting them with something familiar. Metaphors help people understand complex meanings more easily and make descriptions more interesting and memorable
+
+# 147. Top Secret Clearance 
+
+Top Secret Clearance is an official authorization granted by a government to an individual, allowing access to the state's most confidential and sensitive information. This clearance is specifically designed to safeguard critical data—such as advanced defense strategies, intelligence operations, and cryptographic codes—the leakage of which could trigger total devastation or cripple a nation's security stability. To obtain this authorization, a candidate must undergo an exhaustive background investigation that entails a complete lack of privacy, during which investigating agents conduct a comprehensive audit of the individual's financial status and psychological stability, as well as interviews regarding their past social circles
