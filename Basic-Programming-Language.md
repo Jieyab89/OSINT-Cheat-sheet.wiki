@@ -911,4 +911,6 @@ On web or fronted&#x20;
 
 <figure><img src="/files/eQY3yj43Ep7CDOhsU7GX" alt=""><figcaption></figcaption></figure>
 
-If you want more something special like bypass the captcha, more accurate need take more time, analysis the API and check each endpoint both on mobile android, ios and web apps target&#x20;
+If you want more something special like bypass the captcha, more accurate need take more time, analysis the API and check each endpoint both on mobile android, ios and web apps target
+
+# More update available in Gitbook 
