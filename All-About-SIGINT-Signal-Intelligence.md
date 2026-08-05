@@ -4,7 +4,7 @@ After discussing [Cell Investigation](https://github.com/Jieyab89/OSINT-Cheat-sh
 
 # AIS (Automatic Identification System)
 
-![AIS](https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Ais_dcu_bridge.jpg/600px-Ais_dcu_bridge.jpg)
+![AIS](https://upload.wikimedia.org/wikipedia/commons/6/63/Ais_dcu_bridge.jpg)
 
 AIS (Automatic Identification System) is a system used to identify and track the position of ships at sea. It transmits information such as a ship's identity, position, speed, and course through radio signals. AIS helps improve navigation safety by allowing ships and maritime authorities to communicate with each other and get information about the presence of other ships in their vicinity. This is especially useful in situations where visibility is limited or in congested waters
 
@@ -122,7 +122,7 @@ This is for use in when searches
 
 # ADS-B (Automatic Dependent Surveillance-Broadcast)
 
-![adsb](https://camo.githubusercontent.com/2a4a4a8fbafde71bfc912f4e31886fb459547998b86b4a3be824baeb2eeb8edb/68747470733a2f2f7777772e73706f727479732e636f6d2f2f6d656469612f777973697779672f626c6f672f31335f2d5f4e617669676174696e675f616e645f4175746f6d6174696f6e5f696e5f7468655f323173745f43656e747572792e706e67) 
+![adsb](https://www.sportys.com//media/wysiwyg/blog/13_-_Navigating_and_Automation_in_the_21st_Century.png) 
 *Image by Github 
 
 ADS-B (Automatic Dependent Surveillance-Broadcast) is a monitoring system used in aviation to automatically track the position of an aircraft. It transmits information about the aircraft's position, speed, and direction at regular intervals via radio signals
@@ -563,7 +563,9 @@ And other attacks, mostly attack you must be on the same network
 # Tips 
 
 You need to spend money to make monitoring tools such as ships and planes or if you are lazy to make them you can subscribe to platforms such as ADSB aircraft tracking or AIS tracker and HLR lookup as well as other platform tools used, I recommend buying existing and trusted ones to save time
- 
+
+# Latest update in Gitbook 
+
 # Reff 
 
 - https://www.oracle.com/in/internet-of-things/#:~:text=The%20Internet%20of%20Things%20(IoT,and%20systems%20over%20the%20internet.
