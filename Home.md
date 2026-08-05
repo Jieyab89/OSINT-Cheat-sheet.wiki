@@ -12,8 +12,6 @@
 
 Contains a knowledge of the resouces on the Jieyab89 list as well as case studies in OSINT and other than OSINT such as tips and tricks in surveillance avoidance and exploring the role of AI or ML for analysis assistance and combating fake news with AI.
 
-Link : https://jieyab89-osint.gitbook.io/jieyab89-osint-cheat-sheet-wiki-tips/
-
 ![image](https://github.com/user-attachments/assets/dc2cb0ee-d2eb-4883-a02f-3b3b44ed92b5)
 
 ## Pro Tips 
