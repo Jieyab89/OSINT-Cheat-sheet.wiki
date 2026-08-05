@@ -41,4 +41,4 @@ Piracy, for this point I don't know much about the law and what the law is like 
 
 Deepfake still has gaps in the process of creating images, for example small details, buildings and accessories and colors and textures or complex details, while I tried to do the prompt myself using chat GPT or Gemini, sometimes the AI ​​missed something, for example a missing finger, unsynchronized mouth movements and still stiff, but sometimes I see posts on Facebook and other platforms that are almost perfect but still have gaps in small details such as accessories, shadows and textures on the clothes they wear. There is also a stiff and strange sounding voice access, but for lay people who don't know this, it will be difficult to differentiate it
 
-Read more: https://jieyab89-osint.gitbook.io/jieyab89-osint-cheat-sheet-wiki-tips/osint-tool-resouces-usage/how-to-spot-a-deepfake 
+# Latest update available in Gitbook 
