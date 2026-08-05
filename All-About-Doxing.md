@@ -32,16 +32,6 @@ There is also other information, but I cannot explain it in detail. Even though 
 
 Be careful of insiders e.g friends, organization also individual. There are many out there who might hate you they’ll do anything to get you into trouble. These insiders can provide information such as your name, school, address, and who you are either explicitly or just the basics. Doxers and these insiders are very disruptive and annoying. I think that even if they can’t dox you for example, if they can’t find your data here are times when these insiders will leak your information e.g your friend leak your information
 
-6. Data Broker&#x20;
-
-Data brokers are individuals, groups, or companies that collect, manage, enrich, archive, and distribute data from various sources for sale, exchange, or transfer to other parties. The data they hold may be obtained through techniques such as web scraping, automated data collection (crawling), aggregation from open sources, purchasing data from commercial providers, partnerships with information providers, or the maintenance of continuously compiled data archives. Consequently, data brokers often possess historical databases containing information that is no longer available on the internet but remains stored in their internal archives
-
-Data brokers generally have the ability to link disparate pieces of information from various sources to generate comprehensive profiles or insights regarding individuals, organizations, digital assets, or events. In addition to periodic data collection via scraping and crawling, they perform data normalization, deduplication, correlation, and archiving to build and maintain up-to-date repositories
-
-7. Doxing as Service&#x20;
-
-Doxing-as-a-Service (DaaS) is an illegal business model where personal data is gathered, organized, and sold on demand. It turns privacy violations into commercial products, using channels like Telegram or the dark web, surface web available to let people pay for target profiles. Where does this data come from? Most of the data comes from data breaches, self-collected data e.g scrapping, purchased leaked databases, and data purchased from data brokers, as well as public datasets—such as public records—to find phone numbers, home addresses, and workplace details also dump stealer logs.  Risks and Legal Action, Victims face severe stress, loss of privacy, and real-life harassment and breaking the law
-
 ### How to prevent
 
 1. Reduce public sharing of your personal information
@@ -64,14 +54,4 @@ Delete some of your digital footprints such as photos, links and other things
 
 If you are traveling or in public, try to use your own devices such as the internet, cellphones, chargers and so on, this is to reduce wiretapping and access from the public that you do not know, use the right device and always be vigilant, don't forget to set your cellphone security and turn off bluetooth if not in use, turn off the wifi auto connect, turn off the gsm network temporarily
 
-6. Change password and add 2FA (MFA)
-
-If your credentials are compromised, change your password immediately, always use 2FA or MFA, and monitor your login information and activity while your account is compromised or has been hacked. If possible, delete all activity logs, change all old configurations, and enable MFA or 2FA
-
-7. Canary Trap
-
-This concept is known as a canary trap or seeded information, a technique in which unique variations are embedded into the information distributed to each recipient in order to identify the source of a leak if the information is disclosed to unauthorized parties. Example, create a scenario or set up a specific condition regarding the dissemination of your data. For instance, share information with multiple people but introduce slight variations—such as claiming to be a member of "Hacker Team ABC" that breached "Company ABC" using "Technique ABCD." By using these variations as unique identifiers (or "keys") for each recipient, you can track the source of the leak should the confidential information be exposed; in short, this functions like a canary token
-
-#### Take a notes
-
-I am not here to teach or doxing, it should be noted that everyone does not want to be disturbed by their privacy so respect everyone's privacy, why is there or happens doxing? From my knowledge and existing data, doxing is often done by irresponsible people with backgrounds such as envy (crab mentality), not liking you (haters), you are a scammer or cheater, you are a noisy or troublemaker who can cause racial and religious, social and disturbing things and there are ignorant people. Of the existing data there are also such as journalists or opinion makers exposed to doxing despite using scientific data and existing evidence. So don't invade people's privacy, don't use doxing on anyone
+# New update available in Gitbook 
