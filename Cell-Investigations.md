@@ -199,7 +199,7 @@ MSISDN (also known as Mobile Station International Subscriber Directory Number a
 
 # What is IMEI?
 
-![Imei](https://cdn.rri.co.id/berita/1/images/1690620141049-images_-_2023-07-29T154214.134/1690620141049-images_-_2023-07-29T154214.134.jpeg)
+<img width="661" height="876" alt="image" src="https://github.com/user-attachments/assets/af2aa09c-5dc5-4979-97dc-347d22c26bfb" />
 
 IMEI (International Mobile Equipment Identity) is a unique serial number consisting of a 15-digit number used to identify mobile telecommunication devices, such as cell phones, tablets, and handheld computers. IMEI has several functions, including: 
 
@@ -343,9 +343,7 @@ The LAC CID information can be legally obtained by Law Enforcement through Call 
 > Tracking phone number not easy, there is law and if you want try you can use NetMonster, SMSping, SDR, Sigploit for simulatioun. I will make changes to the article here and review it and add case study examples
 >
 
-# Keyword tips 
-
-VLR, IMSI, MSISDN, MRSN, Signaling, Teclo, VOIP, GSM, MCC, MSIN, SS7, HLR, VOIP, AOL Signal Int (SIGINT) 
+# Update latest in Gitbook available 
 
 # Reffernce 
 
