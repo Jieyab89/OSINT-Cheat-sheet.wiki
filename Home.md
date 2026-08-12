@@ -4,6 +4,10 @@
 
 The Gitbook site has been private. The prevalence of harassment, the discomfort, and the accusations directed at Jieyab. I’ve decided that Gitbook will be accessible by invitation only and require authorization. I’ve taken the step to back down; I will shift my research in a more private direction and focus on specific, respectful individuals (100% free no donation and subs). By the way, if there are any odd-sounding English phrases, please forgive me—I’m still working on becoming fluent in English, but I also use AI and Deepl to help me write sentences and paragraphs in English. 
 
+Navigate this page for see the latest information about Gitbook Jieyab https://github.com/Jieyab89/OSINT-Cheat-sheet/wiki/1-Notes-Jieyab-Wiki-and-Gitbook
+
+Thanks
+
 ## Read Me 
 
 **NOTES:** Everything in my repository is for educational purposes, I am not responsible for misuse (take your own risk). In the world of OSINT is a gray area so I don't want to get involved in your problems, I aim to provide education for everyone, if there is an update on wiki and gitbook doesnt match sorry, you can report on issue or discussions (i will check it manual). Please take a note "I am just an students and an IT employee in the private sector and a freelancer (A little boy who loves research, IT and science)"
