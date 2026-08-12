@@ -1,6 +1,8 @@
 # Update  
 
-The Gitbook site has been private. The prevalence of harassment, the discomfort, and the accusations directed at Jieyab. I’ve decided that Gitbook will be accessible by invitation only and require authorization. I’ve taken the step to back down; I will shift my research in a more private direction and focus on specific, respectful individuals
+The Gitbook site has been private. The prevalence of harassment, the discomfort, and the accusations directed at Jieyab. I’ve decided that Gitbook will be accessible by invitation only and require authorization. I’ve taken the step to back down; I will shift my research in a more private direction and focus on specific, respectful individuals 
+
+The Gitbook site has been private. The prevalence of harassment, the discomfort, and the accusations directed at Jieyab. I’ve decided that Gitbook will be accessible by invitation only and require authorization. I’ve taken the step to back down; I will shift my research in a more private direction and focus on specific, respectful individuals (100% free no donation and subs). By the way, if there are any odd-sounding English phrases, please forgive me—I’m still working on becoming fluent in English, but I also use AI and Deepl to help me write sentences and paragraphs in English. 
  
 # Introduction 
 
