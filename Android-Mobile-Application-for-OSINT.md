@@ -58,7 +58,7 @@ Integrity and tamper detection mechanisms ensure that the application has not be
 
 If discrepancies from the original build are detected, the application may assume it has been repackaged or altered and can respond by terminating execution or restricting functionality.
 
-#### 7. RASP (Runtime Application Self-Protection)
+#### 8. RASP (Runtime Application Self-Protection)
 
 Mobile RASP (Runtime Application Self-Protection) is a security technology embedded in mobile apps (Android or iOS) to monitor, detect, and block attacks in real time while the app is running. Mobile RASP secures apps from within through three main functions:
 
