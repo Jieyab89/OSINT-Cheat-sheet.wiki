@@ -12,7 +12,7 @@ sudo apt install tor
 
 Install tor browser if needed&#x20;
 
-{% embed url="<https://www.torproject.org/download/>" %}
+https://www.torproject.org/download/
 
 Run service tor&#x20;
 
@@ -26,7 +26,7 @@ Waiting for daemon&#x20;
 
 Install tor browser bundling&#x20;
 
-{% embed url="<https://www.torproject.org/download/>" %}
+https://www.torproject.org/download/
 
 Run the tor browser in Windows&#x20;
 
