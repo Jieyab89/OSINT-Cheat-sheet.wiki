@@ -1,6 +1,6 @@
 # OSINT for Blockchain
 
-Author : <http://x.com/nqdu\\_&#x20>;
+Author : http://x.com/nqdu
 
 ## WHAT BLOCKCHAIN IS
 
