@@ -179,7 +179,7 @@ Download the cert and import on CA certificate&#x20;
 
 After that downloand and install mobile app fot test on this case im use&#x20;
 
-{% embed url="<https://github.com/OWASP/MASTG-Hacking-Playground/releases/tag/1.1>" %}
+https://github.com/OWASP/MASTG-Hacking-Playground/releases/tag/1.1
 
 After that connect your device with usb or adb wireles&#x20;
 
@@ -595,7 +595,7 @@ This script does exactly that by replacing the TrustManager with one that never 
 
 Other frida script&#x20;
 
-{% embed url="<https://codeshare.frida.re/@akabe1/frida-multiple-unpinning/>" %}
+https://codeshare.frida.re/@akabe1/frida-multiple-unpinning/
 
 Run the script&#x20;
 
