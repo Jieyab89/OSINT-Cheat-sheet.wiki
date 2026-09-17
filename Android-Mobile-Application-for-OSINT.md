@@ -1,6 +1,6 @@
 # Android Mobile Application for OSINT
 
-## Requirement skills&#x20;
+## Requirement skills
 
 1. Basic programming
 2. Basic HTTP request&#x20;
