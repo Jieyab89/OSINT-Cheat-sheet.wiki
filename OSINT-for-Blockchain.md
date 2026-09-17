@@ -103,8 +103,8 @@ In conclusion, aside from ensuring that the smart contract/application you are a
 
 ## Study Case&#x20;
 
-Soon added trx blockhain&#x20;
+Soon added trx blockhain
 
 # Read more detail in Gitbook Jieyab 
 
-https://jieyab89-osint.gitbook.io/jieyab89-osint-cheat-sheet-wiki-tips/osint-tool-resouces-usage/osint-for-blockchain-and-transaction
+U can dm my email or request approval via g form
