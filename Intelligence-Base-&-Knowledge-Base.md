@@ -54,11 +54,11 @@ Communications intelligence focuses information gathered from the communications
 
 # 13. CSINT 
 
-**CSINT ** is Cyber ​​Security Intelligence In the world of intelligence, CSINT refers to and analysis related to cyber security which is used to protect computer systems, networks and data from threat information and cyber attacks. CSINT can also involve the use of classified information sources, such as intercepted communications or data from surveillance systems, typically used by authorized investigators. Examples include specialist analytical and forensic tools, secret geolocation service, A collection of confidential data provided by law enforcement agencies, subscription and special tools
+**CSINT** is Cyber ​​Security Intelligence In the world of intelligence, CSINT refers to and analysis related to cyber security which is used to protect computer systems, networks and data from threat information and cyber attacks. CSINT can also involve the use of classified information sources, such as intercepted communications or data from surveillance systems, typically used by authorized investigators. Examples include specialist analytical and forensic tools, secret geolocation service, A collection of confidential data provided by law enforcement agencies, subscription and special tools
 
 Also 
 
-**CSINT ** stands for "Closed Source Intelligence". This is information that is not publicly available, such as law enforcement data, goverment data, education records, banking records, or medical records, this come from closed source like informan, goverment database, banking database and etc or other things
+**CSINT** stands for "Closed Source Intelligence". This is information that is not publicly available, such as law enforcement data, goverment data, education records, banking records, or medical records, this come from closed source like informan, goverment database, banking database and etc or other things
 
 _*Notes : The meaning depends on the context being Jieyab89 discussed. For example, “private data” in CSINT can refer to different things. CSINT may mean Cyber Security Intelligence, which relates to cyber activities or operations_
 
