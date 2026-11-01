@@ -3,6 +3,14 @@
 The Gitbook site has been private. The prevalence of harassment, the discomfort, and the accusations directed at Jieyab. I’ve decided that Gitbook will be accessible by invitation only and require authorization. I’ve taken the step to back down; I will shift my research in a more private direction and focus on specific, respectful individuals 
 
 The Gitbook site has been private. The prevalence of harassment, the discomfort, and the accusations directed at Jieyab. I’ve decided that Gitbook will be accessible by invitation only and require authorization. I’ve taken the step to back down; I will shift my research in a more private direction and focus on specific, respectful individuals (100% free no donation and subs). By the way, if there are any odd-sounding English phrases, please forgive me—I’m still working on becoming fluent in English, but I also use AI and Deepl to help me write sentences and paragraphs in English. 
+
+## Submit your request 
+
+Please check in Readme.md, there is a link to Google form 
+
+<img width="2557" height="1347" alt="image" src="https://github.com/user-attachments/assets/1fc33fa5-9f96-4cc8-8bbe-f76598c04953" />
+
+Please fill this out correctly and use polite English. The information you submit is private and will not be disclosed. Please do not distribute the material presented here without Jieyab’s permission. If you need assistance or a PDF version of the attachments, please email me and let me know; I’m more than happy to help everyone, especially when it comes to providing educational resources.
  
 # Introduction 
 
