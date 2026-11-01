@@ -22,4 +22,6 @@ I’m simply sharing this for educational and awareness purposes. If there are a
 
 I’ll update the resources if there’s anything interesting to share. However, I usually update weekly—removing outdated resources and adding new ones. To be honest, I’m asking for your help in auditing the resources I’ve listed. Since some of these sites have been compromised by hackers, black hat SEO tactics, or marketing campaigns, I can’t always check them constantly. Please let me know if you notice anything suspicious. If the resources are paid, choose the cheapest one and try the demo first; check its credibility and ensure there’s a “Contact Us” page, look at the crypto address, reviews, and other details. Start with the cheapest option and use a third-party payment service for security, as well as a secondary email and secondary account. The bottom line is to separate your environment from your main work and your personal identity. you can contact me via email at “julisandipratam<@at>gmail.com” or Linkedin 
 
+The material will be update in monthly and weekly update, please dont be evil, if you have an opportunity for me in role jobs of OSINT & IT Security please let me know, also if you need a help for access my research please email me  
+
 Thank for support Jieyab 
