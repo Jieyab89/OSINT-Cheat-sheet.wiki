@@ -1,5 +1,7 @@
 # SOCMINT Challenge
 
+Before go, i recommended to read first https://github.com/Jieyab89/OSINT-Cheat-sheet/wiki/All-About-OSINT-Matters-Things-in-OSINT 
+
 SOCMINT is Social Media Intelligence. SOCMINT is the collection and analysis of data from social media platforms for various purposes, such as link analysis and digital footprints
 
 SOCMINT is a sub-discipline of open source intelligence (OSINT). SOCMINT only obtains intelligence from social media, whereas OSINT gathers intelligence from various sources
